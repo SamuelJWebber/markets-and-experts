@@ -1,0 +1,17 @@
+family,events,days_ahead,confident_price_wrong,events_with_a_confident_price,expected_if_calibrated
+Fed rate decisions,all,1,0,38,1.95
+Fed rate decisions,all,7,2,38,2.61
+Fed rate decisions,2026 only,1,0,9,0.43
+Fed rate decisions,2026 only,7,0,9,0.48
+Inflation (CPI),all,1,14,58,12.02
+Inflation (CPI),all,7,15,57,11.82
+Inflation (CPI),2026 only,1,2,10,2.11
+Inflation (CPI),2026 only,7,2,10,2.19
+Unemployment rate,all,1,11,51,9.43
+Unemployment rate,all,7,10,44,8.05
+Unemployment rate,2026 only,1,0,11,1.64
+Unemployment rate,2026 only,7,3,11,1.99
+Payrolls,all,1,18,32,7.95
+Payrolls,all,7,14,28,7.25
+Payrolls,2026 only,1,9,12,3.48
+Payrolls,2026 only,7,8,12,3.47

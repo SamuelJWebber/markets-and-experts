@@ -1,0 +1,299 @@
+{
+ "note": "Post hoc, not in any SPEC. Written by reports/whitepaper/posthoc_checks.py",
+ "weather": {
+  "frozen": {
+   "n": 1584,
+   "edgePercent": 32.75523442318586
+  },
+  "refittedOnAll2026": {
+   "n": 1584,
+   "edgePercent": 26.671044369528076
+  },
+  "refittedMonthlyOnPrior120Days": {
+   "n": 1192,
+   "edgePercent": 30.491435263318166
+  },
+  "frozenOnTheSameDays": {
+   "n": 1192,
+   "edgePercent": 34.75731854008885
+  },
+  "averageProbabilityOnTheOutcome": {
+   "market": 0.3596701325757576,
+   "model": 0.2625079476010101,
+   "modelRefittedOnAll2026": 0.29450107749853144
+  },
+  "averageProbabilityFromApril": {
+   "n": 1192,
+   "market": 0.36645262835570475,
+   "model": 0.25949633305369124,
+   "modelRefittedMonthlyOnPrior120Days": 0.2929547858863354
+  }
+ },
+ "polls": {
+  "movedToPolled": "2026-G-WI-primary-D",
+  "closenessAdjustedLogLossGap": {
+   "asClassified": {
+    "estimate": 0.012323919998908663,
+    "ci95": [
+     -0.04545804988534596,
+     0.07749991634083946
+    ],
+    "n": 762,
+    "states": null,
+    "valid_replicates": 5000,
+    "bins_used": [
+     "0.00-0.60",
+     "0.60-0.80",
+     "0.80-0.95",
+     "0.95-1.00"
+    ],
+    "n_a": 490,
+    "n_b": 272,
+    "weights": [
+     0.0449,
+     0.0673,
+     0.251,
+     0.6367
+    ]
+   },
+   "wisconsinPolled": {
+    "estimate": 0.004091132499280523,
+    "ci95": [
+     -0.053964007385336556,
+     0.07022352056774743
+    ],
+    "n": 762,
+    "states": null,
+    "valid_replicates": 5000,
+    "bins_used": [
+     "0.00-0.60",
+     "0.60-0.80",
+     "0.80-0.95",
+     "0.95-1.00"
+    ],
+    "n_a": 489,
+    "n_b": 273,
+    "weights": [
+     0.0429,
+     0.0675,
+     0.2515,
+     0.638
+    ]
+   }
+  }
+ },
+ "closeRaces": {
+  "polymarket": {
+   "k30": {
+    "unpolled": {
+     "n": 23,
+     "won": 15,
+     "implied": 13.684572000000001,
+     "primaries": 19,
+     "gapPoints": 5.719252173913043,
+     "ci95": [
+      -11.367011133540373,
+      21.390754642857132
+     ],
+     "states": 18
+    },
+    "polled": {
+     "n": 102,
+     "won": 65,
+     "implied": 66.464248,
+     "primaries": 45,
+     "gapPoints": -1.4355372549019598,
+     "ci95": [
+      -9.161819346590912,
+      5.430434169294984
+     ],
+     "states": 38
+    }
+   },
+   "k14": {
+    "unpolled": {
+     "n": 49,
+     "won": 32,
+     "implied": 31.465251,
+     "primaries": 46,
+     "gapPoints": 1.091324489795919,
+     "ci95": [
+      -11.038835710498411,
+      11.985185147058818
+     ],
+     "states": 26
+    },
+    "polled": {
+     "n": 105,
+     "won": 72,
+     "implied": 68.639703,
+     "primaries": 53,
+     "gapPoints": 3.2002828571428577,
+     "ci95": [
+      -5.827321254838709,
+      11.569869738707979
+     ],
+     "states": 36
+    }
+   },
+   "k7": {
+    "unpolled": {
+     "n": 44,
+     "won": 29,
+     "implied": 29.102438,
+     "primaries": 35,
+     "gapPoints": -0.23281363636363642,
+     "ci95": [
+      -12.95691159101174,
+      11.994210108695631
+     ],
+     "states": 24
+    },
+    "polled": {
+     "n": 104,
+     "won": 61,
+     "implied": 68.562814,
+     "primaries": 44,
+     "gapPoints": -7.271936538461539,
+     "ci95": [
+      -18.550379787687337,
+      2.6809620399831644
+     ],
+     "states": 37
+    }
+   },
+   "k1": {
+    "unpolled": {
+     "n": 39,
+     "won": 19,
+     "implied": 26.060251,
+     "primaries": 32,
+     "gapPoints": -18.103207692307695,
+     "ci95": [
+      -32.373883822674415,
+      -2.420458912946432
+     ],
+     "states": 21
+    },
+    "polled": {
+     "n": 90,
+     "won": 58,
+     "implied": 59.516778,
+     "primaries": 35,
+     "gapPoints": -1.6853088888888903,
+     "ci95": [
+      -11.88536228794643,
+      8.17006137470095
+     ],
+     "states": 35
+    }
+   }
+  },
+  "kalshi": {
+   "k30": {
+    "unpolled": {
+     "n": 43,
+     "won": 28,
+     "implied": 28.007603,
+     "primaries": 39,
+     "gapPoints": -0.017681395348836882,
+     "ci95": [
+      -17.078310130067567,
+      15.374320021367508
+     ],
+     "states": 25
+    },
+    "polled": {
+     "n": 117,
+     "won": 71,
+     "implied": 76.3031,
+     "primaries": 59,
+     "gapPoints": -4.532564102564103,
+     "ci95": [
+      -11.402329786414569,
+      1.6279342439516127
+     ],
+     "states": 39
+    }
+   },
+   "k14": {
+    "unpolled": {
+     "n": 47,
+     "won": 30,
+     "implied": 30.138022,
+     "primaries": 44,
+     "gapPoints": -0.29366382978723327,
+     "ci95": [
+      -15.719327068014705,
+      13.427082346253219
+     ],
+     "states": 26
+    },
+    "polled": {
+     "n": 104,
+     "won": 68,
+     "implied": 68.253647,
+     "primaries": 55,
+     "gapPoints": -0.2438913461538462,
+     "ci95": [
+      -9.624469052227342,
+      7.984165177902618
+     ],
+     "states": 39
+    }
+   },
+   "k7": {
+    "unpolled": {
+     "n": 47,
+     "won": 30,
+     "implied": 30.928074,
+     "primaries": 38,
+     "gapPoints": -1.974625531914895,
+     "ci95": [
+      -14.886912719476744,
+      10.935136932506046
+     ],
+     "states": 25
+    },
+    "polled": {
+     "n": 105,
+     "won": 64,
+     "implied": 69.755714,
+     "primaries": 48,
+     "gapPoints": -5.481632380952379,
+     "ci95": [
+      -15.226403046874998,
+      3.3345665754223646
+     ],
+     "states": 38
+    }
+   },
+   "k1": {
+    "unpolled": {
+     "n": 36,
+     "won": 18,
+     "implied": 23.890828,
+     "primaries": 30,
+     "gapPoints": -16.363411111111116,
+     "ci95": [
+      -34.14912077067669,
+      3.3316201710304
+     ],
+     "states": 17
+    },
+    "polled": {
+     "n": 91,
+     "won": 59,
+     "implied": 59.461747,
+     "primaries": 38,
+     "gapPoints": -0.5074142857142845,
+     "ci95": [
+      -10.40811473283582,
+      10.11849397861842
+     ],
+     "states": 37
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The race list, daily weather scores, sources and code behind a four-page paper on prediction markets.">
+<title>Data, code and sources: When prediction markets beat the forecast</title><style>
+*{box-sizing:border-box}
+body{margin:0;color:#191919;background:#fff;font:17px/1.55 Georgia,'Times New Roman',serif}
+h1,h2,h3,th,.cover p,nav{font-family:'Segoe UI',system-ui,Arial,sans-serif}
+.cover{background:#0e3d7e;color:#fff;padding:44px 22px 34px}
+.cover div,main{max-width:860px;margin:0 auto}
+.cover .k{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#b6d5f8;margin:0 0 10px}
+.cover h1{font-size:31px;line-height:1.15;font-weight:600;margin:0 0 12px}
+.cover p{font-size:17px;line-height:1.45;margin:0;color:#d5e4f7}
+.cover .by{font-size:13.5px;margin-top:16px;color:#b6d5f8}
+main{padding:10px 22px 60px}
+nav{font-size:14.5px;line-height:1.9;border-bottom:1px solid #d6d6d6;padding:10px 0 12px}
+nav a{margin-right:16px;white-space:nowrap}
+h2{font-size:23px;line-height:1.22;font-weight:600;margin:38px 0 8px}
+h3{font-size:16.5px;font-weight:600;margin:22px 0 4px}
+p{margin:0 0 11px}
+ul{margin:0 0 12px;padding-left:22px} li{margin-bottom:6px}
+a{color:#1b64be}
+.scroll{overflow-x:auto;margin:8px 0 14px}
+table{border-collapse:collapse;font:14.5px/1.4 'Segoe UI',system-ui,Arial,sans-serif;min-width:100%}
+th{text-align:left;font-weight:600;border-bottom:2px solid #191919;padding:5px 12px 5px 0;vertical-align:bottom}
+td{border-bottom:1px solid #e2e2e2;padding:5px 12px 5px 0;vertical-align:top}
+tr.lost td{background:#fdf1ea}
+tr.total td{font-weight:600;border-top:2px solid #191919}
+.note{font:13.5px/1.5 'Segoe UI',system-ui,Arial,sans-serif;color:#5f5f5f}
+code,pre{font:14px/1.5 Consolas,'Courier New',monospace;background:#f3f4f6;border-radius:4px}
+code{padding:1px 4px} pre{padding:10px 12px;overflow-x:auto}
+.files a{display:inline-block;margin:0 14px 4px 0;font-family:'Segoe UI',system-ui,Arial,sans-serif;font-size:15px}
+</style></head><body>
+<div class="cover"><div>
+<p class="k">Data, code and sources</p>
+<h1>When prediction markets beat the forecast, and when they only seem to</h1>
+<p>The race list, the daily weather scores, the source of every oil figure, and the code that recomputes the paper&rsquo;s main numbers.</p>
+<p class="by">Samuel Webber, Market Calibration Atlas &nbsp;|&nbsp; December 2026</p>
+</div></div>
+<main>
+<nav><a href="#paper">The paper</a><a href="#show">What the show said</a><a href="#races">Close races</a><a href="#weather">Weather</a>
+<a href="#fed">The Fed</a><a href="#oil">Oil</a><a href="#rerun">Rerunning it</a><a href="#limits">Limits</a></nav>
+
+<h2 id="paper">The paper</h2>
+<p>Four pages, written in response to The Argument&rsquo;s episode of 3 December 2026 on prediction markets.</p>
+<p class="files"><a href="reports/whitepaper/markets-and-experts.pdf">The paper (PDF)</a><a href="reports/whitepaper/markets-and-experts.html">The paper (web page)</a></p>
+<p>The tables on this page are computed from the files in this folder. The analysis was written and run with AI coding tools, and no
+outside researcher has reviewed it.</p>
+
+<h2 id="show">What the show said</h2>
+<p><a href="https://www.theargumentmag.com/p/what-are-the-odds-prediction-markets">&ldquo;What are the odds prediction markets ruin everything?&rdquo;</a>, The Argument, 3 December 2026, with Jerusalem
+Demsas and Matt Yglesias. The times below are from the <a href="https://www.youtube.com/watch?v=NEpF32PjoFw">video</a> and its automatic captions; the podcast audio runs about
+two minutes earlier.</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=NEpF32PjoFw&amp;t=2653s">44:13</a>. Jerusalem Demsas cites Kalshi&rsquo;s own calibration study and its accuracy figures. The paper&rsquo;s section on accuracy is about figures of that kind.</li>
+<li><a href="https://www.youtube.com/watch?v=NEpF32PjoFw&amp;t=2689s">44:49</a>. Matt Yglesias says Kalshi and Polymarket are well calibrated on elections, but that most elections are easy to call and the markets mostly follow the polls and the models.</li>
+<li><a href="https://www.youtube.com/watch?v=NEpF32PjoFw&amp;t=2719s">45:19</a>. He says he looked at a handful of races that had no polls and that calibration there was &ldquo;quite poor really&rdquo;, on a very small sample. This is the point the paper tests.</li>
+<li><a href="https://www.youtube.com/watch?v=NEpF32PjoFw&amp;t=2750s">45:50</a>. He adds that a close race with no public polling is rare.</li>
+<li><a href="https://www.youtube.com/watch?v=NEpF32PjoFw&amp;t=2767s">46:07</a>. His example is a Colorado primary won by a candidate named Romero. That is the Democratic primary in Colorado&rsquo;s 3rd District,
+one of the 39 races below: Polymarket had Alex Kelloff at 53% the day before, and Dwayne Romero won.</li>
+<li>His written version is <a href="https://www.slowboring.com/p/is-the-blue-wave-forecast-by-polling">&ldquo;Is the blue wave forecast by polling real?&rdquo;</a>, Slow Boring, 21 September 2026.</li>
+<li><a href="https://www.youtube.com/watch?v=NEpF32PjoFw&amp;t=3164s">52:44</a>. The oil passage: energy analysts told him the futures price had not risen far enough, and he says the traders turned out to be right, because China cut its imports.</li>
+</ul>
+
+<h2 id="races">Close races without polls: favorites fell short the day before</h2>
+<p>A week before the vote, 766 House, Senate and governor races on Polymarket had prices to score, primaries included. For the ones whose favorite was
+priced under 80%, at each of four dates before the vote, the table shows how often the favorite won and what its price implied.</p>
+<div class="scroll"><table><thead><tr><th>Before the vote</th><th>No recent poll: favorite won</th><th>Prices implied</th><th>Gap in points (95% interval)</th><th>Primaries among them</th><th>Polled: favorite won</th><th>Prices implied</th><th>Gap in points (95% interval)</th></tr></thead><tbody><tr><td>30 days</td><td>15 of 23</td><td>13.7</td><td>+6 (-11 to +21)</td><td>19</td><td>65 of 102</td><td>66.5</td><td>-1 (-9 to +5)</td></tr><tr><td>14 days</td><td>32 of 49</td><td>31.5</td><td>+1 (-11 to +12)</td><td>46</td><td>72 of 105</td><td>68.6</td><td>+3 (-6 to +12)</td></tr><tr><td>7 days</td><td>29 of 44</td><td>29.1</td><td>0 (-13 to +12)</td><td>35</td><td>61 of 104</td><td>68.6</td><td>-7 (-19 to +3)</td></tr><tr class="total"><td>The day before</td><td>19 of 39</td><td>26.1</td><td>-18 (-32 to -2)</td><td>32</td><td>58 of 90</td><td>59.5</td><td>-2 (-12 to +8)</td></tr></tbody></table></div>
+<p>The day before the vote, favorites without a recent poll won 19 of 39 when their prices implied 26. A week before, they won
+29 of 44, as priced. Among polled races the day before, favorites won 58 of 90 against 60 implied. On Kalshi, for mostly the
+same races, the day-before count is 18 of 36 against 24, and its interval includes zero.</p>
+<h3>How the count is made</h3>
+<ul>
+<li>A candidate&rsquo;s price is Polymarket&rsquo;s own price history for that contract, taken 30, 14, 7 and 1 days before the vote and rescaled so that a race&rsquo;s candidates
+add up to 100%. The favorite is the candidate with the highest price.</li>
+<li>The winner is whoever ended up with the nomination or the seat.</li>
+<li>&ldquo;No recent poll&rdquo; means the race&rsquo;s Wikipedia page listed no poll taken in the 60 days before the vote.</li>
+<li>The interval comes from resampling states, so that several races in one state are not treated as unrelated.</li>
+</ul>
+<h3>The 39 day-before races</h3>
+<p class="note">Shaded rows: the favorite did not win. * The nominee was settled after this vote: by a runoff in Georgia&rsquo;s 11th District, in Texas&rsquo;s 33rd and in
+the Oklahoma Senate race, and by the favorite&rsquo;s withdrawal in Oklahoma&rsquo;s 1st.</p>
+<div class="scroll"><table><thead><tr><th>Race</th><th>Vote</th><th>Kind</th><th>Favorite and price</th><th>Winner</th><th>Favorite won</th></tr></thead><tbody><tr class="lost"><td>NC-04 Democratic Primary Winner</td><td>3&nbsp;Mar</td><td>primary</td><td>Nida Allam, 66%</td><td>Valerie Foushee</td><td>no</td></tr><tr class="lost"><td>TX-02 Republican Primary Winner</td><td>3&nbsp;Mar</td><td>primary</td><td>Daniel Crenshaw, 62%</td><td>Steve Toth</td><td>no</td></tr><tr class="lost"><td>TX-33 Democratic Primary Winner *</td><td>3&nbsp;Mar</td><td>primary</td><td>Julie Johnson, 68%</td><td>Colin Allred</td><td>no</td></tr><tr class="lost"><td>IL-02 Democratic Primary Winner</td><td>17&nbsp;Mar</td><td>primary</td><td>Jesse Jackson Jr., 60%</td><td>Donna Miller</td><td>no</td></tr><tr class="lost"><td>IL-07 Democratic Primary Winner</td><td>17&nbsp;Mar</td><td>primary</td><td>Melissa Conyears Ervin, 59%</td><td>La Shawn Ford</td><td>no</td></tr><tr class="lost"><td>NE-02 Democratic Primary Winner</td><td>12&nbsp;May</td><td>primary</td><td>John Cavanaugh, 65%</td><td>Denise Powell</td><td>no</td></tr><tr class="lost"><td>GA-11 Republican Primary Winner *</td><td>19&nbsp;May</td><td>primary</td><td>Rob Adkerson, 41%</td><td>John Cowan</td><td>no</td></tr><tr><td>Oregon Republican Senate Primary Winner</td><td>19&nbsp;May</td><td>primary</td><td>David Brock Smith, 78%</td><td>David Brock Smith</td><td>yes</td></tr><tr class="lost"><td>MT-01 Democratic Primary Winner</td><td>2&nbsp;Jun</td><td>primary</td><td>Ryan Busse, 73%</td><td>Samuel Forstag</td><td>no</td></tr><tr><td>MT-01 Republican Primary Winner</td><td>2&nbsp;Jun</td><td>primary</td><td>Aaron Flint, 78%</td><td>Aaron Flint</td><td>yes</td></tr><tr class="lost"><td>NJ-02 Democratic Primary Winner</td><td>2&nbsp;Jun</td><td>primary</td><td>Tim Alexander, 40%</td><td>Zack Mullock</td><td>no</td></tr><tr><td>NJ-09 Republican Primary Winner</td><td>2&nbsp;Jun</td><td>primary</td><td>Rosie Pino, 77%</td><td>Rosie Pino</td><td>yes</td></tr><tr><td>NV-02 Republican Primary Winner</td><td>9&nbsp;Jun</td><td>primary</td><td>David Flippo, 58%</td><td>David Flippo</td><td>yes</td></tr><tr><td>SC-01 Democratic Primary Winner</td><td>9&nbsp;Jun</td><td>primary</td><td>Nancy Lacore, 78%</td><td>Nancy Lacore</td><td>yes</td></tr><tr class="lost"><td>OK-01 Republican Primary Winner *</td><td>16&nbsp;Jun</td><td>primary</td><td>Jackson Lahmeyer, 55%</td><td>Mark Tedford</td><td>no</td></tr><tr class="lost"><td>OK-04 Democratic Primary Winner</td><td>16&nbsp;Jun</td><td>primary</td><td>Jeff Pixley, 67%</td><td>Mitchell Jacob</td><td>no</td></tr><tr class="lost"><td>Oklahoma Democratic Senate Primary Winner *</td><td>16&nbsp;Jun</td><td>primary</td><td>Jim Priest, 51%</td><td>N’Kiyla “Jasmine” Thomas</td><td>no</td></tr><tr><td>CO-01 Democratic Primary Winner</td><td>30&nbsp;Jun</td><td>primary</td><td>Melat Kiros, 78%</td><td>Melat Kiros</td><td>yes</td></tr><tr class="lost"><td>CO-03 Democratic Primary Winner</td><td>30&nbsp;Jun</td><td>primary</td><td>Alex Kelloff, 53%</td><td>Dwayne Romero</td><td>no</td></tr><tr><td>AZ-01 Democratic Primary Winner</td><td>21&nbsp;Jul</td><td>primary</td><td>Amish Shah, 74%</td><td>Amish Shah</td><td>yes</td></tr><tr><td>MI-01 Democratic Primary Winner</td><td>4&nbsp;Aug</td><td>primary</td><td>Callie Barr, 78%</td><td>Callie Barr</td><td>yes</td></tr><tr><td>MO-01 Democratic Primary Winner</td><td>4&nbsp;Aug</td><td>primary</td><td>Wesley Bell, 69%</td><td>Wesley Bell</td><td>yes</td></tr><tr class="lost"><td>MO-04 Democratic Primary Winner</td><td>4&nbsp;Aug</td><td>primary</td><td>Hartzell Gray, 76%</td><td>Jordan Herrera</td><td>no</td></tr><tr><td>VA-09 Democratic Primary Winner</td><td>4&nbsp;Aug</td><td>primary</td><td>Joy Powers, 71%</td><td>Joy Powers</td><td>yes</td></tr><tr><td>TN-06 Republican Primary Winner</td><td>6&nbsp;Aug</td><td>primary</td><td>Johnny Garrett, 78%</td><td>Johnny Garrett</td><td>yes</td></tr><tr><td>MN-02 Democratic Primary Winner</td><td>11&nbsp;Aug</td><td>primary</td><td>Matt Little, 65%</td><td>Matt Little</td><td>yes</td></tr><tr class="lost"><td>MN-05 Republican Primary Winner</td><td>11&nbsp;Aug</td><td>primary</td><td>Dalia Al-Aqidi, 73%</td><td>John Nagel</td><td>no</td></tr><tr class="lost"><td>FL-02 Democratic Primary Winner</td><td>18&nbsp;Aug</td><td>primary</td><td>Yen Bailey, 58%</td><td>Amanda Green</td><td>no</td></tr><tr><td>FL-06 Democratic Primary Winner</td><td>18&nbsp;Aug</td><td>primary</td><td>Eric Yonce, 68%</td><td>Eric Yonce</td><td>yes</td></tr><tr><td>FL-11 Republican Primary Winner</td><td>18&nbsp;Aug</td><td>primary</td><td>Joe Strada, 75%</td><td>Joe Strada</td><td>yes</td></tr><tr><td>FL-21 Democratic Primary Winner</td><td>18&nbsp;Aug</td><td>primary</td><td>James Martin, 62%</td><td>James Martin</td><td>yes</td></tr><tr><td>WY-AL Republican Primary Winner</td><td>18&nbsp;Aug</td><td>primary</td><td>Chuck Gray, 68%</td><td>Chuck Gray</td><td>yes</td></tr><tr><td>FL-22 House Election Winner</td><td>3&nbsp;Nov</td><td>general</td><td>Pia Dandiya (D), 74%</td><td>Pia Dandiya (D)</td><td>yes</td></tr><tr class="lost"><td>NC-03 House Election Winner</td><td>3&nbsp;Nov</td><td>general</td><td>Greg Murphy (R), 56%</td><td>Raymond Smith Jr. (D)</td><td>no</td></tr><tr><td>NC-07 House Election Winner</td><td>3&nbsp;Nov</td><td>general</td><td>David Rouzer (R), 76%</td><td>David Rouzer (R)</td><td>yes</td></tr><tr class="lost"><td>NC-13 House Election Winner</td><td>3&nbsp;Nov</td><td>general</td><td>Brad Knott (R), 56%</td><td>Paul Barringer (D)</td><td>no</td></tr><tr class="lost"><td>NC-14 House Election Winner</td><td>3&nbsp;Nov</td><td>general</td><td>Tim Moore (R), 79%</td><td>Lakesha Womack (D)</td><td>no</td></tr><tr class="lost"><td>NV-02 House Election Winner</td><td>3&nbsp;Nov</td><td>general</td><td>David Flippo (R), 64%</td><td>Teresa Benitez-Thompson (D)</td><td>no</td></tr><tr><td>NY-01 House Election Winner</td><td>3&nbsp;Nov</td><td>general</td><td>Nick LaLota (R), 79.9%</td><td>Nick LaLota (R)</td><td>yes</td></tr></tbody></table></div>
+<p class="files"><a href="data/close-races.csv">All 277 rows: 160 races, both dates, polled and unpolled (CSV)</a></p>
+<h3>What weakens it</h3>
+<ul>
+<li>The count was added after the results were known. The four dates had been fixed in advance; counting favorites under 80% at each of them had not. The day
+before is one cell of eight in the table.</li>
+<li>32 of the 39 races are primaries. Only 7 are general elections, and the favorite won 3 of those.</li>
+<li>Four of the 20 losses are the races marked *. In each of them the favorite came second in the first round. Without those four, favorites won
+19 of 35 against 24 implied, a gap of 14 points.</li>
+<li>One general election, Nevada&rsquo;s 2nd District, has a poll on Wikipedia that ended on 3 September, the day before the 60-day window opens.</li>
+<li>Poll status comes from Wikipedia, so polls never listed there are not counted. Wisconsin&rsquo;s Democratic primary for governor was moved to the polled group
+by hand, because the automatic check had missed the polls on its page.</li>
+<li>Some of the midterm scores had been seen before it was known which races had polls.</li>
+</ul>
+
+<h2 id="weather">Weather: Kalshi put more weight on what happened than NOAA&rsquo;s model did</h2>
+<p>Each day Kalshi lists six ranges for a city&rsquo;s high temperature. For 1,584 city-days, from 25 January to 8 December 2026, the table
+compares the chance Kalshi&rsquo;s prices gave the range that happened, just before midnight, with the chance from NOAA&rsquo;s National Blend of Models for the same six ranges.</p>
+<div class="scroll"><table><thead><tr><th>City</th><th>City-days</th><th>Kalshi: average chance on what happened</th><th>NOAA model: the same</th><th>Kalshi&rsquo;s edge (95% interval)</th></tr></thead><tbody><tr><td>Austin</td><td>250</td><td>37%</td><td>24%</td><td>+39% (+29 to +50)</td></tr><tr><td>Chicago</td><td>287</td><td>33%</td><td>24%</td><td>+31% (+23 to +39)</td></tr><tr><td>Denver</td><td>247</td><td>33%</td><td>25%</td><td>+28% (+20 to +35)</td></tr><tr><td>Los Angeles</td><td>277</td><td>39%</td><td>28%</td><td>+48% (+36 to +62)</td></tr><tr><td>Miami</td><td>269</td><td>39%</td><td>32%</td><td>+18% (+12 to +24)</td></tr><tr><td>Philadelphia</td><td>254</td><td>34%</td><td>24%</td><td>+36% (+25 to +48)</td></tr><tr class="total"><td>All six</td><td>1,584</td><td>36%</td><td>26%</td><td>+33% (+28 to +38)</td></tr></tbody></table></div>
+<p class="note">The edge is a geometric average: the typical ratio of Kalshi&rsquo;s chance to the model&rsquo;s, minus one. It is not the gap between the two average columns.</p>
+<ul>
+<li>Kalshi&rsquo;s chances are the six contracts&rsquo; prices just before local midnight, rescaled to add up to 100%. The outcome is the range Kalshi paid out on. Since 14 August
+Kalshi has settled on a different weather source from the National Weather Service report shown in the file, and on one Miami day, 29 August, the two fall in different ranges.</li>
+<li>The model run behind each forecast starts 3 to 7 hours before midnight, depending on the city and the season. With Kalshi prices from about when
+that forecast came out, which exist for 1,483 of the days, the edge is 29%.</li>
+<li>The model gives a temperature and a spread, not chances, so the conversion is ours: a bell curve around the forecast, with its settings fixed on earlier data.
+Refitted to 2026 data, the model&rsquo;s average rises from 26% to 29% and Kalshi&rsquo;s edge falls to between 27% and 30%.</li>
+<li>The method was written down before these days were collected. New York is left out because the method was built on it.</li>
+<li>An outside paper on the same question: <a href="https://arxiv.org/abs/2609.23969">Alexander Crosier, September 2026</a>. Kalshi&rsquo;s error was about 10% below this model&rsquo;s, and 3 to 4% below
+all the public forecasts he tested, combined.</li>
+</ul>
+<p class="files"><a href="data/weather-city-days.csv">All 1,584 city-days (CSV)</a></p>
+
+<h2 id="fed">The Fed and the data releases</h2>
+<p>How often an outcome went against a Kalshi price of 80% or more, and how often that would happen if such prices were right on average.</p>
+<div class="scroll"><table><thead><tr><th></th><th>The day before: wrong</th><th>Expected</th><th>A week before: wrong</th><th>Expected</th></tr></thead><tbody><tr><td>Fed rate decisions</td><td>0 of 38</td><td>1.9</td><td>2 of 38</td><td>2.6</td></tr><tr><td>Inflation (CPI)</td><td>14 of 58</td><td>12.0</td><td>15 of 57</td><td>11.8</td></tr><tr><td>Unemployment rate</td><td>11 of 51</td><td>9.4</td><td>10 of 44</td><td>8.1</td></tr><tr><td>Payrolls</td><td>18 of 32</td><td>8.0</td><td>14 of 28</td><td>7.2</td></tr></tbody></table></div>
+<p>The two Fed decisions that went against a confident price a week ahead were June 2022 and September 2024. Most of these events were first counted in an
+earlier study, and the expected column was added for this paper. The 2026 events alone, the day before: Fed 0 of 9, CPI 2 of 10, unemployment 0 of 11, payrolls 9 of 12.</p>
+<p class="files"><a href="data/confident-prices.csv">These counts (CSV)</a></p>
+
+<h2 id="oil">Oil: where each figure comes from</h2>
+<div class="scroll"><table><thead><tr><th>Figure in the paper</th><th>Date</th><th>Source</th></tr></thead><tbody><tr><td>Analysts: Brent could soon reach $150, and $200 was not ruled out</td><td>19&nbsp;March&nbsp;2026</td><td><a href="https://www.aljazeera.com/news/2026/3/19/could-oil-hit-200-a-barrel-analysts-no-longer-think-its-far-fetched">Wood Mackenzie and others, reported by Al Jazeera</a></td></tr><tr><td>$150 first, then $200 and beyond, if the Strait of Hormuz stayed mostly shut for six to eight more weeks</td><td>31&nbsp;March&nbsp;2026</td><td><a href="https://www.baystreet.ca/commodities/8615/Six-More-Weeks-of-Choked-Hormuz-Supply-Could-Send-Oil-to-200">Fereidun Fesharaki of FGE NexantECA to Bloomberg, as reprinted from Oilprice.com</a></td></tr><tr><td>About $250 in an extreme case where price alone has to balance the market</td><td>27&nbsp;April&nbsp;2026</td><td><a href="https://www.ttnews.com/articles/hormuz-loss-crash-oil-demand">FGE estimate, Bloomberg News in Transport Topics</a></td></tr><tr><td>Physical Brent (Platts Dated Brent) at a record $144.42</td><td>7&nbsp;April&nbsp;2026</td><td><a href="https://www.globalbankingandfinance.com/physical-oil-prices-hit-record-highs-near-150-barrel-hormuz/">Reuters, citing a Platts spokesperson</a></td></tr><tr><td>Brent spot at $138.21, the highest of 2026 in the EIA daily series</td><td>7&nbsp;April&nbsp;2026</td><td><a href="https://www.eia.gov/dnav/pet/hist/RBRTED.htm">US Energy Information Administration</a></td></tr><tr><td>Brent futures briefly about $126, the highest futures price found</td><td>30&nbsp;April&nbsp;2026</td><td><a href="https://www.euronews.com/business/2026/04/30/oil-temporarily-surges-above-126-per-barrel-as-us-iran-conflict-seemingly-intensifies">Euronews</a></td></tr><tr><td>December 2026 Brent contract at about $83</td><td>17&nbsp;March&nbsp;2026</td><td><a href="https://www.mufgamericas.com/sites/default/files/document/mufgamericas_com/2026-03/Chart_of_the_Day_3_18_Brent_Forward_Curve_Believes_Hormuz_Closure_is_Relatively_Transitory.pdf">MUFG Americas chart, Bloomberg data</a></td></tr><tr><td>December 2026 Brent contract at $117.15</td><td>30&nbsp;October&nbsp;2026</td><td><a href="https://tribune.com.pk/story/2637734/oil-set-for-fourth-monthly-gain-as-hormuz-tanker-attack-highlights-supply-risks-from-war">Reuters in The Express Tribune</a></td></tr><tr><td>China&rsquo;s crude imports at 8.1 million barrels a day in the second quarter, 32% below the first</td><td>31&nbsp;July&nbsp;2026</td><td><a href="https://www.eia.gov/todayinenergy/detail.php?id=67905">US Energy Information Administration</a></td></tr><tr><td>China&rsquo;s net crude imports down 30% on a year earlier in the second quarter</td><td>13&nbsp;August&nbsp;2026</td><td><a href="https://www.energypolicy.columbia.edu/how-china-is-managing-lower-oil-imports/">Columbia Center on Global Energy Policy</a></td></tr><tr><td>Beijing did not directly order the import cut</td><td>6&nbsp;October&nbsp;2026</td><td><a href="https://www.cfr.org/articles/the-import-cut-beijing-did-not-order">Zongyuan Zoe Liu, Council on Foreign Relations</a></td></tr><tr><td>The fall followed government levers: stock draws, capped pump prices and limits on product exports</td><td>October&nbsp;2026</td><td><a href="https://www.oxfordenergy.org/wpcms/wp-content/uploads/2026/10/Comment-Why-China-isnt-the-new-OPEC.pdf">Erica Downs and Michal Meidan, Oxford Institute for Energy Studies</a></td></tr></tbody></table></div>
+<p class="note"><a href="https://www.youtube.com/watch?v=NEpF32PjoFw&amp;t=3203s">At 53:23</a> he says analysts told him oil would have to reach $210 to $220. No published source for that number was found; the published figures ran from $150 to $250.</p>
+<h3>Futures against the official forecast, 2004 to early 2024</h3>
+<p>Typical miss in dollars a barrel for the US benchmark, on the same months for all three. The p-values test the futures&rsquo; lead over the EIA forecast: a small
+one means a lead this large would be unusual if the two were equally accurate.</p>
+<div class="scroll"><table><thead><tr><th></th><th>Forecasts</th><th>Futures price</th><th>EIA forecast</th><th>Today&rsquo;s price, unchanged</th><th>p-value, misses in dollars</th><th>p-value, misses in percent</th></tr></thead><tbody><tr><td>One month ahead</td><td>223</td><td>$8.38</td><td>$9.25</td><td>$8.42</td><td>0.04</td><td>0.36</td></tr><tr><td>Three months ahead</td><td>227</td><td>$14.55</td><td>$15.77</td><td>$14.84</td><td>0.09</td><td>0.03</td></tr></tbody></table></div>
+<p class="files"><a href="data/oil-sources.csv">The sources (CSV)</a><a href="data/oil-futures-vs-eia.json">The comparison at every horizon (JSON)</a></p>
+
+<h2 id="rerun">Rerunning the numbers</h2>
+<p>One script recomputes the close-race counts, the race list, the weather averages and the refit from the scored rows in this folder. It needs Python with
+numpy and scipy.</p>
+<pre>python reports/whitepaper/posthoc_checks.py</pre>
+<p>It rewrites <a href="reports/whitepaper/posthoc.json">posthoc.json</a> and <a href="reports/whitepaper/close-races.csv">close-races.csv</a>, which should come out unchanged.</p>
+<p>What is here: one line per race and date on Polymarket and on Kalshi, one line per city-day, and the results files of the weather study and of the Fed and
+data-release counts, all under <code>studies/</code>.</p>
+<p>What is not here: the code that collected the prices, polls and forecasts; the studies&rsquo; own scoring code and the methods written before scoring; the raw
+downloads; and the oil comparison&rsquo;s code and inputs, which are the EIA&rsquo;s published forecasts and prices. Earlier studies, including the accuracy and
+election-clock figures, are on the <a href="https://samueljwebber.github.io/market-calibration-atlas/">Market Calibration Atlas</a>.</p>
+
+<h2 id="limits">Limits</h2>
+<ul>
+<li>The weather, Fed, oil and midterm tests each had a written method before scoring. The close-race counts by date, the weather refit and the election-clock
+correction came after the data were seen.</li>
+<li>Winners were checked by hand against Wikipedia and a news report for 23 of the 39 day-before races: all 20 the favorite lost, and three it won. The
+other 16 rest on the automatic match.</li>
+<li>The times and the quotation from the show come from the video&rsquo;s automatic captions.</li>
+<li>Nothing here shows that a price caused an outcome, and nothing here is a trading result.</li>
+</ul>
+<p class="note">Assembled on 31 December 2026. Prices come from Polymarket&rsquo;s and Kalshi&rsquo;s public market data; NOAA and EIA data are US government works.</p>
+</main></body></html>

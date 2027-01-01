@@ -1,0 +1,1640 @@
+{
+ "title": "Kalshi midnight daily-high prices vs NBM: out-of-sample replication on 2026 data",
+ "spec_sha256": "673a7bccc6af55e9232c5dee4668c4dce61d7603ffc8abbe4d59fc4343014aab",
+ "amendments": {
+  "SPEC-AMENDMENT-1.md": "7dc6c9f5b25da13d028af9880da3d7ade23649f601338349f5f4e20e3809ba8a",
+  "SPEC-AMENDMENT-2.md": "7f5b5ee5c8352497a09ff7f213ee89cc0d15b1672e238b89d37622ae8b014ae2"
+ },
+ "generated_at": "2026-12-10T05:00:52+00:00",
+ "window": {
+  "first": "2026-01-25",
+  "last_listed": "2026-12-08",
+  "first_scored": "2026-01-25",
+  "last_scored": "2026-12-08"
+ },
+ "decision": "replicates: the market beats NBM (interval entirely above 0)",
+ "primary": {
+  "label": "P minus M ladder log loss per city-day (six cities, 6 h freshness, price at 23:59 civil)",
+  "mean": 0.28333686215560355,
+  "ci95": [
+   0.2462619333208658,
+   0.3219273006621186
+  ],
+  "n": 1584,
+  "weeks": 46
+ },
+ "original": {
+  "label": "the original 741 held-out city-days, recomputed from its rows",
+  "mean": 0.22859945268987747,
+  "ci95": [
+   0.16869463156260342,
+   0.2839825848860869
+  ],
+  "n": 741,
+  "weeks": 30
+ },
+ "vs_original": {
+  "new_minus_original": 0.05473740946572608,
+  "new_point_inside_original_interval": true
+ },
+ "means": {
+  "M": {
+   "logloss": 1.172493470653633,
+   "brier": 0.10309565197479552
+  },
+  "P": {
+   "logloss": 1.4558303328092366,
+   "brier": 0.12116632550206072
+  },
+  "E": {
+   "logloss": 1.482579732560479,
+   "brier": 0.12185901257042643
+  },
+  "B": {
+   "logloss": 1.177885424824877,
+   "brier": 0.10329989068162762
+  }
+ },
+ "secondary": {
+  "logloss": {
+   "P_minus_M": {
+    "mean": 0.28333686215560355,
+    "ci95": [
+     0.2462619333208658,
+     0.3219273006621186
+    ],
+    "n": 1584,
+    "weeks": 46
+   },
+   "B_minus_M": {
+    "mean": 0.005391954171243776,
+    "ci95": [
+     0.002466900769589153,
+     0.008187108506920414
+    ],
+    "n": 1584,
+    "weeks": 46
+   },
+   "E_minus_M": {
+    "mean": 0.31008626190684624,
+    "ci95": [
+     0.26750902849494457,
+     0.35488866308092964
+    ],
+    "n": 1584,
+    "weeks": 46
+   }
+  },
+  "brier": {
+   "P_minus_M": {
+    "mean": 0.01807067352726521,
+    "ci95": [
+     0.015242763881420682,
+     0.021096181012348905
+    ],
+    "n": 1584,
+    "weeks": 46
+   },
+   "B_minus_M": {
+    "mean": 0.00020423870683209763,
+    "ci95": [
+     6.299056990456186e-05,
+     0.00034390022421357843
+    ],
+    "n": 1584,
+    "weeks": 46
+   },
+   "E_minus_M": {
+    "mean": 0.01876336059563093,
+    "ci95": [
+     0.015819022997654943,
+     0.02194620976533998
+    ],
+    "n": 1584,
+    "weeks": 46
+   }
+  },
+  "per_city": {
+   "KXHIGHAUS": {
+    "station": "KAUS",
+    "n": 250,
+    "means": {
+     "M": {
+      "logloss": 1.1808247531829112,
+      "brier": 0.10173593153164057
+     },
+     "P": {
+      "logloss": 1.5087470519750197,
+      "brier": 0.12412433368999375
+     },
+     "E": {
+      "logloss": 1.4900868288125202,
+      "brier": 0.12258557012108838
+     },
+     "B": {
+      "logloss": 1.1861478660447073,
+      "brier": 0.10204953473134969
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.3279222987921083,
+     "ci95": [
+      0.25224619731511255,
+      0.4066114056752041
+     ],
+     "n": 250,
+     "weeks": 46
+    },
+    "B_minus_M": {
+     "mean": 0.005323112861795878,
+     "ci95": [
+      -0.00355999797853557,
+      0.012370859498575746
+     ],
+     "n": 250,
+     "weeks": 46
+    },
+    "E_minus_M": {
+     "mean": 0.309262075629609,
+     "ci95": [
+      0.21962936133390618,
+      0.4113410045720897
+     ],
+     "n": 250,
+     "weeks": 46
+    }
+   },
+   "KXHIGHCHI": {
+    "station": "KMDW",
+    "n": 287,
+    "means": {
+     "M": {
+      "logloss": 1.2604158735629845,
+      "brier": 0.10978506483728556
+     },
+     "P": {
+      "logloss": 1.5282990186241177,
+      "brier": 0.1260231546352953
+     },
+     "E": {
+      "logloss": 1.5919339226086429,
+      "brier": 0.12765260597585182
+     },
+     "B": {
+      "logloss": 1.26487946207228,
+      "brier": 0.10989766123828795
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.2678831450611332,
+     "ci95": [
+      0.20908102280040936,
+      0.3288081907165132
+     ],
+     "n": 287,
+     "weeks": 46
+    },
+    "B_minus_M": {
+     "mean": 0.004463588509295671,
+     "ci95": [
+      -0.0008383032670733473,
+      0.00915329420069627
+     ],
+     "n": 287,
+     "weeks": 46
+    },
+    "E_minus_M": {
+     "mean": 0.3315180490456588,
+     "ci95": [
+      0.24907425050579285,
+      0.414339905988657
+     ],
+     "n": 287,
+     "weeks": 46
+    }
+   },
+   "KXHIGHMIA": {
+    "station": "KMIA",
+    "n": 269,
+    "means": {
+     "M": {
+      "logloss": 1.0589236246253582,
+      "brier": 0.09707228620920547
+     },
+     "P": {
+      "logloss": 1.221092166705452,
+      "brier": 0.10750014223361046
+     },
+     "E": {
+      "logloss": 1.220610410758248,
+      "brier": 0.10727609848403542
+     },
+     "B": {
+      "logloss": 1.063537428643457,
+      "brier": 0.09712170398863633
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.16216854208009382,
+     "ci95": [
+      0.11289926232408558,
+      0.21201063234726986
+     ],
+     "n": 269,
+     "weeks": 45
+    },
+    "B_minus_M": {
+     "mean": 0.004613804018098707,
+     "ci95": [
+      0.0010228999099558074,
+      0.007937344227202289
+     ],
+     "n": 269,
+     "weeks": 45
+    },
+    "E_minus_M": {
+     "mean": 0.16168678613288978,
+     "ci95": [
+      0.10156234582249071,
+      0.22964810814433861
+     ],
+     "n": 269,
+     "weeks": 45
+    }
+   },
+   "KXHIGHDEN": {
+    "station": "KDEN",
+    "n": 247,
+    "means": {
+     "M": {
+      "logloss": 1.2244708472807309,
+      "brier": 0.10773518480875444
+     },
+     "P": {
+      "logloss": 1.4675639694851854,
+      "brier": 0.12282896054892717
+     },
+     "E": {
+      "logloss": 1.4713308606693618,
+      "brier": 0.1221177434932411
+     },
+     "B": {
+      "logloss": 1.2288762564835802,
+      "brier": 0.10790370451435606
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.2430931222044546,
+     "ci95": [
+      0.18608901100643985,
+      0.3008092575928494
+     ],
+     "n": 247,
+     "weeks": 40
+    },
+    "B_minus_M": {
+     "mean": 0.004405409202849152,
+     "ci95": [
+      -0.0013985852899706394,
+      0.009475349509603643
+     ],
+     "n": 247,
+     "weeks": 40
+    },
+    "E_minus_M": {
+     "mean": 0.24686001338863114,
+     "ci95": [
+      0.18587895285984163,
+      0.3129003397274337
+     ],
+     "n": 247,
+     "weeks": 40
+    }
+   },
+   "KXHIGHPHIL": {
+    "station": "KPHL",
+    "n": 254,
+    "means": {
+     "M": {
+      "logloss": 1.2239590705952446,
+      "brier": 0.10550015231162195
+     },
+     "P": {
+      "logloss": 1.529745112138946,
+      "brier": 0.124106631083787
+     },
+     "E": {
+      "logloss": 1.567501197492283,
+      "brier": 0.12581545336470856
+     },
+     "B": {
+      "logloss": 1.2285825796412568,
+      "brier": 0.10569181888123971
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.3057860415437019,
+     "ci95": [
+      0.22084585536293472,
+      0.39153567580561904
+     ],
+     "n": 254,
+     "weeks": 45
+    },
+    "B_minus_M": {
+     "mean": 0.004623509046012371,
+     "ci95": [
+      -0.0028377845630717827,
+      0.011557799423745631
+     ],
+     "n": 254,
+     "weeks": 45
+    },
+    "E_minus_M": {
+     "mean": 0.3435421268970388,
+     "ci95": [
+      0.23911455912488366,
+      0.4607528219748317
+     ],
+     "n": 254,
+     "weeks": 45
+    }
+   },
+   "KXHIGHLAX": {
+    "station": "KLAX",
+    "n": 277,
+    "means": {
+     "M": {
+      "logloss": 1.0906272753548607,
+      "brier": 0.09689942928402312
+     },
+     "P": {
+      "logloss": 1.4827051048413513,
+      "brier": 0.1225572381975736
+     },
+     "E": {
+      "logloss": 1.549066159356128,
+      "brier": 0.12550363601639664
+     },
+     "B": {
+      "logloss": 1.0993832559973657,
+      "brier": 0.09729364259078728
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.3920778294864908,
+     "ci95": [
+      0.30509936003202365,
+      0.47968299938741615
+     ],
+     "n": 277,
+     "weeks": 45
+    },
+    "B_minus_M": {
+     "mean": 0.008755980642504978,
+     "ci95": [
+      0.0021426643234696862,
+      0.014155894744469115
+     ],
+     "n": 277,
+     "weeks": 45
+    },
+    "E_minus_M": {
+     "mean": 0.4584388840012673,
+     "ci95": [
+      0.3609235422578412,
+      0.5601438583290974
+     ],
+     "n": 277,
+     "weeks": 45
+    }
+   }
+  },
+  "season": {
+   "winter": {
+    "n": 224,
+    "means": {
+     "M": {
+      "logloss": 1.206804747081248,
+      "brier": 0.10566645223576976
+     },
+     "P": {
+      "logloss": 1.442495034957367,
+      "brier": 0.11974674229653252
+     },
+     "E": {
+      "logloss": 1.4589022059409464,
+      "brier": 0.12129962086627814
+     },
+     "B": {
+      "logloss": 1.2118078651782977,
+      "brier": 0.1057958955336905
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.2356902878761191,
+     "ci95": [
+      0.15854797976507,
+      0.30546453879443825
+     ],
+     "n": 224,
+     "weeks": 7
+    },
+    "B_minus_M": {
+     "mean": 0.0050031180970497875,
+     "ci95": [
+      0.00045344154510108814,
+      0.008741822806548179
+     ],
+     "n": 224,
+     "weeks": 7
+    },
+    "E_minus_M": {
+     "mean": 0.2520974588596987,
+     "ci95": [
+      0.18571249250276153,
+      0.3224940356840128
+     ],
+     "n": 224,
+     "weeks": 7
+    }
+   },
+   "spring": {
+    "n": 505,
+    "means": {
+     "M": {
+      "logloss": 1.242851447473831,
+      "brier": 0.10624556072219547
+     },
+     "P": {
+      "logloss": 1.4708193737725173,
+      "brier": 0.12075699304573538
+     },
+     "E": {
+      "logloss": 1.5695412874749277,
+      "brier": 0.12469371789031114
+     },
+     "B": {
+      "logloss": 1.245695177598635,
+      "brier": 0.10637212302043024
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.22796792629868667,
+     "ci95": [
+      0.1724712111932201,
+      0.28130465952488604
+     ],
+     "n": 505,
+     "weeks": 14
+    },
+    "B_minus_M": {
+     "mean": 0.002843730124803948,
+     "ci95": [
+      -0.0015653602876995174,
+      0.0069887446313781805
+     ],
+     "n": 505,
+     "weeks": 14
+    },
+    "E_minus_M": {
+     "mean": 0.3266898400010969,
+     "ci95": [
+      0.24657057890895157,
+      0.39708920933733566
+     ],
+     "n": 505,
+     "weeks": 14
+    }
+   },
+   "summer": {
+    "n": 458,
+    "means": {
+     "M": {
+      "logloss": 1.1444174650070749,
+      "brier": 0.10218918687435662
+     },
+     "P": {
+      "logloss": 1.4085906011982063,
+      "brier": 0.11934366864487143
+     },
+     "E": {
+      "logloss": 1.3583274477799958,
+      "brier": 0.11501058892823866
+     },
+     "B": {
+      "logloss": 1.148969615997222,
+      "brier": 0.10238111008397573
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.26417313619113164,
+     "ci95": [
+      0.2121820205339064,
+      0.3119445097486218
+     ],
+     "n": 458,
+     "weeks": 14
+    },
+    "B_minus_M": {
+     "mean": 0.004552150990147407,
+     "ci95": [
+      -0.0022956647565521558,
+      0.009969691832480835
+     ],
+     "n": 458,
+     "weeks": 14
+    },
+    "E_minus_M": {
+     "mean": 0.21390998277292111,
+     "ci95": [
+      0.178881263256988,
+      0.24632312759864344
+     ],
+     "n": 458,
+     "weeks": 14
+    }
+   },
+   "autumn": {
+    "n": 397,
+    "means": {
+     "M": {
+      "logloss": 1.0960257285179609,
+      "brier": 0.0986840596324928
+     },
+     "P": {
+      "logloss": 1.4987860963110347,
+      "brier": 0.12459069922769125
+     },
+     "E": {
+      "logloss": 1.5286646876245604,
+      "brier": 0.126469480034682
+     },
+     "B": {
+      "logloss": 1.1058473609789115,
+      "brier": 0.09904351560799324
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.40276036779307384,
+     "ci95": [
+      0.32173793006716583,
+      0.49052429152891885
+     ],
+     "n": 397,
+     "weeks": 14
+    },
+    "B_minus_M": {
+     "mean": 0.009821632460950839,
+     "ci95": [
+      0.004033907739023772,
+      0.015978643906524856
+     ],
+     "n": 397,
+     "weeks": 14
+    },
+    "E_minus_M": {
+     "mean": 0.4326389591065997,
+     "ci95": [
+      0.3475211267960463,
+      0.5469023580925835
+     ],
+     "n": 397,
+     "weeks": 14
+    }
+   }
+  },
+  "freshness_2h": {
+   "n": 1122,
+   "means": {
+    "M": {
+     "logloss": 1.202783132399485,
+     "brier": 0.10422762030621364
+    },
+    "P": {
+     "logloss": 1.4695431040164737,
+     "brier": 0.121448101037725
+    },
+    "E": {
+     "logloss": 1.5113247164496635,
+     "brier": 0.12285588169305546
+    },
+    "B": {
+     "logloss": 1.2068700928060025,
+     "brier": 0.10441770919823767
+    }
+   },
+   "P_minus_M": {
+    "mean": 0.26675997161698867,
+    "ci95": [
+     0.2277473032870222,
+     0.3083506100827226
+    ],
+    "n": 1122,
+    "weeks": 46
+   },
+   "B_minus_M": {
+    "mean": 0.004086960406517721,
+    "ci95": [
+     0.0008550233029266305,
+     0.0069638860721410786
+    ],
+    "n": 1122,
+    "weeks": 46
+   },
+   "E_minus_M": {
+    "mean": 0.30854158405017845,
+    "ci95": [
+     0.26487119321335967,
+     0.3531650943246529
+    ],
+    "n": 1122,
+    "weeks": 46
+   }
+  },
+  "simultaneous_price_0230z": {
+   "n": 1483,
+   "P_minus_MA": {
+    "mean": 0.2578595834542353,
+    "ci95": [
+     0.21852262275075193,
+     0.29937388715736807
+    ],
+    "n": 1483,
+    "weeks": 46
+   },
+   "B_minus_MA": {
+    "mean": 0.004822117580912917,
+    "ci95": [
+     0.002040803585743933,
+     0.007454692659103597
+    ],
+    "n": 1483,
+    "weeks": 46
+   },
+   "means": {
+    "M": {
+     "logloss": 1.1871959798042888,
+     "brier": 0.10379439301729021
+    },
+    "P": {
+     "logloss": 1.4450555632585242,
+     "brier": 0.12067052026223077
+    },
+    "E": {
+     "logloss": 1.4766867732520164,
+     "brier": 0.121541869038662
+    },
+    "B": {
+     "logloss": 1.192018097385202,
+     "brier": 0.10397709824744547
+    }
+   },
+   "exclusions": {
+    "KXHIGHAUS": {
+     "bulletin_not_in_bucket_by_price_time": 18,
+     "one_or_more_prices_older_than_freshness_limit": 55,
+     "missing_asof_forecast_or_cli": 2,
+     "incomplete_or_unrecognized_six_contract_ladder": 3
+    },
+    "KXHIGHCHI": {
+     "bulletin_not_in_bucket_by_price_time": 18,
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 33
+    },
+    "KXHIGHMIA": {
+     "bulletin_not_in_bucket_by_price_time": 17,
+     "invalid_resolved_outcome_vector": 1,
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 49
+    },
+    "KXHIGHDEN": {
+     "bulletin_not_in_bucket_by_price_time": 16,
+     "one_or_more_prices_older_than_freshness_limit": 20,
+     "missing_asof_forecast_or_cli": 49,
+     "incomplete_or_unrecognized_six_contract_ladder": 3
+    },
+    "KXHIGHPHIL": {
+     "bulletin_not_in_bucket_by_price_time": 17,
+     "one_or_more_prices_older_than_freshness_limit": 46,
+     "missing_asof_forecast_or_cli": 2,
+     "incomplete_or_unrecognized_six_contract_ladder": 14
+    },
+    "KXHIGHLAX": {
+     "bulletin_not_in_bucket_by_price_time": 18,
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 38
+    }
+   },
+   "rows_with_M_and_MA": {
+    "n": 1406,
+    "P_minus_M": {
+     "mean": 0.2723497035182348,
+     "ci95": [
+      0.236958406698779,
+      0.31134520362248636
+     ],
+     "n": 1406,
+     "weeks": 46
+    },
+    "P_minus_MA": {
+     "mean": 0.2506647163652837,
+     "ci95": [
+      0.21153087431385714,
+      0.29252173164763023
+     ],
+     "n": 1406,
+     "weeks": 46
+    },
+    "MA_minus_M": {
+     "mean": 0.02168498715295101,
+     "ci95": [
+      0.00677434339801915,
+      0.03648315920382162
+     ],
+     "n": 1406,
+     "weeks": 46
+    }
+   }
+  },
+  "rule_G": {
+   "all": {
+    "n": 1584,
+    "means": {
+     "M": {
+      "logloss": 1.172493470653633,
+      "brier": 0.10309565197479552
+     },
+     "P": {
+      "logloss": 1.4558303328092366,
+      "brier": 0.12116632550206072
+     },
+     "E": {
+      "logloss": 1.482579732560479,
+      "brier": 0.12185901257042643
+     },
+     "B": {
+      "logloss": 1.177885424824877,
+      "brier": 0.10329989068162762
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.28333686215560355,
+     "ci95": [
+      0.2462619333208658,
+      0.3219273006621186
+     ],
+     "n": 1584,
+     "weeks": 46
+    },
+    "B_minus_M": {
+     "mean": 0.005391954171243776,
+     "ci95": [
+      0.002466900769589153,
+      0.008187108506920414
+     ],
+     "n": 1584,
+     "weeks": 46
+    },
+    "E_minus_M": {
+     "mean": 0.31008626190684624,
+     "ci95": [
+      0.26750902849494457,
+      0.35488866308092964
+     ],
+     "n": 1584,
+     "weeks": 46
+    }
+   },
+   "rows_failing_frozen_rule": {
+    "n": 0
+   },
+   "exclusions": {
+    "KXHIGHAUS": {
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 64,
+     "fails_rule_G": 2
+    },
+    "KXHIGHCHI": {
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 29
+    },
+    "KXHIGHMIA": {
+     "invalid_resolved_outcome_vector": 1,
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 46
+    },
+    "KXHIGHDEN": {
+     "missing_asof_forecast_or_cli": 49,
+     "one_or_more_prices_older_than_freshness_limit": 21,
+     "fails_rule_G": 1
+    },
+    "KXHIGHPHIL": {
+     "one_or_more_prices_older_than_freshness_limit": 50,
+     "missing_asof_forecast_or_cli": 2,
+     "fails_rule_G": 12
+    },
+    "KXHIGHLAX": {
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 39
+    }
+   }
+  },
+  "pooled_with_original": {
+   "label": "POOLED: original 741 + new city-days; not an independent test",
+   "mean": 0.2658915200420109,
+   "ci95": [
+    0.23493917078562349,
+    0.2978391018278647
+   ],
+   "n": 2325,
+   "weeks": 76
+  },
+  "spec_as_written_close_minus_24h": {
+   "n": 339,
+   "means": {
+    "M": {
+     "logloss": 1.2484399066779255,
+     "brier": 0.10761601174241826
+    },
+    "P": {
+     "logloss": 1.5072277070787965,
+     "brier": 0.12256735880800065
+    },
+    "E": {
+     "logloss": 1.5638641870568213,
+     "brier": 0.12575820026290666
+    },
+    "B": {
+     "logloss": 1.2515504750249196,
+     "brier": 0.10772734230403366
+    }
+   },
+   "P_minus_M": {
+    "mean": 0.25878780040087107,
+    "ci95": [
+     0.20171940581288686,
+     0.33455945096839795
+    ],
+    "n": 339,
+    "weeks": 38
+   },
+   "B_minus_M": {
+    "mean": 0.003110568346994111,
+    "ci95": [
+     -0.0021887341772625656,
+     0.008578204256983607
+    ],
+    "n": 339,
+    "weeks": 38
+   },
+   "E_minus_M": {
+    "mean": 0.3154242803788958,
+    "ci95": [
+     0.24733544848283434,
+     0.4234704580996872
+    ],
+    "n": 339,
+    "weeks": 38
+   },
+   "exclusions": {
+    "KXHIGHAUS": {
+     "one_or_more_prices_after_midnight_cutoff": 264,
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 1
+    },
+    "KXHIGHCHI": {
+     "one_or_more_prices_after_midnight_cutoff": 264,
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 1
+    },
+    "KXHIGHMIA": {
+     "one_or_more_prices_after_midnight_cutoff": 263,
+     "invalid_resolved_outcome_vector": 1,
+     "missing_asof_forecast_or_cli": 2
+    },
+    "KXHIGHDEN": {
+     "one_or_more_prices_after_midnight_cutoff": 217,
+     "missing_asof_forecast_or_cli": 49,
+     "one_or_more_prices_older_than_freshness_limit": 1
+    },
+    "KXHIGHPHIL": {
+     "one_or_more_prices_after_midnight_cutoff": 264,
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 1
+    },
+    "KXHIGHLAX": {
+     "one_or_more_prices_after_midnight_cutoff": 230,
+     "missing_asof_forecast_or_cli": 2,
+     "one_or_more_prices_older_than_freshness_limit": 3
+    }
+   }
+  },
+  "settlement_source": {
+   "through_2026-08-13_nws_cli": {
+    "n": 1087,
+    "means": {
+     "M": {
+      "logloss": 1.2039545944893164,
+      "brier": 0.1045799186587187
+     },
+     "P": {
+      "logloss": 1.443682773751962,
+      "brier": 0.1198431018239207
+     },
+     "E": {
+      "logloss": 1.4768979993145663,
+      "brier": 0.12061518604377358
+     },
+     "B": {
+      "logloss": 1.207457010282587,
+      "brier": 0.10473401642459869
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.23972817926264545,
+     "ci95": [
+      0.2036413048830891,
+      0.2759120255750694
+     ],
+     "n": 1087,
+     "weeks": 29
+    },
+    "B_minus_M": {
+     "mean": 0.0035024157932706857,
+     "ci95": [
+      -1.1127268436565909e-05,
+      0.00673020855418887
+     ],
+     "n": 1087,
+     "weeks": 29
+    },
+    "E_minus_M": {
+     "mean": 0.27294340482524987,
+     "ci95": [
+      0.22969560829709534,
+      0.3156875671818221
+     ],
+     "n": 1087,
+     "weeks": 29
+    }
+   },
+   "from_2026-08-14_weather_company": {
+    "n": 497,
+    "means": {
+     "M": {
+      "logloss": 1.1036841313993313,
+      "brier": 0.09984937856347863
+     },
+     "P": {
+      "logloss": 1.4823985354153884,
+      "brier": 0.12406037809388806
+     },
+     "E": {
+      "logloss": 1.4950063805248806,
+      "brier": 0.12457941384702934
+     },
+     "B": {
+      "logloss": 1.1132087379183755,
+      "brier": 0.1001632816622925
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.3787144040160572,
+     "ci95": [
+      0.31291708961615905,
+      0.4528013711249633
+     ],
+     "n": 497,
+     "weeks": 18
+    },
+    "B_minus_M": {
+     "mean": 0.009524606519044077,
+     "ci95": [
+      0.004552833028380084,
+      0.014170688337035336
+     ],
+     "n": 497,
+     "weeks": 18
+    },
+    "E_minus_M": {
+     "mean": 0.39132224912554897,
+     "ci95": [
+      0.31188911317170087,
+      0.49538761619697513
+     ],
+     "n": 497,
+     "weeks": 18
+    }
+   }
+  },
+  "nbm_version_token": {
+   "V4.3": {
+    "first_date": "2026-01-25",
+    "last_date": "2026-05-05",
+    "bulletins": 100,
+    "n": 593,
+    "means": {
+     "M": {
+      "logloss": 1.2495197268544467,
+      "brier": 0.10682485617867167
+     },
+     "P": {
+      "logloss": 1.44873616587166,
+      "brier": 0.1192047651782443
+     },
+     "E": {
+      "logloss": 1.5239123670623214,
+      "brier": 0.12280423322093884
+     },
+     "B": {
+      "logloss": 1.251444123030694,
+      "brier": 0.10689449544145359
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.1992164390172135,
+     "ci95": [
+      0.15154738120323524,
+      0.24426610111820893
+     ],
+     "n": 593,
+     "weeks": 15
+    },
+    "B_minus_M": {
+     "mean": 0.001924396176247388,
+     "ci95": [
+      -0.0018833063854067865,
+      0.005409670992932335
+     ],
+     "n": 593,
+     "weeks": 15
+    },
+    "E_minus_M": {
+     "mean": 0.27439264020787457,
+     "ci95": [
+      0.20974083314229117,
+      0.3335326728356155
+     ],
+     "n": 593,
+     "weeks": 15
+    }
+   },
+   "V5.0": {
+    "first_date": "2026-05-06",
+    "last_date": "2026-11-03",
+    "bulletins": 181,
+    "n": 876,
+    "means": {
+     "M": {
+      "logloss": 1.1332705619599326,
+      "brier": 0.10096380189163404
+     },
+     "P": {
+      "logloss": 1.4571144856352833,
+      "brier": 0.12214262825990965
+     },
+     "E": {
+      "logloss": 1.4460402466804323,
+      "brier": 0.12023453322303676
+     },
+     "B": {
+      "logloss": 1.1403461607426681,
+      "brier": 0.10128047855156377
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.32384392367535075,
+     "ci95": [
+      0.27645184074103246,
+      0.3770616949519453
+     ],
+     "n": 876,
+     "weeks": 27
+    },
+    "B_minus_M": {
+     "mean": 0.007075598782735639,
+     "ci95": [
+      0.0026088712342275822,
+      0.011187248597800658
+     ],
+     "n": 876,
+     "weeks": 27
+    },
+    "E_minus_M": {
+     "mean": 0.31276968472049954,
+     "ci95": [
+      0.2585161529671625,
+      0.3811378916214739
+     ],
+     "n": 876,
+     "weeks": 27
+    }
+   },
+   "none": {
+    "first_date": "2026-11-04",
+    "last_date": "2026-12-08",
+    "bulletins": 35,
+    "n": 115,
+    "means": {
+     "M": {
+      "logloss": 1.0740821496849289,
+      "brier": 0.10010506571349895
+     },
+     "P": {
+      "logloss": 1.4826296642732864,
+      "brier": 0.12384427381638663
+     },
+     "E": {
+      "logloss": 1.5477826662242085,
+      "brier": 0.1293592565926832
+     },
+     "B": {
+      "logloss": 1.0845296622158767,
+      "brier": 0.10014688549344603
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.4085475145883578,
+     "ci95": [
+      0.27402177669548156,
+      0.5651219771408031
+     ],
+     "n": 115,
+     "weeks": 6
+    },
+    "B_minus_M": {
+     "mean": 0.010447512530948012,
+     "ci95": [
+      0.0038125851499244616,
+      0.017571098725006826
+     ],
+     "n": 115,
+     "weeks": 6
+    },
+    "E_minus_M": {
+     "mean": 0.4737005165392803,
+     "ci95": [
+      0.3434299309248681,
+      0.7212517157249634
+     ],
+     "n": 115,
+     "weeks": 6
+    }
+   }
+  },
+  "post_hoc_duplicate_blocks_dropped": {
+   "label": "POST HOC, not in the SPEC: identical duplicate KDEN blocks dropped before the frozen rules",
+   "all": {
+    "n": 1628,
+    "means": {
+     "M": {
+      "logloss": 1.1712947610474436,
+      "brier": 0.10296158944353
+     },
+     "P": {
+      "logloss": 1.4551618871574301,
+      "brier": 0.12110106738338836
+     },
+     "E": {
+      "logloss": 1.4842874130564825,
+      "brier": 0.1219614168705427
+     },
+     "B": {
+      "logloss": 1.176840893161256,
+      "brier": 0.10317200714874952
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.28386712610998666,
+     "ci95": [
+      0.24628248528759236,
+      0.32243063795405047
+     ],
+     "n": 1628,
+     "weeks": 46
+    },
+    "B_minus_M": {
+     "mean": 0.005546132113812279,
+     "ci95": [
+      0.0026914258799171915,
+      0.008285271349152757
+     ],
+     "n": 1628,
+     "weeks": 46
+    },
+    "E_minus_M": {
+     "mean": 0.3129926520090389,
+     "ci95": [
+      0.27084363138765394,
+      0.3564653146906032
+     ],
+     "n": 1628,
+     "weeks": 46
+    }
+   },
+   "rows_added": {
+    "n": 44,
+    "means": {
+     "M": {
+      "logloss": 1.1281412152246268,
+      "brier": 0.09813533831797132
+     },
+     "P": {
+      "logloss": 1.4310978436924058,
+      "brier": 0.11875177511118334
+     },
+     "E": {
+      "logloss": 1.5120161788774737,
+      "brier": 0.12441849650291115
+     },
+     "B": {
+      "logloss": 1.1392377532709048,
+      "brier": 0.09856819996513856
+     }
+    },
+    "P_minus_M": {
+     "mean": 0.30295662846777943,
+     "ci95": [
+      0.16816248552244195,
+      0.4208266754954751
+     ],
+     "n": 44,
+     "weeks": 8
+    },
+    "B_minus_M": {
+     "mean": 0.011096538046278387,
+     "ci95": [
+      0.0018108464895477572,
+      0.01921346284239392
+     ],
+     "n": 44,
+     "weeks": 8
+    },
+    "E_minus_M": {
+     "mean": 0.3838749636528471,
+     "ci95": [
+      0.23020631098587854,
+      0.5196794504691564
+     ],
+     "n": 44,
+     "weeks": 8
+    }
+   },
+   "rows_added_by_series": {
+    "KXHIGHDEN": 44
+   },
+   "rows_lost": 0
+  }
+ },
+ "timing": {
+  "per_city_cutoff_minus_posted_hours": {
+   "KXHIGHAUS": {
+    "n": 250,
+    "median_h": 2.9009722222222223,
+    "p05_h": 2.5222361111111113,
+    "p95_h": 3.821083333333333,
+    "min_h": -10.620555555555555,
+    "max_h": 3.9525,
+    "posted_after_cutoff": 3
+   },
+   "KXHIGHCHI": {
+    "n": 287,
+    "median_h": 2.9047222222222224,
+    "p05_h": 2.5218611111111113,
+    "p95_h": 3.7810277777777777,
+    "min_h": -10.620555555555555,
+    "max_h": 3.9525,
+    "posted_after_cutoff": 3
+   },
+   "KXHIGHMIA": {
+    "n": 269,
+    "median_h": 1.9047222222222222,
+    "p05_h": 1.5242777777777776,
+    "p95_h": 2.8045,
+    "min_h": -11.620555555555555,
+    "max_h": 2.952777777777778,
+    "posted_after_cutoff": 3
+   },
+   "KXHIGHDEN": {
+    "n": 247,
+    "median_h": 3.9027777777777777,
+    "p05_h": 3.5241111111111114,
+    "p95_h": 4.844416666666667,
+    "min_h": -9.620555555555555,
+    "max_h": 4.9527777777777775,
+    "posted_after_cutoff": 2
+   },
+   "KXHIGHPHIL": {
+    "n": 254,
+    "median_h": 1.901388888888889,
+    "p05_h": 1.5040694444444445,
+    "p95_h": 2.806388888888889,
+    "min_h": -11.620555555555555,
+    "max_h": 2.9525,
+    "posted_after_cutoff": 3
+   },
+   "KXHIGHLAX": {
+    "n": 277,
+    "median_h": 4.913333333333333,
+    "p05_h": 4.5231111111111115,
+    "p95_h": 5.835611111111111,
+    "min_h": -8.620555555555555,
+    "max_h": 5.9527777777777775,
+    "posted_after_cutoff": 3
+   }
+  },
+  "bulletin_posted_hours_after_00z": {
+   "n": 316,
+   "median": 2.18125,
+   "p05": 2.0346527777777776,
+   "p95": 2.527013888888889,
+   "max": 16.620555555555555,
+   "dates_after_0230z": [
+    "2026-01-25",
+    "2026-02-08",
+    "2026-02-14",
+    "2026-02-20",
+    "2026-03-08",
+    "2026-04-01",
+    "2026-04-11",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-05-07",
+    "2026-05-16",
+    "2026-07-02",
+    "2026-07-30",
+    "2026-09-24",
+    "2026-09-25",
+    "2026-10-11",
+    "2026-10-18",
+    "2026-11-11"
+   ]
+  }
+ },
+ "station_agreement": {
+  "KXHIGHAUS": {
+   "through_2026-08-13": {
+    "events": 201,
+    "cli_inside_settled_bin": 201,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   },
+   "from_2026-08-14": {
+    "events": 117,
+    "cli_inside_settled_bin": 117,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   }
+  },
+  "KXHIGHCHI": {
+   "through_2026-08-13": {
+    "events": 201,
+    "cli_inside_settled_bin": 201,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   },
+   "from_2026-08-14": {
+    "events": 117,
+    "cli_inside_settled_bin": 117,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   }
+  },
+  "KXHIGHMIA": {
+   "through_2026-08-13": {
+    "events": 200,
+    "cli_inside_settled_bin": 200,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   },
+   "from_2026-08-14": {
+    "events": 117,
+    "cli_inside_settled_bin": 116,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 0.9914529914529915,
+    "mismatches": [
+     {
+      "event_id": "KXHIGHMIA-26AUG29",
+      "cli_high_f": 85.0,
+      "winning_contract": "KXHIGHMIA-26AUG29-B90.5"
+     }
+    ]
+   }
+  },
+  "KXHIGHDEN": {
+   "through_2026-08-13": {
+    "events": 201,
+    "cli_inside_settled_bin": 201,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   },
+   "from_2026-08-14": {
+    "events": 117,
+    "cli_inside_settled_bin": 117,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   }
+  },
+  "KXHIGHPHIL": {
+   "through_2026-08-13": {
+    "events": 201,
+    "cli_inside_settled_bin": 201,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   },
+   "from_2026-08-14": {
+    "events": 117,
+    "cli_inside_settled_bin": 117,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   }
+  },
+  "KXHIGHLAX": {
+   "through_2026-08-13": {
+    "events": 201,
+    "cli_inside_settled_bin": 201,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   },
+   "from_2026-08-14": {
+    "events": 117,
+    "cli_inside_settled_bin": 117,
+    "no_cli_value": 0,
+    "rate_of_events_with_cli": 1.0,
+    "mismatches": []
+   }
+  }
+ },
+ "frozen": {
+  "P": {
+   "a": {
+    "KXHIGHAUS": 0.5738393074098909,
+    "KXHIGHCHI": 0.7665083240736266,
+    "KXHIGHMIA": 0.6875396162641962,
+    "KXHIGHDEN": 0.6550803670682512,
+    "KXHIGHPHIL": 0.5646683644637704,
+    "KXHIGHLAX": 0.2771082078722813,
+    "KXHIGHNY": 0.634116976538003
+   },
+   "b": 0.9930745791242614,
+   "c": 0.5000060539461669,
+   "d": 1.0775022251392323,
+   "converged": true,
+   "nll": 3398.5888730201136,
+   "n": 1475
+  },
+  "blend_market_weight": 0.94,
+  "clip": 0.005,
+  "seed": 64119
+ },
+ "checks": {
+  "all_runtimes_at_least_3h_before_cutoff": true
+ },
+ "gate": {
+  "span": [
+   "2026-01-10",
+   "2026-01-24"
+  ],
+  "panel_rows": 540,
+  "rows_reproduced": 540,
+  "row_rate": 1.0,
+  "events": 90,
+  "api_events_listed": 90,
+  "events_with_identical_priced_set": 90,
+  "event_rate": 1.0,
+  "rows_not_reproduced": [],
+  "passes": true,
+  "panel_sha256": "4a6a355263f8ec853a590d66aaf18ac45b12ccbe180a390a1a54314a2612238a"
+ },
+ "reproduces_original_rows": {
+  "span": [
+   "2026-01-10",
+   "2026-01-24"
+  ],
+  "original_rows": 89,
+  "rebuilt_rows": 89,
+  "same_events": true,
+  "largest_probability_difference": 4.999750606304865e-07,
+  "passes": true
+ },
+ "coverage": {
+  "KXHIGHAUS": {
+   "station": "KAUS",
+   "listed_events": 318,
+   "accepted": 250,
+   "exclusions": {
+    "missing_asof_forecast_or_cli": 2,
+    "one_or_more_prices_older_than_freshness_limit": 64,
+    "incomplete_or_unrecognized_six_contract_ladder": 2
+   },
+   "forecast_days_missing": {
+    "no_nbm_run_in_window": 2
+   },
+   "outcome_cli_mismatch_accepted": []
+  },
+  "KXHIGHCHI": {
+   "station": "KMDW",
+   "listed_events": 318,
+   "accepted": 287,
+   "exclusions": {
+    "missing_asof_forecast_or_cli": 2,
+    "one_or_more_prices_older_than_freshness_limit": 29
+   },
+   "forecast_days_missing": {
+    "no_nbm_run_in_window": 2
+   },
+   "outcome_cli_mismatch_accepted": []
+  },
+  "KXHIGHMIA": {
+   "station": "KMIA",
+   "listed_events": 318,
+   "accepted": 269,
+   "exclusions": {
+    "invalid_resolved_outcome_vector": 1,
+    "missing_asof_forecast_or_cli": 2,
+    "one_or_more_prices_older_than_freshness_limit": 46
+   },
+   "forecast_days_missing": {
+    "no_cli_high": 4,
+    "no_nbm_run_in_window": 2
+   },
+   "outcome_cli_mismatch_accepted": [
+    "KXHIGHMIA-26AUG29"
+   ]
+  },
+  "KXHIGHDEN": {
+   "station": "KDEN",
+   "listed_events": 318,
+   "accepted": 247,
+   "exclusions": {
+    "missing_asof_forecast_or_cli": 49,
+    "one_or_more_prices_older_than_freshness_limit": 21,
+    "incomplete_or_unrecognized_six_contract_ladder": 1
+   },
+   "forecast_days_missing": {
+    "no_nbm_run_in_window": 2,
+    "no_txn_xnd_or_fewer_than_6_tmp": 47
+   },
+   "outcome_cli_mismatch_accepted": []
+  },
+  "KXHIGHPHIL": {
+   "station": "KPHL",
+   "listed_events": 318,
+   "accepted": 254,
+   "exclusions": {
+    "one_or_more_prices_older_than_freshness_limit": 50,
+    "missing_asof_forecast_or_cli": 2,
+    "incomplete_or_unrecognized_six_contract_ladder": 12
+   },
+   "forecast_days_missing": {
+    "no_nbm_run_in_window": 2
+   },
+   "outcome_cli_mismatch_accepted": []
+  },
+  "KXHIGHLAX": {
+   "station": "KLAX",
+   "listed_events": 318,
+   "accepted": 277,
+   "exclusions": {
+    "missing_asof_forecast_or_cli": 2,
+    "one_or_more_prices_older_than_freshness_limit": 39
+   },
+   "forecast_days_missing": {
+    "no_cli_high": 2,
+    "no_nbm_run_in_window": 2
+   },
+   "outcome_cli_mismatch_accepted": []
+  }
+ },
+ "inputs": {
+  "markets": 11448,
+  "events": 1908,
+  "nbm_dates": 316,
+  "nbm_missing_dates": [
+   "2026-04-25",
+   "2026-06-01"
+  ],
+  "files": {
+   "markets.json.gz": "69aef7f4597a544f7ec7377057bae2bd3e8bb2e86616ed92cbc8af88a97e22ed",
+   "trades.json.gz": "206287a35d86281995f9cf70c1dccfc8a4f996e9a5d37b8e011ad8041591ad0c",
+   "nbm-manifest.json": "6b5e24920a6b2fd020c4a352e80e3e117551b8d68648b917ce170b6853f7018e",
+   "cli-2026.json": "c2316f46ab99c105ea0829b3ae6cdd99088912556a49f66b0119171c25b37fff"
+  }
+ },
+ "rows_file": {
+  "file": "rows.json.gz",
+  "rows": 1661,
+  "primary_rows": 1584
+ }
+}

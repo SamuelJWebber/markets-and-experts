@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When prediction markets beat the forecast, and when they only seem to</title><style>
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; }
+html { background: #d8dade; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; color: #191919; font: 10.3pt/1.44 Georgia, 'Times New Roman', serif; }
+.page { width: 8.5in; height: 11in; margin: 20px auto; background: #fff; padding: .72in .85in .6in; position: relative;
+        overflow: hidden; break-after: page; box-shadow: 0 2px 14px rgba(0,0,0,.14); }
+.page:last-child { break-after: auto; }
+h1, h2, h3, .sans, figcaption, .foot, table { font-family: 'Segoe UI', system-ui, Arial, sans-serif; }
+.cover { background: #0e3d7e; color: #fff; margin: -.72in -.85in .4in; padding: .95in .85in .62in; }
+.cover h1 { font-size: 26pt; line-height: 1.14; font-weight: 600; letter-spacing: -.015em; margin: 0 0 11pt; max-width: 6.8in; }
+.cover p { font: 12.5pt/1.42 'Segoe UI', system-ui, Arial, sans-serif; margin: 0; color: #d5e4f7; max-width: 6in; }
+.cover .by { font-size: 9.5pt; margin-top: 18pt; color: #b6d5f8; }
+h2 { font-size: 17pt; line-height: 1.2; font-weight: 600; letter-spacing: -.01em; margin: 0 0 7pt; }
+h3 { font-size: 10.8pt; font-weight: 600; margin: 0 0 3pt; }
+p { margin: 0 0 7.5pt; }
+.answer { font-size: 12.6pt; line-height: 1.5; margin-bottom: 12pt; }
+.find { display: grid; grid-template-columns: 1.62in 1fr; column-gap: .22in; border-top: 1px solid #cfcfcf; padding: 10pt 0 9pt; }
+.find b { font: 600 21pt/1.1 'Segoe UI', system-ui, Arial, sans-serif; color: #0e3d7e; }
+.find p { margin: 0; }
+section { margin-bottom: 13pt; }
+figure { margin: 7pt 0 7pt; }
+figcaption { font-size: 9.6pt; line-height: 1.38; margin-bottom: 5pt; }
+figcaption b { font-weight: 600; display: block; font-size: 10.4pt; }
+figcaption span, .note { color: #5f5f5f; }
+.note { font: 8.6pt/1.42 'Segoe UI', system-ui, Arial, sans-serif; }
+svg { width: 100%; height: auto; display: block; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: .34in; align-items: start; }
+.key i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin: 0 4px 0 0; }
+.key i.dot { border-radius: 50%; }
+.key i.tri { width: 0; height: 0; border-radius: 0; border: 5px solid transparent; border-top: 8px solid #f47230; border-bottom: 0; background: none; }
+.key em { font-style: normal; margin-right: 13px; }
+ul { margin: 0 0 8pt; padding-left: 15pt; } li { margin-bottom: 5pt; }
+.foot { position: absolute; left: .85in; right: .85in; bottom: .34in; font-size: 8pt; color: #5f5f5f; display: flex; justify-content: space-between; }
+a { color: #1b64be; text-decoration: none; }
+@media screen and (max-width: 840px) { .page { width: auto; height: auto; margin: 0; padding: 26px 20px 50px; box-shadow: none; }
+  .cover { margin: -26px -20px 22px; padding: 34px 20px 28px; } .cover h1 { font-size: 25pt; } .two, .find { grid-template-columns: 1fr; row-gap: 4pt; }
+  .foot { left: 20px; right: 20px; bottom: 16px; } body { font-size: 12pt; } }
+@media print { html { background: #fff; } .page { margin: 0; box-shadow: none; } }
+</style></head><body>
+
+<div class="page">
+<div class="cover">
+<h1>When prediction markets beat the forecast, and when they only seem to</h1>
+<p>What Kalshi and Polymarket prices show about the weather, the Fed, oil and the 2026 midterms</p>
+<p class="by">Samuel Webber, Market Calibration Atlas &nbsp;|&nbsp; December 2026<br>Written in response to The Argument podcast of 3 December 2026</p>
+</div>
+<p class="answer">Prediction markets can beat a serious forecast. The cleanest evidence we have is the weather: no trader can
+change tomorrow&rsquo;s temperature, and Kalshi&rsquo;s prices still beat the US government&rsquo;s blend of forecast models. The claim is
+weaker when the people who decide the outcome can see the price, as they can with the Fed and oil policy. And the accuracy
+figures that platforms quote tell you less than they appear to. Markets can also lose: on a small sample of 23 consumer-credit
+forecasts, a simple history-only baseline scored slightly better than Kalshi.</p>
+
+<div class="find"><b>36% vs<br>26&ndash;29%</b><p><strong>Weather.</strong> Across 1,584 city-days, the temperature range that happened
+had a 36% chance on Kalshi at midnight, on average. NOAA&rsquo;s blend of models gave it 26%, or 29% once we updated our conversion to odds with
+2026 data. That is a model, not a human forecaster.</p></div>
+<div class="find"><b>0 of 38</b><p><strong>The Fed.</strong> No Fed decision went against a confident Kalshi
+price from the day before. A week before, 2 of 38 did. The day-before record does not prove foresight: a market that reads the Fed well and a Fed that avoids surprising the market would
+both produce that record.</p></div>
+<div class="find"><b>0.048 to 0.071</b><p><strong>Elections.</strong> Kalshi&rsquo;s election error score, one day before close, rises by about half
+once you remove prices from after the vote. The 2024 US races account for a third of that rise, and 2025 and foreign elections for the rest.</p></div>
+<div class="find"><b>19 of 39</b><p><strong>Close races without polls.</strong> The day before the vote, Polymarket favorites priced under 80% won
+19 of 39 races with no recent poll, 32 of them primaries, when prices implied 26. A week out they won 29 of 44, as priced. Polled races showed no such
+gap the day before. It is a small sample and a count we added later, but it leans Matt Yglesias&rsquo;s way.</p></div>
+<div class="foot"><span>Samuel Webber, Market Calibration Atlas</span><span>1</span></div>
+</div>
+
+<div class="page">
+<section>
+<h2>Weather is the fair test, and the market beats the model</h2>
+<p>To know whether a market beats a forecast, you need an outcome the market cannot affect. Daily high temperatures qualify. We
+compared Kalshi&rsquo;s prices at midnight, before the day began, with NOAA&rsquo;s National Blend of Models, which combines the
+main public forecast models. An earlier run of 741 city-days gave the market a 26% edge. So we fixed the test in writing and ran it
+on 1,584 new ones, from 25 January to 8 December 2026. The edge held, at 33%. New York is missing because we built the method on it.</p>
+<figure>
+<figcaption><b>Kalshi beat the NOAA model in all six cities</b><span>Extra probability Kalshi put on the temperature range that occurred, 2026. Lines show 95% intervals.</span></figcaption>
+<svg viewBox="0 0 660 179" role="img" aria-label="Extra probability Kalshi put on the actual temperature band compared with the NOAA model, by city" xmlns="http://www.w3.org/2000/svg"><line x1="120.0" y1="6.0" x2="120.0" y2="149.0" stroke="#9a9a9a" stroke-width="1"/><text x="120.0" y="165.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Level</text><line x1="257.1" y1="6.0" x2="257.1" y2="149.0" stroke="#e2e2e2" stroke-width="1"/><text x="257.1" y="165.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">+20%</text><line x1="394.3" y1="6.0" x2="394.3" y2="149.0" stroke="#e2e2e2" stroke-width="1"/><text x="394.3" y="165.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">+40%</text><line x1="531.4" y1="6.0" x2="531.4" y2="149.0" stroke="#e2e2e2" stroke-width="1"/><text x="531.4" y="165.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">+60%</text><text x="108.0" y="24.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">All six cities</text><line x1="311.5" y1="20.0" x2="380.4" y2="20.0" stroke="#257de0" stroke-width="2"/><circle cx="344.6" cy="20" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="389.4" y="24.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">+33%</text><text x="108.0" y="43.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Los Angeles</text><line x1="364.6" y1="39.0" x2="542.1" y2="39.0" stroke="#257de0" stroke-width="2"/><circle cx="449.2" cy="39" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="551.1" y="43.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">+48%</text><text x="108.0" y="62.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Austin</text><line x1="316.7" y1="58.0" x2="464.0" y2="58.0" stroke="#257de0" stroke-width="2"/><circle cx="386.1" cy="58" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="473.0" y="62.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">+39%</text><text x="108.0" y="81.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Philadelphia</text><line x1="289.5" y1="77.0" x2="448.6" y2="77.0" stroke="#257de0" stroke-width="2"/><circle cx="365.3" cy="77" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="457.6" y="81.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">+36%</text><text x="108.0" y="100.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Chicago</text><line x1="279.5" y1="96.0" x2="387.0" y2="96.0" stroke="#257de0" stroke-width="2"/><circle cx="330.6" cy="96" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="396.0" y="100.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">+31%</text><text x="108.0" y="119.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Denver</text><line x1="260.2" y1="115.0" x2="360.7" y2="115.0" stroke="#257de0" stroke-width="2"/><circle cx="308.7" cy="115" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="369.7" y="119.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">+28%</text><text x="108.0" y="138.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Miami</text><line x1="202.0" y1="134.0" x2="281.9" y2="134.0" stroke="#257de0" stroke-width="2"/><circle cx="240.7" cy="134" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="290.9" y="138.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">+18%</text></svg>
+</figure>
+<p>In counts we added afterwards, the range that occurred averaged 36% on Kalshi and 26% in the model, and each side&rsquo;s likeliest range was
+right 51% and 40% of the time. With prices from about when the model came out, the edge was still 29%. Two cautions. We turned the model into odds ourselves;
+redone with 2026 data, it averages 29% and the edge is 27 to 30%. And NOAA changed the model in May; before that, it was 22%.</p>
+<p>In <a href="https://arxiv.org/abs/2609.23969">Alexander Crosier&rsquo;s September paper</a>, Kalshi&rsquo;s typical miss was also about 10% smaller than this model&rsquo;s. Against all the
+public forecasts he tested, combined, its lead was only 3 to 4%.</p>
+</section>
+<section>
+<h2>A perfect record on the Fed proves less than it seems</h2>
+<p>Imagine a central bank that always did what the market priced. The market would be right every time and would have
+predicted nothing. The real Fed is not that extreme, but officials watch market pricing and signal their decisions in advance.</p>
+<figure>
+<figcaption><b>The day before, the Fed never upset a confident price, but few upsets were due</b><span>Share of events where a Kalshi price of 80% or more, one day ahead, proved wrong. Lines show 95% intervals.</span></figcaption>
+<div class="note key" style="margin-bottom:2pt"><i class="dot" style="background:#257de0"></i><em>Actually wrong</em><i style="background:#191919;width:2px;height:12px;border-radius:0;vertical-align:-2px"></i><em>Expected if prices were right on average</em></div>
+<svg viewBox="0 0 660 158" role="img" aria-label="Share of events in which a confident Kalshi price turned out wrong, against the share a calibrated market would expect" xmlns="http://www.w3.org/2000/svg"><line x1="140.0" y1="8.0" x2="140.0" y2="130.0" stroke="#9a9a9a" stroke-width="1"/><text x="140.0" y="146.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">0%</text><line x1="238.7" y1="8.0" x2="238.7" y2="130.0" stroke="#e2e2e2" stroke-width="1"/><text x="238.7" y="146.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">20%</text><line x1="337.3" y1="8.0" x2="337.3" y2="130.0" stroke="#e2e2e2" stroke-width="1"/><text x="337.3" y="146.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">40%</text><line x1="436.0" y1="8.0" x2="436.0" y2="130.0" stroke="#e2e2e2" stroke-width="1"/><text x="436.0" y="146.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">60%</text><text x="128.0" y="31.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Fed rate decisions</text><line x1="140.0" y1="27.0" x2="185.6" y2="27.0" stroke="#257de0" stroke-width="2"/><line x1="165.3" y1="18.0" x2="165.3" y2="36.0" stroke="#191919" stroke-width="2"/><circle cx="140.0" cy="27" r="5.5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="524.0" y="31.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">0 of 38; 2 expected</text><text x="128.0" y="59.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Inflation (CPI)</text><line x1="208.4" y1="55.0" x2="323.4" y2="55.0" stroke="#257de0" stroke-width="2"/><line x1="242.2" y1="46.0" x2="242.2" y2="64.0" stroke="#191919" stroke-width="2"/><circle cx="259.1" cy="55" r="5.5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="524.0" y="59.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">14 of 58; 12 expected</text><text x="128.0" y="87.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Unemployment rate</text><line x1="195.7" y1="83.0" x2="314.2" y2="83.0" stroke="#257de0" stroke-width="2"/><line x1="231.2" y1="74.0" x2="231.2" y2="92.0" stroke="#191919" stroke-width="2"/><circle cx="246.4" cy="83" r="5.5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="524.0" y="87.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">11 of 51; 9 expected</text><text x="128.0" y="115.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">Payrolls</text><line x1="325.8" y1="111.0" x2="503.3" y2="111.0" stroke="#257de0" stroke-width="2"/><line x1="262.6" y1="102.0" x2="262.6" y2="120.0" stroke="#191919" stroke-width="2"/><circle cx="417.5" cy="111" r="5.5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="524.0" y="115.0" font-size="11.5" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">18 of 32; 8 expected</text></svg>
+</figure>
+<p>Even a perfectly calibrated market would expect only about 2 Fed upsets here, so zero is unremarkable. A week ahead there were 2,
+in June 2022 and September 2024, with about 3 expected. The real outlier is payrolls, where traders were far too sure of themselves.</p>
+</section>
+<div class="foot"><span>Samuel Webber, Market Calibration Atlas</span><span>2</span></div>
+</div>
+
+<div class="page">
+<section>
+<h2>Oil: traders beat the official forecast, but the story is messier</h2>
+<p><a href="https://www.youtube.com/watch?v=NEpF32PjoFw&amp;t=3164s">The episode argued</a> that oil traders beat the experts in the Iran crisis. The highest warnings did not come true. Analysts spoke of $150 to $200, some only if the Strait of Hormuz stayed shut, and one put an extreme case at $250. Physical Brent
+peaked at $144 ($138 in the EIA&rsquo;s series); the highest futures price we found was $126 (we did not check June to September). But traders were also too low:
+December oil was priced near $83 in March and $117 in late October. China&rsquo;s imports fell by about a
+third in the spring. Beijing did not order the cut, but its export curbs and price caps pushed refiners to buy less.</p>
+<p>Over the longer run, futures did beat the US Energy Information Administration, from 2004 to early 2024. That lead
+could still be chance, depending on how misses are measured: a month ahead, p&nbsp;=&nbsp;0.04 in dollars but 0.36 in percentage terms; three
+months ahead, 0.09 and 0.03. And futures barely beat the
+laziest forecast there is: assume today&rsquo;s price holds.</p>
+<figure>
+<figcaption><b>Futures beat the EIA, and only just beat doing nothing</b><span>Typical miss in dollars a barrel, US benchmark crude, 223 one-month and 227 three-month forecasts</span></figcaption>
+<div class="note key" style="margin-bottom:6pt"><i style="background:#257de0"></i><em>Futures price</em><i style="background:#f47230"></i><em>EIA forecast</em><i style="background:#b9b9b9"></i><em>Today&rsquo;s price, unchanged</em></div>
+<svg viewBox="0 0 660 138" role="img" aria-label="Typical error of oil price forecasts in dollars a barrel: futures, EIA outlook, and no change" xmlns="http://www.w3.org/2000/svg"><text x="106.0" y="39.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">1 month ahead</text><path d="M118.0,8 H346.7 Q350.7,8 350.7,12 V20 Q350.7,24 346.7,24 H118.0 Z" fill="#257de0"/><text x="357.7" y="20.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">$8.38</text><path d="M118.0,26 H370.8 Q374.8,26 374.8,30 V38 Q374.8,42 370.8,42 H118.0 Z" fill="#f47230"/><text x="381.8" y="38.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">$9.25</text><path d="M118.0,44 H347.8 Q351.8,44 351.8,48 V56 Q351.8,60 347.8,60 H118.0 Z" fill="#b9b9b9"/><text x="358.8" y="56.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">$8.42</text><text x="106.0" y="106.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">3 months ahead</text><path d="M118.0,75 H517.9 Q521.9,75 521.9,79 V87 Q521.9,91 517.9,91 H118.0 Z" fill="#257de0"/><text x="528.9" y="87.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">$14.55</text><path d="M118.0,93 H551.9 Q555.9,93 555.9,97 V105 Q555.9,109 551.9,109 H118.0 Z" fill="#f47230"/><text x="562.9" y="105.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">$15.77</text><path d="M118.0,111 H525.9 Q529.9,111 529.9,115 V123 Q529.9,127 525.9,127 H118.0 Z" fill="#b9b9b9"/><text x="536.9" y="123.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">$14.84</text><line x1="118.0" y1="4.0" x2="118.0" y2="133.0" stroke="#9a9a9a" stroke-width="1"/></svg>
+</figure>
+<p>If prices were partly steering policy, that edge should grow when governments stepped in during the forecast window. It did not, though the test is
+weak. Our futures data stop in April 2024, before this crisis.</p>
+</section>
+<section>
+<h2>&ldquo;Accuracy&rdquo; mostly measures how safe the bets were</h2>
+<p>A market where every contract is priced at 97%, and priced correctly, will be 97% accurate. That says the questions were easy,
+not that the market was clever. Across Kalshi contracts one day before close, the favorite won 78.3% of the time. Correct
+prices alone would predict 78.1%. The prices are well calibrated.</p>
+<p>The same goes for Kalshi&rsquo;s own count, <a href="https://www.rotowire.com/article/prediction-market-news-how-accurate-were-the-2026-midterm-markets-145240">reported by RotoWire</a>, that its favorite won 479 of the 487 midterm
+races settled by the next morning. A week before the vote, 304 of the 501 House, Senate and governor general elections we scored on Kalshi already had a favorite at 95% or more.</p>
+<div class="two">
+<div>
+<h3>The election clock problem</h3>
+<p>Kalshi kept many 2024 election contracts open after the vote, so counting back from the closing date scores
+some &ldquo;forecasts&rdquo; made when the winner was known.</p>
+<p>One day before close, removing those prices takes the error score from 0.048 to 0.056. Doing so for 2025 and foreign
+elections too, a later step, takes it to 0.071. At 58 days, 76% of prices came after the 2024 vote.</p>
+</div>
+<figure style="margin-top:0">
+<figcaption><b>Removing trades made after the vote</b><span>Kalshi election error (Brier score, lower is better), by time before close</span></figcaption>
+<div class="note key" style="margin-bottom:6pt"><i style="background:#b9b9b9"></i><em>All prices</em><i style="background:#f47230"></i><em>Before the vote only</em></div>
+<svg viewBox="0 0 320 110" role="img" aria-label="Kalshi election error score with and without prices traded after the vote" xmlns="http://www.w3.org/2000/svg"><text x="56.0" y="33.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">1 day</text><path d="M66.0,10 H124.4 Q128.4,10 128.4,14 V22 Q128.4,26 124.4,26 H66.0 Z" fill="#b9b9b9"/><text x="135.4" y="22.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">0.048</text><path d="M66.0,28 H154.3 Q158.3,28 158.3,32 V40 Q158.3,44 154.3,44 H66.0 Z" fill="#f47230"/><text x="165.3" y="40.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">0.071</text><text x="56.0" y="83.0" font-size="11.5" fill="#191919" text-anchor="end" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">58 days</text><path d="M66.0,60 H136.1 Q140.1,60 140.1,64 V72 Q140.1,76 136.1,76 H66.0 Z" fill="#b9b9b9"/><text x="147.1" y="72.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">0.057</text><path d="M66.0,78 H244.0 Q248.0,78 248.0,82 V90 Q248.0,94 244.0,94 H66.0 Z" fill="#f47230"/><text x="255.0" y="90.5" font-size="11.5" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">0.140</text><line x1="66.0" y1="6.0" x2="66.0" y2="100.0" stroke="#9a9a9a" stroke-width="1"/></svg>
+</figure>
+</div>
+</section>
+<div class="foot"><span>Samuel Webber, Market Calibration Atlas</span><span>3</span></div>
+</div>
+
+<div class="page">
+<section>
+<h2>Close races without polls: fine a week out, not the day before</h2>
+<p><a href="https://www.youtube.com/watch?v=NEpF32PjoFw&amp;t=2719s">On the show</a>, Matt Yglesias said markets looked poorly calibrated in close races with no polls, on a very small sample. We checked 766 House, Senate
+and governor races on Polymarket, primaries included. For 489, we found no poll on Wikipedia from the two months before the vote. Few of those were close.</p>
+<figure>
+<figcaption><b>The day before the vote, favorites without polls fell short of their prices</b><span>Favorites under 80% on Polymarket: share that won minus the share prices implied. Lines show 95% intervals.</span></figcaption>
+<div class="note key" style="margin-bottom:2pt"><i class="dot" style="background:#f47230"></i><em>No polls</em><i class="dot" style="background:#257de0"></i><em>Polled</em></div>
+<svg viewBox="0 0 660 184" role="img" aria-label="Favorites under 80%: share that won minus the share prices implied, 30, 14, 7 and 1 days before the vote, for races with and without polls" xmlns="http://www.w3.org/2000/svg"><line x1="118.0" y1="6.0" x2="118.0" y2="156.0" stroke="#e2e2e2" stroke-width="1"/><text x="118.0" y="172.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">&minus;40 points</text><line x1="231.8" y1="6.0" x2="231.8" y2="156.0" stroke="#e2e2e2" stroke-width="1"/><text x="231.8" y="172.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">&minus;20 points</text><line x1="345.7" y1="6.0" x2="345.7" y2="156.0" stroke="#9a9a9a" stroke-width="1"/><text x="345.7" y="172.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">As priced</text><line x1="459.5" y1="6.0" x2="459.5" y2="156.0" stroke="#e2e2e2" stroke-width="1"/><text x="459.5" y="172.0" font-size="10.5" fill="#5f5f5f" text-anchor="middle" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">+20 points</text><text x="106.0" y="31.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">30 days before</text><line x1="281.0" y1="19.0" x2="467.5" y2="19.0" stroke="#f47230" stroke-width="2"/><circle cx="378.2" cy="19" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/><text x="502.0" y="23.0" font-size="11" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">15 of 23 won, 14 implied</text><line x1="293.5" y1="35.0" x2="376.6" y2="35.0" stroke="#257de0" stroke-width="2"/><circle cx="337.5" cy="35" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="502.0" y="39.0" font-size="11" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">65 of 102 won, 66 implied</text><text x="106.0" y="67.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">14 days before</text><line x1="282.9" y1="55.0" x2="413.9" y2="55.0" stroke="#f47230" stroke-width="2"/><circle cx="351.9" cy="55" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/><text x="502.0" y="59.0" font-size="11" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">32 of 49 won, 31 implied</text><line x1="312.5" y1="71.0" x2="411.6" y2="71.0" stroke="#257de0" stroke-width="2"/><circle cx="363.9" cy="71" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="502.0" y="75.0" font-size="11" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">72 of 105 won, 69 implied</text><text x="106.0" y="103.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">7 days before</text><line x1="271.9" y1="91.0" x2="414.0" y2="91.0" stroke="#f47230" stroke-width="2"/><circle cx="344.4" cy="91" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/><text x="502.0" y="95.0" font-size="11" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">29 of 44 won, 29 implied</text><line x1="240.1" y1="107.0" x2="361.0" y2="107.0" stroke="#257de0" stroke-width="2"/><circle cx="304.3" cy="107" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="502.0" y="111.0" font-size="11" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">61 of 104 won, 69 implied</text><text x="106.0" y="139.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">The day before</text><line x1="161.4" y1="127.0" x2="331.9" y2="127.0" stroke="#f47230" stroke-width="2"/><circle cx="242.6" cy="127" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/><text x="502.0" y="131.0" font-size="11" fill="#191919" text-anchor="start" font-weight="600" font-family="'Segoe UI',system-ui,Arial,sans-serif">19 of 39 won, 26 implied</text><line x1="278.0" y1="143.0" x2="392.2" y2="143.0" stroke="#257de0" stroke-width="2"/><circle cx="336.1" cy="143" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/><text x="502.0" y="147.0" font-size="11" fill="#191919" text-anchor="start" font-weight="400" font-family="'Segoe UI',system-ui,Arial,sans-serif">58 of 90 won, 60 implied</text></svg>
+</figure>
+<p>Without polls, the gap the day before is 18 points, with a 95% interval of 2 to 32. Kalshi, on mostly the same races, shows
+18 of 36 against 24 implied, a gap that could be chance. This leans Matt&rsquo;s way. But it is one date of four, on few races, and we added the count later.</p>
+<p>Across all races a week out, comparing those that looked equally close, the market was about as accurate without polls as with them. It also beat a simple
+forecast from partisanship, incumbency and fundraising, but only on average. It did better in just 24% of the unpolled races, mostly
+primaries where that forecast failed badly.</p>
+<p>On the 738 races both platforms listed, their prices were nearly identical. Long shots did worse than priced: those under 10 cents a month out averaged 2.0 cents, and 10 of 1,108 won.</p>
+</section>
+<section class="two">
+<div>
+<h3>What we do not know</h3>
+<ul>
+<li><strong>How much markets borrow from polls.</strong> The market&rsquo;s lead over our simple forecast was larger in polled races. That could be
+copying, or pollsters choosing the hard races.</li>
+<li><strong>Whether the market&rsquo;s edge shrinks as its influence grows.</strong> I expected decision markets to look better calibrated
+than weather and economic ones. They did not.</li>
+<li><strong>Whether any of this makes money.</strong> We scored forecasts, not trades.</li>
+</ul>
+</div>
+<div>
+<h3>How this was done</h3>
+<p style="font-size:9.6pt">The weather, Fed, oil, accuracy and midterm tests each had a written method fixed before scoring. The election clock
+correction and the close-race chart came after we saw the data, and we had seen some midterm scores before we could tell which races were polled. We later moved Wisconsin&rsquo;s Democratic
+governor primary to the polled group, because our check had missed its polls. None of this shows that a price caused an outcome.</p>
+<p style="font-size:9.6pt">The analysis was written and run with AI coding tools. No outside researcher has reviewed it. The accuracy and
+election-clock figures use Kalshi data to January 2026.</p>
+<p style="font-size:9.6pt">The race list, data, sources and code for this paper:
+<a href="https://samueljwebber.github.io/markets-and-experts/">samueljwebber.github.io/markets-and-experts</a>. Earlier studies:
+<a href="https://samueljwebber.github.io/market-calibration-atlas/">Market Calibration Atlas</a>.</p>
+</div>
+</section>
+<div class="foot"><span>Samuel Webber, Market Calibration Atlas</span><span>4</span></div>
+</div>
+</body></html>

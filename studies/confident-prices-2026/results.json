@@ -1,0 +1,5197 @@
+{
+ "meta": {
+  "spec": "SPEC.md",
+  "specSha256": "4c0f7a84cd020b982e4711d30b45e02746fb3294fcd86bedd1bda31eff87794d",
+  "panelSha256": "4a6a355263f8ec853a590d66aaf18ac45b12ccbe180a390a1a54314a2612238a",
+  "rule": "studies/reflexivity-ladder/fomc.py, functions imported unchanged",
+  "fomcPySha256": "a8cd83a24d218f79c20c0725d2e6486158a7f96af359b1e52ecf72cd53bade7d",
+  "rowsSha256": {
+   "rows.csv.gz": "e4c83952c551c8140ec5c199e43b405f4504547874c971436033dfd2a9a5aee8",
+   "overlap-rows.csv.gz": "bcc4e78e725e34765168b0e44a0f33b9700ecfba8a0b3d5c5e9419a268d3e368",
+   "events.json": "1bd1a7d05275533d0cdf4bcda3e70b01297ce1117ce168686f27f535d5a96832",
+   "listing.json.gz": "79f280cb4fae442c831c23bbd624ee56e9349eaf91b2de976a003ed0fa6f82b4"
+  }
+ },
+ "baselineCellsReproduced": 12,
+ "overlap": {
+  "events": [
+   "KXFEDDECISION-25OCT",
+   "KXFEDDECISION-25SEP",
+   "FED-25OCT",
+   "FED-25SEP",
+   "KXCPI-25DEC",
+   "KXCPI-25OCT",
+   "KXPAYROLLS-25NOV",
+   "KXPAYROLLS-25SEP",
+   "KXU3-25DEC",
+   "KXU3-25SEP"
+  ],
+  "panelRows": 115,
+  "rebuiltRows": 125,
+  "inBoth": 115,
+  "samePriceAndTime": 115,
+  "outcomesDiffer": 0,
+  "mismatches": [],
+  "onlyInPanel": [],
+  "onlyInRebuild": {
+   "contractInPanel": [],
+   "contractNotInPanel": [
+    [
+     "KXPAYROLLS-25NOV-T-100000",
+     1
+    ],
+    [
+     "KXPAYROLLS-25NOV-T-100000",
+     7
+    ],
+    [
+     "KXPAYROLLS-25NOV-T0",
+     1
+    ],
+    [
+     "KXPAYROLLS-25NOV-T0",
+     7
+    ],
+    [
+     "KXPAYROLLS-25NOV-T100000",
+     1
+    ],
+    [
+     "KXPAYROLLS-25NOV-T100000",
+     7
+    ],
+    [
+     "KXPAYROLLS-25NOV-T150000",
+     1
+    ],
+    [
+     "KXPAYROLLS-25NOV-T150000",
+     7
+    ],
+    [
+     "KXPAYROLLS-25NOV-T200000",
+     1
+    ],
+    [
+     "KXPAYROLLS-25NOV-T200000",
+     7
+    ]
+   ]
+  },
+  "eventStatus_qualifying_surprises": {
+   "KXFEDDECISION-25OCT": {
+    "panel": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "rebuilt": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "same": true
+   },
+   "KXFEDDECISION-25SEP": {
+    "panel": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "rebuilt": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "same": true
+   },
+   "FED-25OCT": {
+    "panel": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "rebuilt": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "same": true
+   },
+   "FED-25SEP": {
+    "panel": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "rebuilt": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "same": true
+   },
+   "KXCPI-25DEC": {
+    "panel": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "rebuilt": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "same": true
+   },
+   "KXCPI-25OCT": {
+    "panel": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "rebuilt": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "same": true
+   },
+   "KXPAYROLLS-25NOV": {
+    "panel": {
+     "1": [
+      0,
+      0
+     ],
+     "7": [
+      0,
+      0
+     ]
+    },
+    "rebuilt": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "same": false
+   },
+   "KXPAYROLLS-25SEP": {
+    "panel": {
+     "1": [
+      1,
+      1
+     ],
+     "7": [
+      1,
+      1
+     ]
+    },
+    "rebuilt": {
+     "1": [
+      1,
+      1
+     ],
+     "7": [
+      1,
+      1
+     ]
+    },
+    "same": true
+   },
+   "KXU3-25DEC": {
+    "panel": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      1
+     ]
+    },
+    "rebuilt": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      1
+     ]
+    },
+    "same": true
+   },
+   "KXU3-25SEP": {
+    "panel": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "rebuilt": {
+     "1": [
+      1,
+      0
+     ],
+     "7": [
+      1,
+      0
+     ]
+    },
+    "same": true
+   }
+  }
+ },
+ "coverage": {
+  "newEvents": {
+   "fomcThresholds": 9,
+   "cpi": 10,
+   "fomcBuckets": 9,
+   "payrolls": 12,
+   "unemployment": 11
+  },
+  "newContracts": {
+   "fomcThresholds": 99,
+   "cpi": 113,
+   "fomcBuckets": 45,
+   "payrolls": 183,
+   "unemployment": 130
+  },
+  "newRows": 1164,
+  "blockTradeRows": 0,
+  "tiedPriceRows": 51,
+  "clippedRows": 0,
+  "windowsWithoutTrades": {
+   "new": {
+    "cpi d1": 21,
+    "cpi d7": 34,
+    "fomcBuckets d30": 1,
+    "fomcBuckets d7": 1,
+    "fomcThresholds d1": 27,
+    "fomcThresholds d29": 49,
+    "fomcThresholds d30": 55,
+    "fomcThresholds d6": 49,
+    "fomcThresholds d7": 48,
+    "payrolls d7": 34,
+    "unemployment d1": 37,
+    "unemployment d7": 52
+   },
+   "overlap": {
+    "cpi d1": 1,
+    "cpi d7": 2,
+    "fomcThresholds d1": 11,
+    "fomcThresholds d7": 10,
+    "payrolls d1": 2,
+    "payrolls d7": 3,
+    "unemployment d1": 1,
+    "unemployment d7": 1
+   }
+  },
+  "gapEventsNotScored": [
+   [
+    "FEDDECISION-24JAN",
+    "2024-01-26T18:55:00Z"
+   ],
+   [
+    "KXCPI-25NOV",
+    "2025-12-18T13:29:00Z"
+   ],
+   [
+    "KXPAYROLLS-25OCT",
+    "2025-11-07T13:29:00Z"
+   ],
+   [
+    "KXU3-25NOV",
+    "2025-12-16T13:29:00Z"
+   ],
+   [
+    "KXU3-25OCT",
+    "2025-11-07T13:29:00Z"
+   ]
+  ],
+  "notSettled": [
+   "KXCPI-26NOV"
+  ]
+ },
+ "closeMinusStatementMinutes": {
+  "FED-25DEC": [
+   "2025-12-10",
+   -5.0
+  ],
+  "KXFED-26APR": [
+   "2026-04-29",
+   -5.0
+  ],
+  "KXFED-26DEC": [
+   "2026-12-09",
+   -5.0
+  ],
+  "KXFED-26JAN": [
+   "2026-01-28",
+   -5.0
+  ],
+  "KXFED-26JUL": [
+   "2026-07-29",
+   -5.0
+  ],
+  "KXFED-26JUN": [
+   "2026-06-17",
+   -5.0
+  ],
+  "KXFED-26MAR": [
+   "2026-03-18",
+   -5.0
+  ],
+  "KXFED-26OCT": [
+   "2026-10-28",
+   -5.0
+  ],
+  "KXFED-26SEP": [
+   "2026-09-16",
+   -5.0
+  ],
+  "KXFEDDECISION-25DEC": [
+   "2025-12-10",
+   -1.0
+  ],
+  "KXFEDDECISION-26APR": [
+   "2026-04-29",
+   -1.0
+  ],
+  "KXFEDDECISION-26DEC": [
+   "2026-12-09",
+   -1.0
+  ],
+  "KXFEDDECISION-26JAN": [
+   "2026-01-28",
+   -1.0
+  ],
+  "KXFEDDECISION-26JUL": [
+   "2026-07-29",
+   -1.0
+  ],
+  "KXFEDDECISION-26JUN": [
+   "2026-06-17",
+   -1.0
+  ],
+  "KXFEDDECISION-26MAR": [
+   "2026-03-18",
+   -1.0
+  ],
+  "KXFEDDECISION-26OCT": [
+   "2026-10-28",
+   -1.0
+  ],
+  "KXFEDDECISION-26SEP": [
+   "2026-09-16",
+   -1.0
+  ]
+ },
+ "families": {
+  "fomcBuckets": {
+   "new": {
+    "rule": "bucket",
+    "events": 9,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 9,
+      "qualifying": 8,
+      "surprises": 0,
+      "surpriseRate": 0.0,
+      "cp95": [
+       0.0,
+       0.3694
+      ],
+      "noQualifying": 1,
+      "surpriseEvents": [],
+      "expectedSurprisesIfCalibrated_exploratory": 0.3,
+      "noQualifyingEvents": [
+       {
+        "event": "2026-07-29 KXFEDDECISION-26JUL",
+        "top": "KXFEDDECISION-26JUL-H0",
+        "topPrice": 0.79,
+        "winner": "KXFEDDECISION-26JUL-H0",
+        "winnerPrice": 0.79
+       }
+      ],
+      "ifCalibrated": {
+       "n": 8,
+       "expected": 0.3,
+       "pAtMost": 0.7303,
+       "pAtLeast": 1.0
+      }
+     },
+     "7": {
+      "eventsPriced": 9,
+      "qualifying": 7,
+      "surprises": 0,
+      "surpriseRate": 0.0,
+      "cp95": [
+       0.0,
+       0.4096
+      ],
+      "noQualifying": 2,
+      "surpriseEvents": [],
+      "expectedSurprisesIfCalibrated_exploratory": 0.33,
+      "noQualifyingEvents": [
+       {
+        "event": "2026-07-29 KXFEDDECISION-26JUL",
+        "top": "KXFEDDECISION-26JUL-H0",
+        "topPrice": 0.77,
+        "winner": "KXFEDDECISION-26JUL-H0",
+        "winnerPrice": 0.77
+       },
+       {
+        "event": "2026-09-16 KXFEDDECISION-26SEP",
+        "top": "KXFEDDECISION-26SEP-H25",
+        "topPrice": 0.57,
+        "winner": "KXFEDDECISION-26SEP-H25",
+        "winnerPrice": 0.57
+       }
+      ],
+      "ifCalibrated": {
+       "n": 7,
+       "expected": 0.33,
+       "pAtMost": 0.7095,
+       "pAtLeast": 1.0
+      }
+     }
+    },
+    "closeMinusStatement": {
+     "meetings": 9,
+     "minMinutes": -1.0,
+     "medianMinutes": -1.0,
+     "maxMinutes": -1.0,
+     "closeAfterStatement": 0
+    },
+    "winnerMeanPrice": {
+     "1": {
+      "n": 9,
+      "mean": 0.9433
+     },
+     "7": {
+      "n": 9,
+      "mean": 0.89
+     },
+     "30": {
+      "n": 9,
+      "mean": 0.7322
+     }
+    }
+   },
+   "old": {
+    "rule": "bucket",
+    "events": 21,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 21,
+      "qualifying": 18,
+      "surprises": 0,
+      "surpriseRate": 0.0,
+      "cp95": [
+       0.0,
+       0.1853
+      ],
+      "noQualifying": 3,
+      "surpriseEvents": [],
+      "expectedSurprisesIfCalibrated_exploratory": 0.52,
+      "noQualifyingEvents": [
+       {
+        "event": "2024-06-12 FEDDECISION-24JUN",
+        "top": "FEDDECISION-24JUN-C25",
+        "topPrice": 0.02,
+        "winner": "FEDDECISION-24JUN-H0",
+        "winnerPrice": null
+       },
+       {
+        "event": "2024-03-20 FEDDECISION-24MAR20",
+        "top": "FEDDECISION-24MAR20-H25",
+        "topPrice": 0.01,
+        "winner": "FEDDECISION-24MAR20-H0",
+        "winnerPrice": null
+       },
+       {
+        "event": "2024-09-18 FEDDECISION-24SEP",
+        "top": "FEDDECISION-24SEP-C26",
+        "topPrice": 0.55,
+        "winner": "FEDDECISION-24SEP-C26",
+        "winnerPrice": 0.55
+       }
+      ],
+      "ifCalibrated": {
+       "n": 18,
+       "expected": 0.52,
+       "pAtMost": 0.588,
+       "pAtLeast": 1.0
+      }
+     },
+     "7": {
+      "eventsPriced": 21,
+      "qualifying": 20,
+      "surprises": 1,
+      "surpriseRate": 0.05,
+      "cp95": [
+       0.0013,
+       0.2487
+      ],
+      "noQualifying": 1,
+      "surpriseEvents": [
+       {
+        "event": "2024-09-18 FEDDECISION-24SEP",
+        "top": "FEDDECISION-24SEP-C25",
+        "topPrice": 0.93,
+        "winner": "FEDDECISION-24SEP-C26",
+        "winnerPrice": 0.06
+       }
+      ],
+      "expectedSurprisesIfCalibrated_exploratory": 1.03,
+      "noQualifyingEvents": [
+       {
+        "event": "2023-06-14 FEDDECISION-23JUN",
+        "top": "FEDDECISION-23JUN-H0",
+        "topPrice": 0.79,
+        "winner": "FEDDECISION-23JUN-H0",
+        "winnerPrice": 0.79
+       }
+      ],
+      "ifCalibrated": {
+       "n": 20,
+       "expected": 1.03,
+       "pAtMost": 0.725,
+       "pAtLeast": 0.6618
+      }
+     }
+    },
+    "closeMinusStatement": {
+     "meetings": 21,
+     "minMinutes": -5.0,
+     "medianMinutes": -5.0,
+     "maxMinutes": -1.0,
+     "closeAfterStatement": 0
+    },
+    "winnerMeanPrice": {
+     "1": {
+      "n": 19,
+      "mean": 0.9489
+     },
+     "7": {
+      "n": 21,
+      "mean": 0.8995
+     },
+     "30": {
+      "n": 18,
+      "mean": 0.8383
+     }
+    }
+   },
+   "combined": {
+    "rule": "bucket",
+    "events": 30,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 30,
+      "qualifying": 26,
+      "surprises": 0,
+      "surpriseRate": 0.0,
+      "cp95": [
+       0.0,
+       0.1323
+      ],
+      "noQualifying": 4,
+      "surpriseEvents": [],
+      "expectedSurprisesIfCalibrated_exploratory": 0.82,
+      "noQualifyingEvents": [
+       {
+        "event": "2024-06-12 FEDDECISION-24JUN",
+        "top": "FEDDECISION-24JUN-C25",
+        "topPrice": 0.02,
+        "winner": "FEDDECISION-24JUN-H0",
+        "winnerPrice": null
+       },
+       {
+        "event": "2024-03-20 FEDDECISION-24MAR20",
+        "top": "FEDDECISION-24MAR20-H25",
+        "topPrice": 0.01,
+        "winner": "FEDDECISION-24MAR20-H0",
+        "winnerPrice": null
+       },
+       {
+        "event": "2024-09-18 FEDDECISION-24SEP",
+        "top": "FEDDECISION-24SEP-C26",
+        "topPrice": 0.55,
+        "winner": "FEDDECISION-24SEP-C26",
+        "winnerPrice": 0.55
+       },
+       {
+        "event": "2026-07-29 KXFEDDECISION-26JUL",
+        "top": "KXFEDDECISION-26JUL-H0",
+        "topPrice": 0.79,
+        "winner": "KXFEDDECISION-26JUL-H0",
+        "winnerPrice": 0.79
+       }
+      ],
+      "ifCalibrated": {
+       "n": 26,
+       "expected": 0.82,
+       "pAtMost": 0.4294,
+       "pAtLeast": 1.0
+      }
+     },
+     "7": {
+      "eventsPriced": 30,
+      "qualifying": 27,
+      "surprises": 1,
+      "surpriseRate": 0.037,
+      "cp95": [
+       0.0009,
+       0.1897
+      ],
+      "noQualifying": 3,
+      "surpriseEvents": [
+       {
+        "event": "2024-09-18 FEDDECISION-24SEP",
+        "top": "FEDDECISION-24SEP-C25",
+        "topPrice": 0.93,
+        "winner": "FEDDECISION-24SEP-C26",
+        "winnerPrice": 0.06
+       }
+      ],
+      "expectedSurprisesIfCalibrated_exploratory": 1.36,
+      "noQualifyingEvents": [
+       {
+        "event": "2023-06-14 FEDDECISION-23JUN",
+        "top": "FEDDECISION-23JUN-H0",
+        "topPrice": 0.79,
+        "winner": "FEDDECISION-23JUN-H0",
+        "winnerPrice": 0.79
+       },
+       {
+        "event": "2026-07-29 KXFEDDECISION-26JUL",
+        "top": "KXFEDDECISION-26JUL-H0",
+        "topPrice": 0.77,
+        "winner": "KXFEDDECISION-26JUL-H0",
+        "winnerPrice": 0.77
+       },
+       {
+        "event": "2026-09-16 KXFEDDECISION-26SEP",
+        "top": "KXFEDDECISION-26SEP-H25",
+        "topPrice": 0.57,
+        "winner": "KXFEDDECISION-26SEP-H25",
+        "winnerPrice": 0.57
+       }
+      ],
+      "ifCalibrated": {
+       "n": 27,
+       "expected": 1.36,
+       "pAtMost": 0.6001,
+       "pAtLeast": 0.7601
+      }
+     }
+    },
+    "closeMinusStatement": {
+     "meetings": 30,
+     "minMinutes": -5.0,
+     "medianMinutes": -5.0,
+     "maxMinutes": -1.0,
+     "closeAfterStatement": 0
+    },
+    "winnerMeanPrice": {
+     "1": {
+      "n": 28,
+      "mean": 0.9471
+     },
+     "7": {
+      "n": 30,
+      "mean": 0.8967
+     },
+     "30": {
+      "n": 27,
+      "mean": 0.803
+     }
+    }
+   }
+  },
+  "fomcThresholds": {
+   "new": {
+    "rule": "threshold",
+    "events": 9,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 9,
+      "qualifying": 9,
+      "surprises": 0,
+      "surpriseRate": 0.0,
+      "cp95": [
+       0.0,
+       0.3363
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 9,
+       "expected": 0.43,
+       "pAtMost": 0.6389,
+       "pAtLeast": 1.0,
+       "nonMonotoneLadders": 0
+      }
+     },
+     "7": {
+      "eventsPriced": 9,
+      "qualifying": 9,
+      "surprises": 0,
+      "surpriseRate": 0.0,
+      "cp95": [
+       0.0,
+       0.3363
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 9,
+       "expected": 0.48,
+       "pAtMost": 0.6053,
+       "pAtLeast": 1.0,
+       "nonMonotoneLadders": 1
+      }
+     }
+    },
+    "closeMinusStatement": {
+     "meetings": 9,
+     "minMinutes": -5.0,
+     "medianMinutes": -5.0,
+     "maxMinutes": -5.0,
+     "closeAfterStatement": 0
+    }
+   },
+   "old": {
+    "rule": "threshold",
+    "events": 34,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 29,
+      "qualifying": 29,
+      "surprises": 0,
+      "surpriseRate": 0.0,
+      "cp95": [
+       0.0,
+       0.1194
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 29,
+       "expected": 1.52,
+       "pAtMost": 0.2026,
+       "pAtLeast": 1.0,
+       "nonMonotoneLadders": 0
+      }
+     },
+     "7": {
+      "eventsPriced": 30,
+      "qualifying": 29,
+      "surprises": 2,
+      "surpriseRate": 0.069,
+      "cp95": [
+       0.0085,
+       0.2277
+      ],
+      "noQualifying": 1,
+      "surpriseEvents": [
+       {
+        "event": "2022-06-15 FED-22JUN",
+        "lost": [
+         [
+          "FED-22JUN-T1.50",
+          0.06
+         ]
+        ]
+       },
+       {
+        "event": "2024-09-18 FED-24SEP",
+        "lost": [
+         [
+          "FED-24SEP-T5.00",
+          0.93
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "2023-06-14 FED-23JUN"
+      ],
+      "ifCalibrated": {
+       "n": 29,
+       "expected": 2.13,
+       "pAtMost": 0.64,
+       "pAtLeast": 0.6455,
+       "nonMonotoneLadders": 0
+      }
+     }
+    },
+    "closeMinusStatement": {
+     "meetings": 34,
+     "minMinutes": -2580.0,
+     "medianMinutes": -5.0,
+     "maxMinutes": -4.0,
+     "closeAfterStatement": 0
+    }
+   },
+   "combined": {
+    "rule": "threshold",
+    "events": 43,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 38,
+      "qualifying": 38,
+      "surprises": 0,
+      "surpriseRate": 0.0,
+      "cp95": [
+       0.0,
+       0.0925
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 38,
+       "expected": 1.95,
+       "pAtMost": 0.1295,
+       "pAtLeast": 1.0,
+       "nonMonotoneLadders": 0
+      }
+     },
+     "7": {
+      "eventsPriced": 39,
+      "qualifying": 38,
+      "surprises": 2,
+      "surpriseRate": 0.0526,
+      "cp95": [
+       0.0064,
+       0.1775
+      ],
+      "noQualifying": 1,
+      "surpriseEvents": [
+       {
+        "event": "2022-06-15 FED-22JUN",
+        "lost": [
+         [
+          "FED-22JUN-T1.50",
+          0.06
+         ]
+        ]
+       },
+       {
+        "event": "2024-09-18 FED-24SEP",
+        "lost": [
+         [
+          "FED-24SEP-T5.00",
+          0.93
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "2023-06-14 FED-23JUN"
+      ],
+      "ifCalibrated": {
+       "n": 38,
+       "expected": 2.61,
+       "pAtMost": 0.5073,
+       "pAtLeast": 0.7524,
+       "nonMonotoneLadders": 1
+      }
+     }
+    },
+    "closeMinusStatement": {
+     "meetings": 43,
+     "minMinutes": -2580.0,
+     "medianMinutes": -5.0,
+     "maxMinutes": -4.0,
+     "closeAfterStatement": 0
+    }
+   }
+  },
+  "cpi": {
+   "new": {
+    "rule": "threshold",
+    "events": 10,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 10,
+      "qualifying": 10,
+      "surprises": 2,
+      "surpriseRate": 0.2,
+      "cp95": [
+       0.0252,
+       0.5561
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [
+       {
+        "event": "KXCPI-26JUN",
+        "lost": [
+         [
+          "KXCPI-26JUN-T-0.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26OCT",
+        "lost": [
+         [
+          "KXCPI-26OCT-T0.3",
+          0.14
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 10,
+       "expected": 2.11,
+       "pAtMost": 0.6446,
+       "pAtLeast": 0.6577,
+       "nonMonotoneLadders": 1
+      }
+     },
+     "7": {
+      "eventsPriced": 10,
+      "qualifying": 10,
+      "surprises": 2,
+      "surpriseRate": 0.2,
+      "cp95": [
+       0.0252,
+       0.5561
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [
+       {
+        "event": "KXCPI-26JUN",
+        "lost": [
+         [
+          "KXCPI-26JUN-T-0.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26OCT",
+        "lost": [
+         [
+          "KXCPI-26OCT-T0.3",
+          0.19
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 10,
+       "expected": 2.19,
+       "pAtMost": 0.6201,
+       "pAtLeast": 0.682,
+       "nonMonotoneLadders": 2
+      }
+     }
+    }
+   },
+   "old": {
+    "rule": "threshold",
+    "events": 52,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 52,
+      "qualifying": 48,
+      "surprises": 12,
+      "surpriseRate": 0.25,
+      "cp95": [
+       0.1364,
+       0.396
+      ],
+      "noQualifying": 4,
+      "surpriseEvents": [
+       {
+        "event": "CPI-22AUG",
+        "lost": [
+         [
+          "CPI-22AUG-T0.0",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUL",
+        "lost": [
+         [
+          "CPI-22JUL-T0.1",
+          0.82
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUN",
+        "lost": [
+         [
+          "CPI-22JUN-T1.2",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22MAY",
+        "lost": [
+         [
+          "CPI-22MAY-T0.9",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22OCT",
+        "lost": [
+         [
+          "CPI-22OCT-T0.4",
+          0.95
+         ],
+         [
+          "CPI-22OCT-T0.5",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23MAR",
+        "lost": [
+         [
+          "CPI-23MAR-T0.1",
+          0.85
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JUN",
+        "lost": [
+         [
+          "CPI-24JUN-T-0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24MAR",
+        "lost": [
+         [
+          "CPI-24MAR-T0.3",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24SEP",
+        "lost": [
+         [
+          "CPI-24SEP-T0.1",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25FEB",
+        "lost": [
+         [
+          "KXCPI-25FEB-T0.2",
+          0.82
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25JAN",
+        "lost": [
+         [
+          "KXCPI-25JAN-T0.4",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25MAR",
+        "lost": [
+         [
+          "KXCPI-25MAR-T-0.1",
+          0.91
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "CPI-21JUL",
+       "CPI-21JUN",
+       "CPI-21SEP",
+       "CPI-24JAN"
+      ],
+      "ifCalibrated": {
+       "n": 48,
+       "expected": 9.91,
+       "pAtMost": 0.8288,
+       "pAtLeast": 0.2739,
+       "nonMonotoneLadders": 6
+      }
+     },
+     "7": {
+      "eventsPriced": 51,
+      "qualifying": 47,
+      "surprises": 13,
+      "surpriseRate": 0.2766,
+      "cp95": [
+       0.1562,
+       0.4264
+      ],
+      "noQualifying": 4,
+      "surpriseEvents": [
+       {
+        "event": "CPI-21DEC",
+        "lost": [
+         [
+          "CPI-21DEC-T0.5",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUL",
+        "lost": [
+         [
+          "CPI-22JUL-T0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUN",
+        "lost": [
+         [
+          "CPI-22JUN-T1.1",
+          0.18
+         ],
+         [
+          "CPI-22JUN-T1.2",
+          0.11
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22MAY",
+        "lost": [
+         [
+          "CPI-22MAY-T0.9",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22OCT",
+        "lost": [
+         [
+          "CPI-22OCT-T0.4",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23MAR",
+        "lost": [
+         [
+          "CPI-23MAR-T0.1",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23OCT",
+        "lost": [
+         [
+          "CPI-23OCT-T0.0",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JAN",
+        "lost": [
+         [
+          "CPI-24JAN-T0.2",
+          0.08
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JUN",
+        "lost": [
+         [
+          "CPI-24JUN-T-0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24MAR",
+        "lost": [
+         [
+          "CPI-24MAR-T0.3",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24SEP",
+        "lost": [
+         [
+          "CPI-24SEP-T0.1",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25FEB",
+        "lost": [
+         [
+          "KXCPI-25FEB-T0.2",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25MAR",
+        "lost": [
+         [
+          "KXCPI-25MAR-T-0.1",
+          0.96
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "CPI-21JUL",
+       "CPI-21JUN",
+       "CPI-21SEP",
+       "CPI-23NOV"
+      ],
+      "ifCalibrated": {
+       "n": 47,
+       "expected": 9.63,
+       "pAtMost": 0.9208,
+       "pAtLeast": 0.1437,
+       "nonMonotoneLadders": 3
+      }
+     }
+    }
+   },
+   "combined": {
+    "rule": "threshold",
+    "events": 62,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 62,
+      "qualifying": 58,
+      "surprises": 14,
+      "surpriseRate": 0.2414,
+      "cp95": [
+       0.1387,
+       0.3717
+      ],
+      "noQualifying": 4,
+      "surpriseEvents": [
+       {
+        "event": "CPI-22AUG",
+        "lost": [
+         [
+          "CPI-22AUG-T0.0",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUL",
+        "lost": [
+         [
+          "CPI-22JUL-T0.1",
+          0.82
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUN",
+        "lost": [
+         [
+          "CPI-22JUN-T1.2",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22MAY",
+        "lost": [
+         [
+          "CPI-22MAY-T0.9",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22OCT",
+        "lost": [
+         [
+          "CPI-22OCT-T0.4",
+          0.95
+         ],
+         [
+          "CPI-22OCT-T0.5",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23MAR",
+        "lost": [
+         [
+          "CPI-23MAR-T0.1",
+          0.85
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JUN",
+        "lost": [
+         [
+          "CPI-24JUN-T-0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24MAR",
+        "lost": [
+         [
+          "CPI-24MAR-T0.3",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24SEP",
+        "lost": [
+         [
+          "CPI-24SEP-T0.1",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25FEB",
+        "lost": [
+         [
+          "KXCPI-25FEB-T0.2",
+          0.82
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25JAN",
+        "lost": [
+         [
+          "KXCPI-25JAN-T0.4",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25MAR",
+        "lost": [
+         [
+          "KXCPI-25MAR-T-0.1",
+          0.91
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26JUN",
+        "lost": [
+         [
+          "KXCPI-26JUN-T-0.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26OCT",
+        "lost": [
+         [
+          "KXCPI-26OCT-T0.3",
+          0.14
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "CPI-21JUL",
+       "CPI-21JUN",
+       "CPI-21SEP",
+       "CPI-24JAN"
+      ],
+      "ifCalibrated": {
+       "n": 58,
+       "expected": 12.02,
+       "pAtMost": 0.7965,
+       "pAtLeast": 0.3047,
+       "nonMonotoneLadders": 7
+      }
+     },
+     "7": {
+      "eventsPriced": 61,
+      "qualifying": 57,
+      "surprises": 15,
+      "surpriseRate": 0.2632,
+      "cp95": [
+       0.1554,
+       0.3966
+      ],
+      "noQualifying": 4,
+      "surpriseEvents": [
+       {
+        "event": "CPI-21DEC",
+        "lost": [
+         [
+          "CPI-21DEC-T0.5",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUL",
+        "lost": [
+         [
+          "CPI-22JUL-T0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUN",
+        "lost": [
+         [
+          "CPI-22JUN-T1.1",
+          0.18
+         ],
+         [
+          "CPI-22JUN-T1.2",
+          0.11
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22MAY",
+        "lost": [
+         [
+          "CPI-22MAY-T0.9",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22OCT",
+        "lost": [
+         [
+          "CPI-22OCT-T0.4",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23MAR",
+        "lost": [
+         [
+          "CPI-23MAR-T0.1",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23OCT",
+        "lost": [
+         [
+          "CPI-23OCT-T0.0",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JAN",
+        "lost": [
+         [
+          "CPI-24JAN-T0.2",
+          0.08
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JUN",
+        "lost": [
+         [
+          "CPI-24JUN-T-0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24MAR",
+        "lost": [
+         [
+          "CPI-24MAR-T0.3",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24SEP",
+        "lost": [
+         [
+          "CPI-24SEP-T0.1",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25FEB",
+        "lost": [
+         [
+          "KXCPI-25FEB-T0.2",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25MAR",
+        "lost": [
+         [
+          "KXCPI-25MAR-T-0.1",
+          0.96
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26JUN",
+        "lost": [
+         [
+          "KXCPI-26JUN-T-0.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26OCT",
+        "lost": [
+         [
+          "KXCPI-26OCT-T0.3",
+          0.19
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "CPI-21JUL",
+       "CPI-21JUN",
+       "CPI-21SEP",
+       "CPI-23NOV"
+      ],
+      "ifCalibrated": {
+       "n": 57,
+       "expected": 11.82,
+       "pAtMost": 0.8888,
+       "pAtLeast": 0.1831,
+       "nonMonotoneLadders": 5
+      }
+     }
+    }
+   }
+  },
+  "payrolls": {
+   "new": {
+    "rule": "threshold",
+    "events": 12,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 12,
+      "qualifying": 12,
+      "surprises": 9,
+      "surpriseRate": 0.75,
+      "cp95": [
+       0.4281,
+       0.9451
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [
+       {
+        "event": "KXPAYROLLS-26AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-26AUG-T100000",
+          0.13
+         ],
+         [
+          "KXPAYROLLS-26AUG-T125000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-26AUG-T150000",
+          0.07
+         ],
+         [
+          "KXPAYROLLS-26AUG-T90000",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26FEB",
+        "lost": [
+         [
+          "KXPAYROLLS-26FEB-T-25000",
+          0.95
+         ],
+         [
+          "KXPAYROLLS-26FEB-T0",
+          0.89
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JAN-T100000",
+          0.15
+         ],
+         [
+          "KXPAYROLLS-26JAN-T125000",
+          0.08
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUL-T0",
+          0.93
+         ],
+         [
+          "KXPAYROLLS-26JUL-T10000",
+          0.89
+         ],
+         [
+          "KXPAYROLLS-26JUL-T20000",
+          0.87
+         ],
+         [
+          "KXPAYROLLS-26JUL-T30000",
+          0.83
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUN-T60000",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAR-T125000",
+          0.14
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAY",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAY-T150000",
+          0.18
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26NOV",
+        "lost": [
+         [
+          "KXPAYROLLS-26NOV-T0",
+          0.92
+         ],
+         [
+          "KXPAYROLLS-26NOV-T10000",
+          0.9
+         ],
+         [
+          "KXPAYROLLS-26NOV-T20000",
+          0.88
+         ],
+         [
+          "KXPAYROLLS-26NOV-T30000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26NOV-T40000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26OCT",
+        "lost": [
+         [
+          "KXPAYROLLS-26OCT-T125000",
+          0.15
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 12,
+       "expected": 3.48,
+       "pAtMost": 0.9999,
+       "pAtLeast": 0.0011,
+       "nonMonotoneLadders": 4
+      }
+     },
+     "7": {
+      "eventsPriced": 12,
+      "qualifying": 12,
+      "surprises": 8,
+      "surpriseRate": 0.6667,
+      "cp95": [
+       0.3489,
+       0.9008
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [
+       {
+        "event": "KXPAYROLLS-26AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-26AUG-T100000",
+          0.18
+         ],
+         [
+          "KXPAYROLLS-26AUG-T125000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-26AUG-T90000",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26FEB",
+        "lost": [
+         [
+          "KXPAYROLLS-26FEB-T-25000",
+          0.96
+         ],
+         [
+          "KXPAYROLLS-26FEB-T0",
+          0.91
+         ],
+         [
+          "KXPAYROLLS-26FEB-T10000",
+          0.89
+         ],
+         [
+          "KXPAYROLLS-26FEB-T20000",
+          0.84
+         ],
+         [
+          "KXPAYROLLS-26FEB-T30000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JAN-T100000",
+          0.2
+         ],
+         [
+          "KXPAYROLLS-26JAN-T125000",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUL-T10000",
+          0.9
+         ],
+         [
+          "KXPAYROLLS-26JUL-T20000",
+          0.88
+         ],
+         [
+          "KXPAYROLLS-26JUL-T30000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26JUL-T40000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26JUL-T50000",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAR-T100000",
+          0.16
+         ],
+         [
+          "KXPAYROLLS-26MAR-T125000",
+          0.07
+         ],
+         [
+          "KXPAYROLLS-26MAR-T90000",
+          0.19
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAY",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAY-T150000",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26NOV",
+        "lost": [
+         [
+          "KXPAYROLLS-26NOV-T30000",
+          0.85
+         ],
+         [
+          "KXPAYROLLS-26NOV-T40000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26NOV-T50000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26OCT",
+        "lost": [
+         [
+          "KXPAYROLLS-26OCT-T125000",
+          0.13
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 12,
+       "expected": 3.47,
+       "pAtMost": 0.9989,
+       "pAtLeast": 0.0067,
+       "nonMonotoneLadders": 3
+      }
+     }
+    }
+   },
+   "old": {
+    "rule": "threshold",
+    "events": 21,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 21,
+      "qualifying": 20,
+      "surprises": 9,
+      "surpriseRate": 0.45,
+      "cp95": [
+       0.2306,
+       0.6847
+      ],
+      "noQualifying": 1,
+      "surpriseEvents": [
+       {
+        "event": "KXPAYROLLS-24DEC",
+        "lost": [
+         [
+          "KXPAYROLLS-24DEC-T250000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-24DEC-T227000",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-25AUG-T25000",
+          0.88
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-25JAN-T150000",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-25JUL-T100000",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-25MAR-T200000",
+          0.1
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25SEP",
+        "lost": [
+         [
+          "KXPAYROLLS-25SEP-T100000",
+          0.11
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24MAR",
+        "lost": [
+         [
+          "PAYROLLS-24MAR-T300000",
+          0.19
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24OCT",
+        "lost": [
+         [
+          "PAYROLLS-24OCT-T50000",
+          0.89
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24SEP",
+        "lost": [
+         [
+          "PAYROLLS-24SEP-T250000",
+          0.04
+         ],
+         [
+          "PAYROLLS-24SEP-T200000",
+          0.18
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "KXPAYROLLS-25NOV"
+      ],
+      "ifCalibrated": {
+       "n": 20,
+       "expected": 4.47,
+       "pAtMost": 0.9949,
+       "pAtLeast": 0.0184,
+       "nonMonotoneLadders": 1
+      }
+     },
+     "7": {
+      "eventsPriced": 21,
+      "qualifying": 16,
+      "surprises": 6,
+      "surpriseRate": 0.375,
+      "cp95": [
+       0.152,
+       0.6457
+      ],
+      "noQualifying": 5,
+      "surpriseEvents": [
+       {
+        "event": "KXPAYROLLS-25AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-25AUG-T25000",
+          0.88
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-25JAN-T150000",
+          0.85
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-25JUL-T100000",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-25MAR-T200000",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25SEP",
+        "lost": [
+         [
+          "KXPAYROLLS-25SEP-T100000",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24SEP",
+        "lost": [
+         [
+          "PAYROLLS-24SEP-T200000",
+          0.2
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "KXPAYROLLS-24DEC",
+       "KXPAYROLLS-24NOV",
+       "KXPAYROLLS-25NOV",
+       "PAYROLLS-24MAR",
+       "PAYROLLS-24MAY"
+      ],
+      "ifCalibrated": {
+       "n": 16,
+       "expected": 3.78,
+       "pAtMost": 0.9412,
+       "pAtLeast": 0.1525,
+       "nonMonotoneLadders": 1
+      }
+     }
+    }
+   },
+   "combined": {
+    "rule": "threshold",
+    "events": 33,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 33,
+      "qualifying": 32,
+      "surprises": 18,
+      "surpriseRate": 0.5625,
+      "cp95": [
+       0.3766,
+       0.7364
+      ],
+      "noQualifying": 1,
+      "surpriseEvents": [
+       {
+        "event": "KXPAYROLLS-24DEC",
+        "lost": [
+         [
+          "KXPAYROLLS-24DEC-T250000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-24DEC-T227000",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-25AUG-T25000",
+          0.88
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-25JAN-T150000",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-25JUL-T100000",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-25MAR-T200000",
+          0.1
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25SEP",
+        "lost": [
+         [
+          "KXPAYROLLS-25SEP-T100000",
+          0.11
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-26AUG-T100000",
+          0.13
+         ],
+         [
+          "KXPAYROLLS-26AUG-T125000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-26AUG-T150000",
+          0.07
+         ],
+         [
+          "KXPAYROLLS-26AUG-T90000",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26FEB",
+        "lost": [
+         [
+          "KXPAYROLLS-26FEB-T-25000",
+          0.95
+         ],
+         [
+          "KXPAYROLLS-26FEB-T0",
+          0.89
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JAN-T100000",
+          0.15
+         ],
+         [
+          "KXPAYROLLS-26JAN-T125000",
+          0.08
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUL-T0",
+          0.93
+         ],
+         [
+          "KXPAYROLLS-26JUL-T10000",
+          0.89
+         ],
+         [
+          "KXPAYROLLS-26JUL-T20000",
+          0.87
+         ],
+         [
+          "KXPAYROLLS-26JUL-T30000",
+          0.83
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUN-T60000",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAR-T125000",
+          0.14
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAY",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAY-T150000",
+          0.18
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26NOV",
+        "lost": [
+         [
+          "KXPAYROLLS-26NOV-T0",
+          0.92
+         ],
+         [
+          "KXPAYROLLS-26NOV-T10000",
+          0.9
+         ],
+         [
+          "KXPAYROLLS-26NOV-T20000",
+          0.88
+         ],
+         [
+          "KXPAYROLLS-26NOV-T30000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26NOV-T40000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26OCT",
+        "lost": [
+         [
+          "KXPAYROLLS-26OCT-T125000",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24MAR",
+        "lost": [
+         [
+          "PAYROLLS-24MAR-T300000",
+          0.19
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24OCT",
+        "lost": [
+         [
+          "PAYROLLS-24OCT-T50000",
+          0.89
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24SEP",
+        "lost": [
+         [
+          "PAYROLLS-24SEP-T250000",
+          0.04
+         ],
+         [
+          "PAYROLLS-24SEP-T200000",
+          0.18
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "KXPAYROLLS-25NOV"
+      ],
+      "ifCalibrated": {
+       "n": 32,
+       "expected": 7.95,
+       "pAtMost": 1.0,
+       "pAtLeast": 0.0001,
+       "nonMonotoneLadders": 5
+      }
+     },
+     "7": {
+      "eventsPriced": 33,
+      "qualifying": 28,
+      "surprises": 14,
+      "surpriseRate": 0.5,
+      "cp95": [
+       0.3065,
+       0.6935
+      ],
+      "noQualifying": 5,
+      "surpriseEvents": [
+       {
+        "event": "KXPAYROLLS-25AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-25AUG-T25000",
+          0.88
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-25JAN-T150000",
+          0.85
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-25JUL-T100000",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-25MAR-T200000",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25SEP",
+        "lost": [
+         [
+          "KXPAYROLLS-25SEP-T100000",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-26AUG-T100000",
+          0.18
+         ],
+         [
+          "KXPAYROLLS-26AUG-T125000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-26AUG-T90000",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26FEB",
+        "lost": [
+         [
+          "KXPAYROLLS-26FEB-T-25000",
+          0.96
+         ],
+         [
+          "KXPAYROLLS-26FEB-T0",
+          0.91
+         ],
+         [
+          "KXPAYROLLS-26FEB-T10000",
+          0.89
+         ],
+         [
+          "KXPAYROLLS-26FEB-T20000",
+          0.84
+         ],
+         [
+          "KXPAYROLLS-26FEB-T30000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JAN-T100000",
+          0.2
+         ],
+         [
+          "KXPAYROLLS-26JAN-T125000",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUL-T10000",
+          0.9
+         ],
+         [
+          "KXPAYROLLS-26JUL-T20000",
+          0.88
+         ],
+         [
+          "KXPAYROLLS-26JUL-T30000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26JUL-T40000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26JUL-T50000",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAR-T100000",
+          0.16
+         ],
+         [
+          "KXPAYROLLS-26MAR-T125000",
+          0.07
+         ],
+         [
+          "KXPAYROLLS-26MAR-T90000",
+          0.19
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAY",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAY-T150000",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26NOV",
+        "lost": [
+         [
+          "KXPAYROLLS-26NOV-T30000",
+          0.85
+         ],
+         [
+          "KXPAYROLLS-26NOV-T40000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26NOV-T50000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26OCT",
+        "lost": [
+         [
+          "KXPAYROLLS-26OCT-T125000",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24SEP",
+        "lost": [
+         [
+          "PAYROLLS-24SEP-T200000",
+          0.2
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "KXPAYROLLS-24DEC",
+       "KXPAYROLLS-24NOV",
+       "KXPAYROLLS-25NOV",
+       "PAYROLLS-24MAR",
+       "PAYROLLS-24MAY"
+      ],
+      "ifCalibrated": {
+       "n": 28,
+       "expected": 7.25,
+       "pAtMost": 0.9986,
+       "pAtLeast": 0.0047,
+       "nonMonotoneLadders": 4
+      }
+     }
+    }
+   }
+  },
+  "unemployment": {
+   "new": {
+    "rule": "threshold",
+    "events": 11,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 11,
+      "qualifying": 11,
+      "surprises": 0,
+      "surpriseRate": 0.0,
+      "cp95": [
+       0.0,
+       0.2849
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 11,
+       "expected": 1.64,
+       "pAtMost": 0.1665,
+       "pAtLeast": 1.0,
+       "nonMonotoneLadders": 4
+      }
+     },
+     "7": {
+      "eventsPriced": 11,
+      "qualifying": 11,
+      "surprises": 3,
+      "surpriseRate": 0.2727,
+      "cp95": [
+       0.0602,
+       0.6097
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [
+       {
+        "event": "KXU3-26JUL",
+        "lost": [
+         [
+          "KXU3-26JUL-T4.1",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26MAR",
+        "lost": [
+         [
+          "KXU3-26MAR-T4.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26NOV",
+        "lost": [
+         [
+          "KXU3-26NOV-T4.0",
+          0.86
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 11,
+       "expected": 1.99,
+       "pAtMost": 0.8814,
+       "pAtLeast": 0.3186,
+       "nonMonotoneLadders": 2
+      }
+     }
+    }
+   },
+   "old": {
+    "rule": "threshold",
+    "events": 52,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 50,
+      "qualifying": 40,
+      "surprises": 11,
+      "surpriseRate": 0.275,
+      "cp95": [
+       0.146,
+       0.4389
+      ],
+      "noQualifying": 10,
+      "surpriseEvents": [
+       {
+        "event": "KXU3-24DEC",
+        "lost": [
+         [
+          "KXU3-24DEC-T4.1",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JAN",
+        "lost": [
+         [
+          "KXU3-25JAN-T4.0",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JUN",
+        "lost": [
+         [
+          "KXU3-25JUN-T4.1",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "U3-22AUG",
+        "lost": [
+         [
+          "U3-22AUG-T3.6",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "U3-22DEC",
+        "lost": [
+         [
+          "U3-22DEC-T3.6",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "U3-22JUL",
+        "lost": [
+         [
+          "U3-22JUL-T3.5",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "U3-22SEP",
+        "lost": [
+         [
+          "U3-22SEP-T3.5",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "U3-23FEB",
+        "lost": [
+         [
+          "U3-23FEB-T3.5",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "U3-23MAR",
+        "lost": [
+         [
+          "U3-23MAR-T3.5",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "U3-23MAY",
+        "lost": [
+         [
+          "U3-23MAY-T3.6",
+          0.1
+         ]
+        ]
+       },
+       {
+        "event": "U3-23NOV",
+        "lost": [
+         [
+          "U3-23NOV-T3.7",
+          0.87
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "U3-21AUG",
+       "U3-21DEC",
+       "U3-21JUL",
+       "U3-21NOV",
+       "U3-21OCT",
+       "U3-21SEP",
+       "U3-22FEB",
+       "U3-22MAR",
+       "U3-23JUL",
+       "U3-24SEP"
+      ],
+      "ifCalibrated": {
+       "n": 40,
+       "expected": 7.79,
+       "pAtMost": 0.9304,
+       "pAtLeast": 0.1352,
+       "nonMonotoneLadders": 0
+      }
+     },
+     "7": {
+      "eventsPriced": 45,
+      "qualifying": 33,
+      "surprises": 7,
+      "surpriseRate": 0.2121,
+      "cp95": [
+       0.0898,
+       0.3891
+      ],
+      "noQualifying": 12,
+      "surpriseEvents": [
+       {
+        "event": "KXU3-24DEC",
+        "lost": [
+         [
+          "KXU3-24DEC-T4.1",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25DEC",
+        "lost": [
+         [
+          "KXU3-25DEC-T4.4",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JAN",
+        "lost": [
+         [
+          "KXU3-25JAN-T4.0",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JUN",
+        "lost": [
+         [
+          "KXU3-25JUN-T4.1",
+          0.91
+         ]
+        ]
+       },
+       {
+        "event": "U3-22AUG",
+        "lost": [
+         [
+          "U3-22AUG-T3.6",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "U3-22JUL",
+        "lost": [
+         [
+          "U3-22JUL-T3.5",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "U3-23JUL",
+        "lost": [
+         [
+          "U3-23JUL-T3.5",
+          0.83
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "U3-21AUG",
+       "U3-21DEC",
+       "U3-21NOV",
+       "U3-21OCT",
+       "U3-22JAN",
+       "U3-22NOV",
+       "U3-23AUG",
+       "U3-23DEC",
+       "U3-23FEB",
+       "U3-24FEB",
+       "U3-24JUL",
+       "U3-24MAR"
+      ],
+      "ifCalibrated": {
+       "n": 33,
+       "expected": 6.06,
+       "pAtMost": 0.7554,
+       "pAtLeast": 0.4033,
+       "nonMonotoneLadders": 2
+      }
+     }
+    }
+   },
+   "combined": {
+    "rule": "threshold",
+    "events": 63,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 61,
+      "qualifying": 51,
+      "surprises": 11,
+      "surpriseRate": 0.2157,
+      "cp95": [
+       0.1129,
+       0.3532
+      ],
+      "noQualifying": 10,
+      "surpriseEvents": [
+       {
+        "event": "KXU3-24DEC",
+        "lost": [
+         [
+          "KXU3-24DEC-T4.1",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JAN",
+        "lost": [
+         [
+          "KXU3-25JAN-T4.0",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JUN",
+        "lost": [
+         [
+          "KXU3-25JUN-T4.1",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "U3-22AUG",
+        "lost": [
+         [
+          "U3-22AUG-T3.6",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "U3-22DEC",
+        "lost": [
+         [
+          "U3-22DEC-T3.6",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "U3-22JUL",
+        "lost": [
+         [
+          "U3-22JUL-T3.5",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "U3-22SEP",
+        "lost": [
+         [
+          "U3-22SEP-T3.5",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "U3-23FEB",
+        "lost": [
+         [
+          "U3-23FEB-T3.5",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "U3-23MAR",
+        "lost": [
+         [
+          "U3-23MAR-T3.5",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "U3-23MAY",
+        "lost": [
+         [
+          "U3-23MAY-T3.6",
+          0.1
+         ]
+        ]
+       },
+       {
+        "event": "U3-23NOV",
+        "lost": [
+         [
+          "U3-23NOV-T3.7",
+          0.87
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "U3-21AUG",
+       "U3-21DEC",
+       "U3-21JUL",
+       "U3-21NOV",
+       "U3-21OCT",
+       "U3-21SEP",
+       "U3-22FEB",
+       "U3-22MAR",
+       "U3-23JUL",
+       "U3-24SEP"
+      ],
+      "ifCalibrated": {
+       "n": 51,
+       "expected": 9.43,
+       "pAtMost": 0.7817,
+       "pAtLeast": 0.3358,
+       "nonMonotoneLadders": 4
+      }
+     },
+     "7": {
+      "eventsPriced": 56,
+      "qualifying": 44,
+      "surprises": 10,
+      "surpriseRate": 0.2273,
+      "cp95": [
+       0.1147,
+       0.3784
+      ],
+      "noQualifying": 12,
+      "surpriseEvents": [
+       {
+        "event": "KXU3-24DEC",
+        "lost": [
+         [
+          "KXU3-24DEC-T4.1",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25DEC",
+        "lost": [
+         [
+          "KXU3-25DEC-T4.4",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JAN",
+        "lost": [
+         [
+          "KXU3-25JAN-T4.0",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JUN",
+        "lost": [
+         [
+          "KXU3-25JUN-T4.1",
+          0.91
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26JUL",
+        "lost": [
+         [
+          "KXU3-26JUL-T4.1",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26MAR",
+        "lost": [
+         [
+          "KXU3-26MAR-T4.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26NOV",
+        "lost": [
+         [
+          "KXU3-26NOV-T4.0",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "U3-22AUG",
+        "lost": [
+         [
+          "U3-22AUG-T3.6",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "U3-22JUL",
+        "lost": [
+         [
+          "U3-22JUL-T3.5",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "U3-23JUL",
+        "lost": [
+         [
+          "U3-23JUL-T3.5",
+          0.83
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "U3-21AUG",
+       "U3-21DEC",
+       "U3-21NOV",
+       "U3-21OCT",
+       "U3-22JAN",
+       "U3-22NOV",
+       "U3-23AUG",
+       "U3-23DEC",
+       "U3-23FEB",
+       "U3-24FEB",
+       "U3-24JUL",
+       "U3-24MAR"
+      ],
+      "ifCalibrated": {
+       "n": 44,
+       "expected": 8.05,
+       "pAtMost": 0.8376,
+       "pAtLeast": 0.2725,
+       "nonMonotoneLadders": 4
+      }
+     }
+    }
+   }
+  },
+  "allReleases": {
+   "new": {
+    "rule": "threshold",
+    "events": 33,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 33,
+      "qualifying": 33,
+      "surprises": 11,
+      "surpriseRate": 0.3333,
+      "cp95": [
+       0.1796,
+       0.5183
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [
+       {
+        "event": "KXCPI-26JUN",
+        "lost": [
+         [
+          "KXCPI-26JUN-T-0.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26OCT",
+        "lost": [
+         [
+          "KXCPI-26OCT-T0.3",
+          0.14
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-26AUG-T100000",
+          0.13
+         ],
+         [
+          "KXPAYROLLS-26AUG-T125000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-26AUG-T150000",
+          0.07
+         ],
+         [
+          "KXPAYROLLS-26AUG-T90000",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26FEB",
+        "lost": [
+         [
+          "KXPAYROLLS-26FEB-T-25000",
+          0.95
+         ],
+         [
+          "KXPAYROLLS-26FEB-T0",
+          0.89
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JAN-T100000",
+          0.15
+         ],
+         [
+          "KXPAYROLLS-26JAN-T125000",
+          0.08
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUL-T0",
+          0.93
+         ],
+         [
+          "KXPAYROLLS-26JUL-T10000",
+          0.89
+         ],
+         [
+          "KXPAYROLLS-26JUL-T20000",
+          0.87
+         ],
+         [
+          "KXPAYROLLS-26JUL-T30000",
+          0.83
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUN-T60000",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAR-T125000",
+          0.14
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAY",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAY-T150000",
+          0.18
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26NOV",
+        "lost": [
+         [
+          "KXPAYROLLS-26NOV-T0",
+          0.92
+         ],
+         [
+          "KXPAYROLLS-26NOV-T10000",
+          0.9
+         ],
+         [
+          "KXPAYROLLS-26NOV-T20000",
+          0.88
+         ],
+         [
+          "KXPAYROLLS-26NOV-T30000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26NOV-T40000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26OCT",
+        "lost": [
+         [
+          "KXPAYROLLS-26OCT-T125000",
+          0.15
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 33,
+       "expected": 7.23,
+       "pAtMost": 0.9615,
+       "pAtLeast": 0.0843,
+       "nonMonotoneLadders": 9
+      }
+     },
+     "7": {
+      "eventsPriced": 33,
+      "qualifying": 33,
+      "surprises": 13,
+      "surpriseRate": 0.3939,
+      "cp95": [
+       0.2291,
+       0.5786
+      ],
+      "noQualifying": 0,
+      "surpriseEvents": [
+       {
+        "event": "KXCPI-26JUN",
+        "lost": [
+         [
+          "KXCPI-26JUN-T-0.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26OCT",
+        "lost": [
+         [
+          "KXCPI-26OCT-T0.3",
+          0.19
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-26AUG-T100000",
+          0.18
+         ],
+         [
+          "KXPAYROLLS-26AUG-T125000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-26AUG-T90000",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26FEB",
+        "lost": [
+         [
+          "KXPAYROLLS-26FEB-T-25000",
+          0.96
+         ],
+         [
+          "KXPAYROLLS-26FEB-T0",
+          0.91
+         ],
+         [
+          "KXPAYROLLS-26FEB-T10000",
+          0.89
+         ],
+         [
+          "KXPAYROLLS-26FEB-T20000",
+          0.84
+         ],
+         [
+          "KXPAYROLLS-26FEB-T30000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JAN-T100000",
+          0.2
+         ],
+         [
+          "KXPAYROLLS-26JAN-T125000",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUL-T10000",
+          0.9
+         ],
+         [
+          "KXPAYROLLS-26JUL-T20000",
+          0.88
+         ],
+         [
+          "KXPAYROLLS-26JUL-T30000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26JUL-T40000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26JUL-T50000",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAR-T100000",
+          0.16
+         ],
+         [
+          "KXPAYROLLS-26MAR-T125000",
+          0.07
+         ],
+         [
+          "KXPAYROLLS-26MAR-T90000",
+          0.19
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAY",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAY-T150000",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26NOV",
+        "lost": [
+         [
+          "KXPAYROLLS-26NOV-T30000",
+          0.85
+         ],
+         [
+          "KXPAYROLLS-26NOV-T40000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26NOV-T50000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26OCT",
+        "lost": [
+         [
+          "KXPAYROLLS-26OCT-T125000",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26JUL",
+        "lost": [
+         [
+          "KXU3-26JUL-T4.1",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26MAR",
+        "lost": [
+         [
+          "KXU3-26MAR-T4.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26NOV",
+        "lost": [
+         [
+          "KXU3-26NOV-T4.0",
+          0.86
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [],
+      "ifCalibrated": {
+       "n": 33,
+       "expected": 7.65,
+       "pAtMost": 0.9902,
+       "pAtLeast": 0.0251,
+       "nonMonotoneLadders": 7
+      }
+     }
+    }
+   },
+   "old": {
+    "rule": "threshold",
+    "events": 125,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 123,
+      "qualifying": 108,
+      "surprises": 32,
+      "surpriseRate": 0.2963,
+      "cp95": [
+       0.2123,
+       0.3918
+      ],
+      "noQualifying": 15,
+      "surpriseEvents": [
+       {
+        "event": "CPI-22AUG",
+        "lost": [
+         [
+          "CPI-22AUG-T0.0",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUL",
+        "lost": [
+         [
+          "CPI-22JUL-T0.1",
+          0.82
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUN",
+        "lost": [
+         [
+          "CPI-22JUN-T1.2",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22MAY",
+        "lost": [
+         [
+          "CPI-22MAY-T0.9",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22OCT",
+        "lost": [
+         [
+          "CPI-22OCT-T0.4",
+          0.95
+         ],
+         [
+          "CPI-22OCT-T0.5",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23MAR",
+        "lost": [
+         [
+          "CPI-23MAR-T0.1",
+          0.85
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JUN",
+        "lost": [
+         [
+          "CPI-24JUN-T-0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24MAR",
+        "lost": [
+         [
+          "CPI-24MAR-T0.3",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24SEP",
+        "lost": [
+         [
+          "CPI-24SEP-T0.1",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25FEB",
+        "lost": [
+         [
+          "KXCPI-25FEB-T0.2",
+          0.82
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25JAN",
+        "lost": [
+         [
+          "KXCPI-25JAN-T0.4",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25MAR",
+        "lost": [
+         [
+          "KXCPI-25MAR-T-0.1",
+          0.91
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-24DEC",
+        "lost": [
+         [
+          "KXPAYROLLS-24DEC-T250000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-24DEC-T227000",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-25AUG-T25000",
+          0.88
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-25JAN-T150000",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-25JUL-T100000",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-25MAR-T200000",
+          0.1
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25SEP",
+        "lost": [
+         [
+          "KXPAYROLLS-25SEP-T100000",
+          0.11
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-24DEC",
+        "lost": [
+         [
+          "KXU3-24DEC-T4.1",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JAN",
+        "lost": [
+         [
+          "KXU3-25JAN-T4.0",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JUN",
+        "lost": [
+         [
+          "KXU3-25JUN-T4.1",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24MAR",
+        "lost": [
+         [
+          "PAYROLLS-24MAR-T300000",
+          0.19
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24OCT",
+        "lost": [
+         [
+          "PAYROLLS-24OCT-T50000",
+          0.89
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24SEP",
+        "lost": [
+         [
+          "PAYROLLS-24SEP-T250000",
+          0.04
+         ],
+         [
+          "PAYROLLS-24SEP-T200000",
+          0.18
+         ]
+        ]
+       },
+       {
+        "event": "U3-22AUG",
+        "lost": [
+         [
+          "U3-22AUG-T3.6",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "U3-22DEC",
+        "lost": [
+         [
+          "U3-22DEC-T3.6",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "U3-22JUL",
+        "lost": [
+         [
+          "U3-22JUL-T3.5",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "U3-22SEP",
+        "lost": [
+         [
+          "U3-22SEP-T3.5",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "U3-23FEB",
+        "lost": [
+         [
+          "U3-23FEB-T3.5",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "U3-23MAR",
+        "lost": [
+         [
+          "U3-23MAR-T3.5",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "U3-23MAY",
+        "lost": [
+         [
+          "U3-23MAY-T3.6",
+          0.1
+         ]
+        ]
+       },
+       {
+        "event": "U3-23NOV",
+        "lost": [
+         [
+          "U3-23NOV-T3.7",
+          0.87
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "CPI-21JUL",
+       "CPI-21JUN",
+       "CPI-21SEP",
+       "CPI-24JAN",
+       "KXPAYROLLS-25NOV",
+       "U3-21AUG",
+       "U3-21DEC",
+       "U3-21JUL",
+       "U3-21NOV",
+       "U3-21OCT",
+       "U3-21SEP",
+       "U3-22FEB",
+       "U3-22MAR",
+       "U3-23JUL",
+       "U3-24SEP"
+      ],
+      "ifCalibrated": {
+       "n": 108,
+       "expected": 22.17,
+       "pAtMost": 0.9923,
+       "pAtLeast": 0.0139,
+       "nonMonotoneLadders": 7
+      }
+     },
+     "7": {
+      "eventsPriced": 117,
+      "qualifying": 96,
+      "surprises": 26,
+      "surpriseRate": 0.2708,
+      "cp95": [
+       0.1852,
+       0.3711
+      ],
+      "noQualifying": 21,
+      "surpriseEvents": [
+       {
+        "event": "CPI-21DEC",
+        "lost": [
+         [
+          "CPI-21DEC-T0.5",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUL",
+        "lost": [
+         [
+          "CPI-22JUL-T0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUN",
+        "lost": [
+         [
+          "CPI-22JUN-T1.1",
+          0.18
+         ],
+         [
+          "CPI-22JUN-T1.2",
+          0.11
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22MAY",
+        "lost": [
+         [
+          "CPI-22MAY-T0.9",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22OCT",
+        "lost": [
+         [
+          "CPI-22OCT-T0.4",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23MAR",
+        "lost": [
+         [
+          "CPI-23MAR-T0.1",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23OCT",
+        "lost": [
+         [
+          "CPI-23OCT-T0.0",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JAN",
+        "lost": [
+         [
+          "CPI-24JAN-T0.2",
+          0.08
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JUN",
+        "lost": [
+         [
+          "CPI-24JUN-T-0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24MAR",
+        "lost": [
+         [
+          "CPI-24MAR-T0.3",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24SEP",
+        "lost": [
+         [
+          "CPI-24SEP-T0.1",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25FEB",
+        "lost": [
+         [
+          "KXCPI-25FEB-T0.2",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25MAR",
+        "lost": [
+         [
+          "KXCPI-25MAR-T-0.1",
+          0.96
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-25AUG-T25000",
+          0.88
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-25JAN-T150000",
+          0.85
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-25JUL-T100000",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-25MAR-T200000",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25SEP",
+        "lost": [
+         [
+          "KXPAYROLLS-25SEP-T100000",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-24DEC",
+        "lost": [
+         [
+          "KXU3-24DEC-T4.1",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25DEC",
+        "lost": [
+         [
+          "KXU3-25DEC-T4.4",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JAN",
+        "lost": [
+         [
+          "KXU3-25JAN-T4.0",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JUN",
+        "lost": [
+         [
+          "KXU3-25JUN-T4.1",
+          0.91
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24SEP",
+        "lost": [
+         [
+          "PAYROLLS-24SEP-T200000",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "U3-22AUG",
+        "lost": [
+         [
+          "U3-22AUG-T3.6",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "U3-22JUL",
+        "lost": [
+         [
+          "U3-22JUL-T3.5",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "U3-23JUL",
+        "lost": [
+         [
+          "U3-23JUL-T3.5",
+          0.83
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "CPI-21JUL",
+       "CPI-21JUN",
+       "CPI-21SEP",
+       "CPI-23NOV",
+       "KXPAYROLLS-24DEC",
+       "KXPAYROLLS-24NOV",
+       "KXPAYROLLS-25NOV",
+       "PAYROLLS-24MAR",
+       "PAYROLLS-24MAY",
+       "U3-21AUG",
+       "U3-21DEC",
+       "U3-21NOV",
+       "U3-21OCT",
+       "U3-22JAN",
+       "U3-22NOV",
+       "U3-23AUG",
+       "U3-23DEC",
+       "U3-23FEB",
+       "U3-24FEB",
+       "U3-24JUL",
+       "U3-24MAR"
+      ],
+      "ifCalibrated": {
+       "n": 96,
+       "expected": 19.47,
+       "pAtMost": 0.9631,
+       "pAtLeast": 0.0614,
+       "nonMonotoneLadders": 6
+      }
+     }
+    }
+   },
+   "combined": {
+    "rule": "threshold",
+    "events": 158,
+    "excluded": {},
+    "counts": {
+     "1": {
+      "eventsPriced": 156,
+      "qualifying": 141,
+      "surprises": 43,
+      "surpriseRate": 0.305,
+      "cp95": [
+       0.2303,
+       0.388
+      ],
+      "noQualifying": 15,
+      "surpriseEvents": [
+       {
+        "event": "CPI-22AUG",
+        "lost": [
+         [
+          "CPI-22AUG-T0.0",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUL",
+        "lost": [
+         [
+          "CPI-22JUL-T0.1",
+          0.82
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUN",
+        "lost": [
+         [
+          "CPI-22JUN-T1.2",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22MAY",
+        "lost": [
+         [
+          "CPI-22MAY-T0.9",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22OCT",
+        "lost": [
+         [
+          "CPI-22OCT-T0.4",
+          0.95
+         ],
+         [
+          "CPI-22OCT-T0.5",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23MAR",
+        "lost": [
+         [
+          "CPI-23MAR-T0.1",
+          0.85
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JUN",
+        "lost": [
+         [
+          "CPI-24JUN-T-0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24MAR",
+        "lost": [
+         [
+          "CPI-24MAR-T0.3",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24SEP",
+        "lost": [
+         [
+          "CPI-24SEP-T0.1",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25FEB",
+        "lost": [
+         [
+          "KXCPI-25FEB-T0.2",
+          0.82
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25JAN",
+        "lost": [
+         [
+          "KXCPI-25JAN-T0.4",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25MAR",
+        "lost": [
+         [
+          "KXCPI-25MAR-T-0.1",
+          0.91
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26JUN",
+        "lost": [
+         [
+          "KXCPI-26JUN-T-0.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26OCT",
+        "lost": [
+         [
+          "KXCPI-26OCT-T0.3",
+          0.14
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-24DEC",
+        "lost": [
+         [
+          "KXPAYROLLS-24DEC-T250000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-24DEC-T227000",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-25AUG-T25000",
+          0.88
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-25JAN-T150000",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-25JUL-T100000",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-25MAR-T200000",
+          0.1
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25SEP",
+        "lost": [
+         [
+          "KXPAYROLLS-25SEP-T100000",
+          0.11
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-26AUG-T100000",
+          0.13
+         ],
+         [
+          "KXPAYROLLS-26AUG-T125000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-26AUG-T150000",
+          0.07
+         ],
+         [
+          "KXPAYROLLS-26AUG-T90000",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26FEB",
+        "lost": [
+         [
+          "KXPAYROLLS-26FEB-T-25000",
+          0.95
+         ],
+         [
+          "KXPAYROLLS-26FEB-T0",
+          0.89
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JAN-T100000",
+          0.15
+         ],
+         [
+          "KXPAYROLLS-26JAN-T125000",
+          0.08
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUL-T0",
+          0.93
+         ],
+         [
+          "KXPAYROLLS-26JUL-T10000",
+          0.89
+         ],
+         [
+          "KXPAYROLLS-26JUL-T20000",
+          0.87
+         ],
+         [
+          "KXPAYROLLS-26JUL-T30000",
+          0.83
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUN-T60000",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAR-T125000",
+          0.14
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAY",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAY-T150000",
+          0.18
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26NOV",
+        "lost": [
+         [
+          "KXPAYROLLS-26NOV-T0",
+          0.92
+         ],
+         [
+          "KXPAYROLLS-26NOV-T10000",
+          0.9
+         ],
+         [
+          "KXPAYROLLS-26NOV-T20000",
+          0.88
+         ],
+         [
+          "KXPAYROLLS-26NOV-T30000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26NOV-T40000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26OCT",
+        "lost": [
+         [
+          "KXPAYROLLS-26OCT-T125000",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-24DEC",
+        "lost": [
+         [
+          "KXU3-24DEC-T4.1",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JAN",
+        "lost": [
+         [
+          "KXU3-25JAN-T4.0",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JUN",
+        "lost": [
+         [
+          "KXU3-25JUN-T4.1",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24MAR",
+        "lost": [
+         [
+          "PAYROLLS-24MAR-T300000",
+          0.19
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24OCT",
+        "lost": [
+         [
+          "PAYROLLS-24OCT-T50000",
+          0.89
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24SEP",
+        "lost": [
+         [
+          "PAYROLLS-24SEP-T250000",
+          0.04
+         ],
+         [
+          "PAYROLLS-24SEP-T200000",
+          0.18
+         ]
+        ]
+       },
+       {
+        "event": "U3-22AUG",
+        "lost": [
+         [
+          "U3-22AUG-T3.6",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "U3-22DEC",
+        "lost": [
+         [
+          "U3-22DEC-T3.6",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "U3-22JUL",
+        "lost": [
+         [
+          "U3-22JUL-T3.5",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "U3-22SEP",
+        "lost": [
+         [
+          "U3-22SEP-T3.5",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "U3-23FEB",
+        "lost": [
+         [
+          "U3-23FEB-T3.5",
+          0.15
+         ]
+        ]
+       },
+       {
+        "event": "U3-23MAR",
+        "lost": [
+         [
+          "U3-23MAR-T3.5",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "U3-23MAY",
+        "lost": [
+         [
+          "U3-23MAY-T3.6",
+          0.1
+         ]
+        ]
+       },
+       {
+        "event": "U3-23NOV",
+        "lost": [
+         [
+          "U3-23NOV-T3.7",
+          0.87
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "CPI-21JUL",
+       "CPI-21JUN",
+       "CPI-21SEP",
+       "CPI-24JAN",
+       "KXPAYROLLS-25NOV",
+       "U3-21AUG",
+       "U3-21DEC",
+       "U3-21JUL",
+       "U3-21NOV",
+       "U3-21OCT",
+       "U3-21SEP",
+       "U3-22FEB",
+       "U3-22MAR",
+       "U3-23JUL",
+       "U3-24SEP"
+      ],
+      "ifCalibrated": {
+       "n": 141,
+       "expected": 29.4,
+       "pAtMost": 0.9979,
+       "pAtLeast": 0.0038,
+       "nonMonotoneLadders": 16
+      }
+     },
+     "7": {
+      "eventsPriced": 150,
+      "qualifying": 129,
+      "surprises": 39,
+      "surpriseRate": 0.3023,
+      "cp95": [
+       0.2246,
+       0.3894
+      ],
+      "noQualifying": 21,
+      "surpriseEvents": [
+       {
+        "event": "CPI-21DEC",
+        "lost": [
+         [
+          "CPI-21DEC-T0.5",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUL",
+        "lost": [
+         [
+          "CPI-22JUL-T0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22JUN",
+        "lost": [
+         [
+          "CPI-22JUN-T1.1",
+          0.18
+         ],
+         [
+          "CPI-22JUN-T1.2",
+          0.11
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22MAY",
+        "lost": [
+         [
+          "CPI-22MAY-T0.9",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "CPI-22OCT",
+        "lost": [
+         [
+          "CPI-22OCT-T0.4",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23MAR",
+        "lost": [
+         [
+          "CPI-23MAR-T0.1",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "CPI-23OCT",
+        "lost": [
+         [
+          "CPI-23OCT-T0.0",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JAN",
+        "lost": [
+         [
+          "CPI-24JAN-T0.2",
+          0.08
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24JUN",
+        "lost": [
+         [
+          "CPI-24JUN-T-0.1",
+          0.87
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24MAR",
+        "lost": [
+         [
+          "CPI-24MAR-T0.3",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "CPI-24SEP",
+        "lost": [
+         [
+          "CPI-24SEP-T0.1",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25FEB",
+        "lost": [
+         [
+          "KXCPI-25FEB-T0.2",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-25MAR",
+        "lost": [
+         [
+          "KXCPI-25MAR-T-0.1",
+          0.96
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26JUN",
+        "lost": [
+         [
+          "KXCPI-26JUN-T-0.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXCPI-26OCT",
+        "lost": [
+         [
+          "KXCPI-26OCT-T0.3",
+          0.19
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-25AUG-T25000",
+          0.88
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-25JAN-T150000",
+          0.85
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-25JUL-T100000",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-25MAR-T200000",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-25SEP",
+        "lost": [
+         [
+          "KXPAYROLLS-25SEP-T100000",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26AUG",
+        "lost": [
+         [
+          "KXPAYROLLS-26AUG-T100000",
+          0.18
+         ],
+         [
+          "KXPAYROLLS-26AUG-T125000",
+          0.12
+         ],
+         [
+          "KXPAYROLLS-26AUG-T90000",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26FEB",
+        "lost": [
+         [
+          "KXPAYROLLS-26FEB-T-25000",
+          0.96
+         ],
+         [
+          "KXPAYROLLS-26FEB-T0",
+          0.91
+         ],
+         [
+          "KXPAYROLLS-26FEB-T10000",
+          0.89
+         ],
+         [
+          "KXPAYROLLS-26FEB-T20000",
+          0.84
+         ],
+         [
+          "KXPAYROLLS-26FEB-T30000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JAN",
+        "lost": [
+         [
+          "KXPAYROLLS-26JAN-T100000",
+          0.2
+         ],
+         [
+          "KXPAYROLLS-26JAN-T125000",
+          0.12
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26JUL",
+        "lost": [
+         [
+          "KXPAYROLLS-26JUL-T10000",
+          0.9
+         ],
+         [
+          "KXPAYROLLS-26JUL-T20000",
+          0.88
+         ],
+         [
+          "KXPAYROLLS-26JUL-T30000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26JUL-T40000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26JUL-T50000",
+          0.8
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAR",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAR-T100000",
+          0.16
+         ],
+         [
+          "KXPAYROLLS-26MAR-T125000",
+          0.07
+         ],
+         [
+          "KXPAYROLLS-26MAR-T90000",
+          0.19
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26MAY",
+        "lost": [
+         [
+          "KXPAYROLLS-26MAY-T150000",
+          0.17
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26NOV",
+        "lost": [
+         [
+          "KXPAYROLLS-26NOV-T30000",
+          0.85
+         ],
+         [
+          "KXPAYROLLS-26NOV-T40000",
+          0.83
+         ],
+         [
+          "KXPAYROLLS-26NOV-T50000",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXPAYROLLS-26OCT",
+        "lost": [
+         [
+          "KXPAYROLLS-26OCT-T125000",
+          0.13
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-24DEC",
+        "lost": [
+         [
+          "KXU3-24DEC-T4.1",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25DEC",
+        "lost": [
+         [
+          "KXU3-25DEC-T4.4",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JAN",
+        "lost": [
+         [
+          "KXU3-25JAN-T4.0",
+          0.81
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-25JUN",
+        "lost": [
+         [
+          "KXU3-25JUN-T4.1",
+          0.91
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26JUL",
+        "lost": [
+         [
+          "KXU3-26JUL-T4.1",
+          0.84
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26MAR",
+        "lost": [
+         [
+          "KXU3-26MAR-T4.3",
+          0.92
+         ]
+        ]
+       },
+       {
+        "event": "KXU3-26NOV",
+        "lost": [
+         [
+          "KXU3-26NOV-T4.0",
+          0.86
+         ]
+        ]
+       },
+       {
+        "event": "PAYROLLS-24SEP",
+        "lost": [
+         [
+          "PAYROLLS-24SEP-T200000",
+          0.2
+         ]
+        ]
+       },
+       {
+        "event": "U3-22AUG",
+        "lost": [
+         [
+          "U3-22AUG-T3.6",
+          0.16
+         ]
+        ]
+       },
+       {
+        "event": "U3-22JUL",
+        "lost": [
+         [
+          "U3-22JUL-T3.5",
+          0.93
+         ]
+        ]
+       },
+       {
+        "event": "U3-23JUL",
+        "lost": [
+         [
+          "U3-23JUL-T3.5",
+          0.83
+         ]
+        ]
+       }
+      ],
+      "noQualifyingEvents": [
+       "CPI-21JUL",
+       "CPI-21JUN",
+       "CPI-21SEP",
+       "CPI-23NOV",
+       "KXPAYROLLS-24DEC",
+       "KXPAYROLLS-24NOV",
+       "KXPAYROLLS-25NOV",
+       "PAYROLLS-24MAR",
+       "PAYROLLS-24MAY",
+       "U3-21AUG",
+       "U3-21DEC",
+       "U3-21NOV",
+       "U3-21OCT",
+       "U3-22JAN",
+       "U3-22NOV",
+       "U3-23AUG",
+       "U3-23DEC",
+       "U3-23FEB",
+       "U3-24FEB",
+       "U3-24JUL",
+       "U3-24MAR"
+      ],
+      "ifCalibrated": {
+       "n": 129,
+       "expected": 27.12,
+       "pAtMost": 0.9959,
+       "pAtLeast": 0.0074,
+       "nonMonotoneLadders": 13
+      }
+     }
+    }
+   }
+  }
+ },
+ "interpretation": "\"Never surprised\" is what a perfectly informed market, a central bank that follows the market, and a central bank that pre-announces its decision through guidance would all produce. The count cannot separate them."
+}

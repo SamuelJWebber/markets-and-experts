@@ -1,0 +1,278 @@
+days_before,race_id,race,vote_date,stage,polls,favorite,favorite_price,winner,favorite_won
+7,2026-G-CA-open-primary,"California Governor Primary Election: First Place",2026-06-02,open-primary,polled,"Xavier Becerra",0.524,"Xavier Becerra",1
+7,2026-G-CO-primary-D,"Colorado Governor Democratic Primary Winner",2026-06-30,primary,polled,"Michael Bennet",0.659,"Phil Weiser",0
+7,2026-G-CO-primary-R,"Colorado Governor Republican Primary Winner",2026-06-30,primary,polled,"Victor Marx",0.780,"Victor Marx",1
+7,2026-G-GA-general,"Georgia Governor Election Winner",2026-11-03,general,polled,"Keisha Lance Bottoms (D)",0.622,"Keisha Lance Bottoms (D)",1
+7,2026-G-GA-primary-R,"Georgia Governor Republican Primary Winner",2026-05-19,primary,polled,"Rick Jackson",0.476,"Rick Jackson",1
+7,2026-G-IA-primary-R,"Iowa Governor Republican Primary Winner",2026-06-02,primary,polled,"Randy Feenstra",0.693,"Zach Lahn",0
+7,2026-G-KS-general,"Kansas Governor Election Winner",2026-11-03,general,polled,"Ty Masterson (R)",0.764,"Cindy Holscher (D)",0
+7,2026-G-KS-primary-D,"Kansas Governor Democratic Primary Winner",2026-08-04,primary,polled,"Cindy Holscher",0.771,"Cindy Holscher",1
+7,2026-G-MD-primary-R,"Maryland Governor Republican Primary Winner",2026-06-23,primary,unpolled,"Dan Cox",0.756,"Dan Cox",1
+7,2026-G-ME-primary-D,"Maine Governor Democratic Primary Winner",2026-06-09,primary,polled,"Troy Jackson",0.620,"Hannah Pingree",0
+7,2026-G-ME-primary-R,"Maine Governor Republican Primary Winner",2026-06-09,primary,polled,"Robert Charles",0.782,"Robert Charles",1
+7,2026-G-MN-primary-R,"Minnesota Governor Republican Primary Winner",2026-08-11,primary,polled,"Mike Lindell",0.744,"Lisa Demuth",0
+7,2026-G-NV-general,"Nevada Governor Election Winner",2026-11-03,general,polled,"Aaron Ford (D)",0.695,"Aaron Ford (D)",1
+7,2026-G-SC-primary-D,"South Carolina Governor Democratic Primary Winner",2026-06-09,primary,polled,"Jermaine Johnson",0.706,"Jermaine Johnson",1
+7,2026-G-SD-primary-R,"South Dakota Governor Republican Primary Winner",2026-06-02,primary,polled,"Toby Doeden",0.382,"Larry Rhoden",0
+7,2026-G-TX-general,"Texas Governor Election Winner",2026-11-03,general,polled,"Greg Abbott (R)",0.685,"Gina Hinojosa (D)",0
+7,2026-G-VT-general,"Vermont Governor Election Winner",2026-11-03,general,polled,"Phil Scott (R)",0.754,"Phil Scott (R)",1
+7,2026-G-VT-primary-D,"Vermont Governor Democratic Primary Winner",2026-08-11,primary,polled,"Aly Richards",0.615,"Amanda Janoo",0
+7,2026-G-WY-primary-R,"Wyoming Governor Republican Primary Winner",2026-08-18,primary,polled,"Eric Barlow",0.676,"Eric Barlow",1
+7,2026-H-AK-00-general,"AK-AL House Election Winner",2026-11-03,general,polled,"Republican Party",0.755,"Republican Party",1
+7,2026-H-AL-01-primary-R,"AL-01 Republican Primary Winner",2026-05-19,primary,polled,"Rhett Marques",0.600,"Jerry Carl",0
+7,2026-H-AL-02-general,"AL-02 House Election Winner",2026-11-03,general,polled,"Rhett Marques (R)",0.685,"Shomari Figures (D)",0
+7,2026-H-AZ-01-general,"AZ-01 House Election Winner",2026-11-03,general,polled,"Amish Shah (D)",0.785,"Amish Shah (D)",1
+7,2026-H-AZ-01-primary-D,"AZ-01 Democratic Primary Winner",2026-07-21,primary,unpolled,"Amish Shah",0.605,"Amish Shah",1
+7,2026-H-AZ-02-general,"AZ-02 House Election Winner",2026-11-03,general,polled,"Eli Crane (R)",0.675,"Eli Crane (R)",1
+7,2026-H-CA-04-general,"CA-04 House Election Winner (by individual)",2026-11-03,general,polled,"Mike Thompson",0.733,"Eric Jones",0
+7,2026-H-CA-07-general,"CA-07 House Election Winner (by individual)",2026-11-03,general,polled,"Doris Matsui",0.641,"Doris Matsui",1
+7,2026-H-CA-11-general,"CA-11 House Election Winner (Individual)",2026-11-03,general,polled,"Scott Wiener",0.769,"Scott Wiener",1
+7,2026-H-CA-34-general,"CA-34 House Election Winner (Individual)",2026-11-03,general,polled,"Angela Gonzales-Torres",0.782,"Angela Gonzales-Torres",1
+7,2026-H-CA-40-general,"CA-40 House Election Winner (Individual)",2026-11-03,general,polled,"Young Kim",0.530,"Ken Calvert",0
+7,2026-H-CO-01-primary-D,"CO-01 Democratic Primary Winner",2026-06-30,primary,unpolled,"Diana DeGette",0.508,"Melat Kiros",0
+7,2026-H-CO-03-general,"CO-03 House Election Winner",2026-11-03,general,polled,"Jeff Hurd (R)",0.655,"Jeff Hurd (R)",1
+7,2026-H-CO-04-general,"CO-04 House Election Winner",2026-11-03,general,polled,"Lauren Boebert (R)",0.657,"Eileen Laubacher (D)",0
+7,2026-H-CO-05-general,"CO-05 House Election Winner",2026-11-03,general,polled,"Jeff Crank (R)",0.609,"Jessica Killin (D)",0
+7,2026-H-CT-01-primary-D,"CT-01 Democratic Primary Winner",2026-08-11,primary,unpolled,"Luke Bronin",0.720,"Luke Bronin",1
+7,2026-H-FL-02-primary-D,"FL-02 Democratic Primary Winner",2026-08-18,primary,unpolled,"Yen Bailey",0.346,"Amanda Green",0
+7,2026-H-FL-02-primary-R,"FL-02 Republican Primary Winner",2026-08-18,primary,polled,"Austin Rogers",0.645,"Austin Rogers",1
+7,2026-H-FL-06-primary-D,"FL-06 Democratic Primary Winner",2026-08-18,primary,unpolled,"Eric Yonce",0.691,"Eric Yonce",1
+7,2026-H-FL-07-general,"FL-07 House Election Winner",2026-11-03,general,polled,"Ryan Elijah (R)",0.747,"Ryan Elijah (R)",1
+7,2026-H-FL-07-primary-R,"FL-07 Republican Primary Winner",2026-08-18,primary,polled,"Ryan Elijah",0.558,"Ryan Elijah",1
+7,2026-H-FL-09-general,"FL-09 House Election Winner",2026-11-03,general,polled,"Dan Green (R)",0.688,"Darren Soto (D)",0
+7,2026-H-FL-09-primary-R,"FL-09 Republican Primary Winner",2026-08-18,primary,polled,"Ben Butler",0.481,"Dan Green",0
+7,2026-H-FL-11-primary-R,"FL-11 Republican Primary Winner",2026-08-18,primary,unpolled,"Joe Strada",0.657,"Joe Strada",1
+7,2026-H-FL-13-general,"FL-13 House Election Winner",2026-11-03,general,polled,"Anna Paulina Luna (R)",0.711,"Anna Paulina Luna (R)",1
+7,2026-H-FL-14-general,"FL-14 House Election Winner",2026-11-03,general,polled,"Kathy Castor (D)",0.665,"Kathy Castor (D)",1
+7,2026-H-FL-14-primary-R,"FL-14 Republican Primary Winner",2026-08-18,primary,polled,"Kevin Steele",0.636,"Mike Beltran",0
+7,2026-H-FL-16-general,"FL-16 House Election Winner",2026-11-03,general,polled,"Sydney Gruters (R)",0.774,"Sydney Gruters (R)",1
+7,2026-H-FL-19-primary-R,"FL-19 Republican Primary Winner",2026-08-18,primary,polled,"Jim Schwartzel",0.433,"Jim Schwartzel",1
+7,2026-H-FL-21-primary-D,"FL-21 Democratic Primary Winner",2026-08-18,primary,unpolled,"James Martin",0.731,"James Martin",1
+7,2026-H-FL-22-general,"FL-22 House Election Winner",2026-11-03,general,unpolled,"Pia Dandiya (D)",0.627,"Pia Dandiya (D)",1
+7,2026-H-FL-22-primary-R,"FL-22 Republican Primary Winner",2026-08-18,primary,polled,"Michael Carbonara",0.544,"Casey Askar",0
+7,2026-H-FL-25-general,"FL-25 House Election Winner",2026-11-03,general,polled,"Jared Moskowitz (D)",0.771,"Jared Moskowitz (D)",1
+7,2026-H-FL-25-primary-R,"FL-25 Republican Primary Winner",2026-08-18,primary,polled,"Scott Singer",0.684,"Scott Singer",1
+7,2026-H-FL-27-general,"FL-27 House Election Winner",2026-11-03,general,polled,"María Elvira Salazar (R)",0.663,"María Elvira Salazar (R)",1
+7,2026-H-HI-01-primary-D,"HI-01 Democratic Primary Winner",2026-08-08,primary,polled,"Ed Case",0.563,"Ed Case",1
+7,2026-H-HI-02-primary-D,"HI-02 Democratic Primary Winner",2026-08-08,primary,unpolled,"Jill Tokuda",0.762,"Jill Tokuda",1
+7,2026-H-IA-02-general,"IA-02 House Election Winner",2026-11-03,general,polled,"Lindsay James (D)",0.713,"Lindsay James (D)",1
+7,2026-H-IL-02-primary-D,"IL-02 Democratic Primary Winner",2026-03-17,primary,unpolled,"Donna Miller",0.441,"Donna Miller",1
+7,2026-H-IL-07-primary-D,"IL-07 Democratic Primary Winner",2026-03-17,primary,unpolled,"Melissa Conyears Ervin",0.551,"La Shawn Ford",0
+7,2026-H-IL-08-primary-D,"IL-08 Democratic Primary Winner",2026-03-17,primary,polled,"Melissa Bean",0.697,"Melissa Bean",1
+7,2026-H-IL-09-primary-D,"IL-09 Democratic Primary Winner",2026-03-17,primary,polled,"Daniel Biss",0.699,"Daniel Biss",1
+7,2026-H-IN-05-general,"IN-05 House Election Winner",2026-11-03,general,polled,"Victoria Spartz (R)",0.798,"J. D. Ford (D)",0
+7,2026-H-KS-02-general,"KS-02 House Election Winner",2026-11-03,general,polled,"Derek Schmidt (R)",0.784,"Derek Schmidt (R)",1
+7,2026-H-KY-04-primary-R,"KY-04 Republican Primary Winner",2026-05-19,primary,polled,"Thomas Massie",0.703,"Ed Gallrein",0
+7,2026-H-KY-06-general,"KY-06 House Election Winner",2026-11-03,general,polled,"Ralph Alvarado (R)",0.535,"Zach Dembo (D)",0
+7,2026-H-MD-05-primary-D,"MD-05 Democratic Primary Winner",2026-06-23,primary,polled,"Adrian Boafo",0.717,"Adrian Boafo",1
+7,2026-H-ME-02-general,"ME-02 House Election Winner",2026-11-03,general,polled,"Paul LePage (R)",0.545,"Paul LePage (R)",1
+7,2026-H-ME-02-primary-D,"ME-02 Democratic Primary Winner",2026-06-09,primary,polled,"Joe Baldacci",0.565,"Matthew Dunlap",0
+7,2026-H-MI-01-primary-D,"MI-01 Democratic Primary Winner",2026-08-04,primary,unpolled,"Callie Barr",0.773,"Callie Barr",1
+7,2026-H-MI-04-general,"MI-04 House Election Winner",2026-11-03,general,polled,"Sean McCann (D)",0.596,"Sean McCann (D)",1
+7,2026-H-MI-07-general,"MI-07 House Election Winner",2026-11-03,general,polled,"William Lawrence (D)",0.715,"William Lawrence (D)",1
+7,2026-H-MI-10-general,"MI-10 House Election Winner",2026-11-03,general,polled,"Christina Hines (D)",0.668,"Christina Hines (D)",1
+7,2026-H-MI-10-primary-D,"MI-10 Democratic Primary Winner",2026-08-04,primary,polled,"Christina Hines",0.774,"Christina Hines",1
+7,2026-H-MN-01-general,"MN-01 House Election Winner",2026-11-03,general,polled,"Brad Finstad (R)",0.652,"Jake Johnson (D)",0
+7,2026-H-MN-02-primary-D,"MN-02 Democratic Primary Winner",2026-08-11,primary,unpolled,"Matt Little",0.773,"Matt Little",1
+7,2026-H-MN-05-primary-R,"MN-05 Republican Primary Winner",2026-08-11,primary,unpolled,"Dalia Al-Aqidi",0.781,"John Nagel",0
+7,2026-H-MO-01-primary-D,"MO-01 Democratic Primary Winner",2026-08-04,primary,unpolled,"Wesley Bell",0.595,"Wesley Bell",1
+7,2026-H-MO-02-general,"MO-02 House Election Winner",2026-11-03,general,polled,"Ann Wagner (R)",0.630,"Fred Wellman (D)",0
+7,2026-H-MO-04-primary-D,"MO-04 Democratic Primary Winner",2026-08-04,primary,unpolled,"Hartzell Gray",0.677,"Jordan Herrera",0
+7,2026-H-MO-05-primary-R,"MO-05 Republican Primary Winner",2026-08-04,primary,unpolled,"Rick Brattin",0.746,"Rick Brattin",1
+7,2026-H-MO-06-primary-R,"MO-06 Republican Primary Winner",2026-08-04,primary,unpolled,"Chris Stigall",0.727,"Chris Stigall",1
+7,2026-H-MT-01-general,"MT-01 House Election Winner",2026-11-03,general,polled,"Aaron Flint (R)",0.553,"Sam Forstag (D)",0
+7,2026-H-MT-01-primary-D,"MT-01 Democratic Primary Winner",2026-06-02,primary,unpolled,"Ryan Busse",0.770,"Samuel Forstag",0
+7,2026-H-NC-01-primary-R,"NC-01 Republican Primary Winner",2026-03-03,primary,polled,"Laurie Buckhout",0.461,"Laurie Buckhout",1
+7,2026-H-NC-03-general,"NC-03 House Election Winner",2026-11-03,general,unpolled,"Greg Murphy (R)",0.650,"Raymond Smith Jr. (D)",0
+7,2026-H-NC-04-primary-D,"NC-04 Democratic Primary Winner",2026-03-03,primary,unpolled,"Nida Allam",0.571,"Valerie Foushee",0
+7,2026-H-NC-07-general,"NC-07 House Election Winner",2026-11-03,general,unpolled,"David Rouzer (R)",0.777,"David Rouzer (R)",1
+7,2026-H-NC-09-general,"NC-09 House Election Winner",2026-11-03,general,polled,"Richard Hudson (R)",0.678,"Richard Ojeda (D)",0
+7,2026-H-NC-13-general,"NC-13 House Election Winner",2026-11-03,general,unpolled,"Brad Knott (R)",0.679,"Paul Barringer (D)",0
+7,2026-H-NE-01-general,"NE-01 House Election Winner",2026-11-03,general,polled,"Mike Flood (R)",0.766,"Mike Flood (R)",1
+7,2026-H-NE-02-primary-D,"NE-02 Democratic Primary Winner",2026-05-12,primary,unpolled,"Denise Powell",0.525,"Denise Powell",1
+7,2026-H-NH-01-primary-D,"NH-01 Democratic Primary Winner",2026-09-08,primary,polled,"Maura Sullivan",0.648,"Stefany Shaheen",0
+7,2026-H-NH-01-primary-R,"NH-01 Republican Primary Winner",2026-09-08,primary,polled,"Anthony DiLorenzo",0.724,"Anthony DiLorenzo",1
+7,2026-H-NJ-02-general,"NJ-02 House Election Winner",2026-11-03,general,polled,"Jeff Van Drew (R)",0.745,"Zack Mullock (D)",0
+7,2026-H-NJ-03-primary-R,"NJ-03 Republican Primary Winner",2026-06-02,primary,unpolled,"Michael McGuire",0.702,"Michael McGuire",1
+7,2026-H-NJ-09-primary-R,"NJ-09 Republican Primary Winner",2026-06-02,primary,unpolled,"Rosie Pino",0.769,"Rosie Pino",1
+7,2026-H-NV-02-general,"NV-02 House Election Winner",2026-11-03,general,unpolled,"David Flippo (R)",0.590,"Teresa Benitez-Thompson (D)",0
+7,2026-H-NV-02-primary-R,"NV-02 Republican Primary Winner",2026-06-09,primary,unpolled,"David Flippo",0.621,"David Flippo",1
+7,2026-H-NY-01-general,"NY-01 House Election Winner",2026-11-03,general,unpolled,"Nick LaLota (R)",0.770,"Nick LaLota (R)",1
+7,2026-H-NY-02-general,"NY-02 House Election Winner",2026-11-03,general,unpolled,"Andrew Garbarino (R)",0.794,"Andrew Garbarino (R)",1
+7,2026-H-NY-07-primary-D,"NY-07 Democratic Primary Winner",2026-06-23,primary,polled,"Claire Valdez",0.762,"Claire Valdez",1
+7,2026-H-NY-13-primary-D,"NY-13 Democratic Primary Winner",2026-06-23,primary,polled,"Darializa Avila Chevalier",0.526,"Darializa Avila Chevalier",1
+7,2026-H-NY-17-general,"NY-17 House Election Winner",2026-11-03,general,polled,"Cait Conley (D)",0.605,"Cait Conley (D)",1
+7,2026-H-NY-21-general,"NY-21 House Election Winner",2026-11-03,general,polled,"Anthony Constantino (R)",0.655,"Anthony Constantino (R)",1
+7,2026-H-OH-09-general,"OH-09 House Election Winner",2026-11-03,general,polled,"Marcy Kaptur (D)",0.766,"Marcy Kaptur (D)",1
+7,2026-H-OH-10-general,"OH-10 House Election Winner",2026-11-03,general,polled,"Mike Turner (R)",0.725,"Kristina Knickerbocker (D)",0
+7,2026-H-OH-15-general,"OH-15 House Election Winner",2026-11-03,general,polled,"Mike Carey (R)",0.619,"Don Leonard (D)",0
+7,2026-H-OK-01-primary-R,"OK-01 Republican Primary Winner",2026-06-16,primary,unpolled,"Jackson Lahmeyer",0.792,"Mark Tedford",0
+7,2026-H-OK-04-primary-D,"OK-04 Democratic Primary Winner",2026-06-16,primary,unpolled,"Jeff Pixley",0.716,"Mitchell Jacob",0
+7,2026-H-PA-01-general,"PA-01 House Election Winner",2026-11-03,general,polled,"Brian Fitzpatrick (R)",0.545,"Bob Harvie (D)",0
+7,2026-H-PA-03-primary-D,"PA-03 Democratic Primary Winner",2026-05-19,primary,polled,"Sharif Street",0.578,"Chris Rabb",0
+7,2026-H-RI-02-primary-R,"RI-02 Republican Primary Winner",2026-09-09,primary,polled,"Stephen Skoly",0.675,"Victor Mellor",0
+7,2026-H-SC-01-general,"SC-01 House Election Winner",2026-11-03,general,polled,"Jenny Costa Honeycutt (R)",0.595,"Nancy Lacore (D)",0
+7,2026-H-SC-01-primary-D,"SC-01 Democratic Primary Winner",2026-06-09,primary,unpolled,"Nancy Lacore",0.618,"Nancy Lacore",1
+7,2026-H-SC-01-primary-R,"SC-01 Republican Primary Winner",2026-06-09,primary,polled,"Mark Smith",0.710,"Jenny Costa Honeycutt",0
+7,2026-H-TN-05-primary-R,"TN-05 Republican Primary Winner",2026-08-06,primary,polled,"Andy Ogles",0.798,"Charlie Hatcher",0
+7,2026-H-TN-06-primary-R,"TN-06 Republican Primary Winner",2026-08-06,primary,unpolled,"Johnny Garrett",0.702,"Johnny Garrett",1
+7,2026-H-TN-09-general,"TN-09 House Election Winner",2026-11-03,general,unpolled,"Brent Taylor (R)",0.796,"Brent Taylor (R)",1
+7,2026-H-TX-09-general,"TX-09 House Election Winner",2026-11-03,general,polled,"Alex Mealer (R)",0.771,"Leticia Gutierrez (D)",0
+7,2026-H-TX-19-primary-R,"TX-19 Republican Primary Winner",2026-03-03,primary,polled,"Tom Sell",0.540,"Tom Sell",1
+7,2026-H-TX-23-general,"TX-23 House Election Winner",2026-11-03,general,polled,"Brandon Herrera (R)",0.584,"Katy Padilla Stout (D)",0
+7,2026-H-TX-30-primary-R,"TX-30 Republican Primary Winner",2026-03-03,primary,unpolled,"Sholdon Daniels",0.634,"Everett Jackson",0
+7,2026-H-TX-33-primary-D,"TX-33 Democratic Primary Winner",2026-03-03,primary,unpolled,"Colin Allred",0.475,"Colin Allred",1
+7,2026-H-TX-35-general,"TX-35 House Election Winner",2026-11-03,general,polled,"Johnny Garcia (D)",0.653,"Johnny Garcia (D)",1
+7,2026-H-VA-01-general,"VA-01 House Election Winner",2026-11-03,general,polled,"Shannon Taylor (D)",0.638,"Shannon Taylor (D)",1
+7,2026-H-VA-05-general,"VA-05 House Election Winner",2026-11-03,general,polled,"John McGuire (R)",0.635,"John McGuire (R)",1
+7,2026-H-VA-09-primary-D,"VA-09 Democratic Primary Winner",2026-08-04,primary,unpolled,"Joy Powers",0.618,"Joy Powers",1
+7,2026-H-WI-01-general,"WI-01 House Election Winner",2026-11-03,general,polled,"Bryan Steil (R)",0.548,"Mitchell Berman (D)",0
+7,2026-H-WI-03-general,"WI-03 House Election Winner",2026-11-03,general,unpolled,"Rebecca Cooke (D)",0.770,"Rebecca Cooke (D)",1
+7,2026-H-WY-00-primary-R,"WY-AL Republican Primary Winner",2026-08-18,primary,unpolled,"Steve Friess",0.511,"Chuck Gray",0
+7,2026-S-AK-general,"Alaska Senate Election Winner",2026-11-03,general,polled,"Mary Peltola (D)",0.741,"Mary Peltola (D)",1
+7,2026-S-AL-primary-R,"Alabama Republican Senate Primary Winner",2026-05-19,primary,polled,"Barry Moore",0.703,"Barry Moore",1
+7,2026-S-GA-primary-R,"Georgia Republican Senate Primary Winner",2026-05-19,primary,polled,"Mike Collins",0.560,"Mike Collins",1
+7,2026-S-IA-general,"Iowa Senate Election Winner",2026-11-03,general,polled,"Ashley Hinson (R)",0.575,"Josh Turek (D)",0
+7,2026-S-IL-primary-D,"Illinois Democratic Senate Primary Winner",2026-03-17,primary,polled,"Raja Krishnamoorthi",0.520,"Juliana Stratton",0
+7,2026-S-KS-general,"Kansas Senate Election Winner",2026-11-03,general,polled,"Roger Marshall (R)",0.623,"Adam Hamilton (D)",0
+7,2026-S-LA-primary-R,"Louisiana Republican Senate Primary Winner",2026-05-16,primary,polled,"Julia Letlow",0.571,"Julia Letlow",1
+7,2026-S-ME-general,"Maine Senate Election Winner",2026-11-03,general,polled,"Troy Jackson (D)",0.600,"Troy Jackson (D)",1
+7,2026-S-MI-general,"Michigan Senate Election Winner",2026-11-03,general,polled,"Abdul El-Sayed (D)",0.675,"Abdul El-Sayed (D)",1
+7,2026-S-MI-primary-D,"Michigan Democratic Senate Primary Winner",2026-08-04,primary,polled,"Abdul El-Sayed",0.694,"Abdul El-Sayed",1
+7,2026-S-NE-general,"Nebraska Senate Election Winner",2026-11-03,general,polled,"Pete Ricketts (R)",0.725,"Pete Ricketts (R)",1
+7,2026-S-NJ-primary-R,"New Jersey Republican Senate Primary Winner",2026-06-02,primary,unpolled,"Alex Zdan",0.551,"Justin Murphy",0
+7,2026-S-OH-general,"Ohio Senate Election Winner",2026-11-03,general,polled,"Sherrod Brown (D)",0.685,"Sherrod Brown (D)",1
+7,2026-S-OK-primary-D,"Oklahoma Democratic Senate Primary Winner",2026-06-16,primary,unpolled,"N’Kiyla “Jasmine” Thomas",0.608,"N’Kiyla “Jasmine” Thomas",1
+7,2026-S-OR-primary-R,"Oregon Republican Senate Primary Winner",2026-05-19,primary,unpolled,"David Brock Smith",0.627,"David Brock Smith",1
+7,2026-S-SC-general,"South Carolina Senate Election Winner",2026-11-03,general,polled,"Darline Graham Nordone (R)",0.771,"Annie Andrews (D)",0
+7,2026-S-TX-general,"Texas Senate Election Winner",2026-11-03,general,polled,"James Talarico (D)",0.645,"James Talarico (D)",1
+7,2026-S-TX-primary-D,"Texas Democratic Senate Primary Winner",2026-03-03,primary,polled,"James Talarico",0.789,"James Talarico",1
+1,2026-G-CA-open-primary,"California Governor Primary Election: First Place",2026-06-02,open-primary,polled,"Xavier Becerra",0.756,"Xavier Becerra",1
+1,2026-G-CO-primary-D,"Colorado Governor Democratic Primary Winner",2026-06-30,primary,polled,"Phil Weiser",0.749,"Phil Weiser",1
+1,2026-G-FL-general,"Florida Governor Election Winner",2026-11-03,general,polled,"Byron Donalds (R)",0.635,"Byron Donalds (R)",1
+1,2026-G-GA-general,"Georgia Governor Election Winner",2026-11-03,general,polled,"Keisha Lance Bottoms (D)",0.698,"Keisha Lance Bottoms (D)",1
+1,2026-G-GA-primary-R,"Georgia Governor Republican Primary Winner",2026-05-19,primary,polled,"Rick Jackson",0.535,"Rick Jackson",1
+1,2026-G-IA-primary-R,"Iowa Governor Republican Primary Winner",2026-06-02,primary,polled,"Randy Feenstra",0.774,"Zach Lahn",0
+1,2026-G-KS-general,"Kansas Governor Election Winner",2026-11-03,general,polled,"Ty Masterson (R)",0.735,"Cindy Holscher (D)",0
+1,2026-G-ME-primary-D,"Maine Governor Democratic Primary Winner",2026-06-09,primary,polled,"Nirav Shah",0.460,"Hannah Pingree",0
+1,2026-G-MN-primary-R,"Minnesota Governor Republican Primary Winner",2026-08-11,primary,polled,"Lisa Demuth",0.557,"Lisa Demuth",1
+1,2026-G-NM-primary-R,"New Mexico Governor Republican Primary Winner",2026-06-02,primary,polled,"Greg Hull",0.763,"Greg Hull",1
+1,2026-G-NV-general,"Nevada Governor Election Winner",2026-11-03,general,polled,"Aaron Ford (D)",0.785,"Aaron Ford (D)",1
+1,2026-G-SC-primary-R,"South Carolina Governor Republican Primary Winner",2026-06-09,primary,polled,"Pamela Evette",0.775,"Alan Wilson",0
+1,2026-G-SD-primary-R,"South Dakota Governor Republican Primary Winner",2026-06-02,primary,polled,"Toby Doeden",0.457,"Larry Rhoden",0
+1,2026-G-TX-general,"Texas Governor Election Winner",2026-11-03,general,polled,"Greg Abbott (R)",0.666,"Gina Hinojosa (D)",0
+1,2026-G-VT-general,"Vermont Governor Election Winner",2026-11-03,general,polled,"Phil Scott (R)",0.788,"Phil Scott (R)",1
+1,2026-G-VT-primary-D,"Vermont Governor Democratic Primary Winner",2026-08-11,primary,polled,"Aly Richards",0.694,"Amanda Janoo",0
+1,2026-H-AL-01-primary-R,"AL-01 Republican Primary Winner",2026-05-19,primary,polled,"Jerry Carl",0.749,"Jerry Carl",1
+1,2026-H-AL-02-general,"AL-02 House Election Winner",2026-11-03,general,polled,"Rhett Marques (R)",0.576,"Shomari Figures (D)",0
+1,2026-H-AZ-01-primary-D,"AZ-01 Democratic Primary Winner",2026-07-21,primary,unpolled,"Amish Shah",0.740,"Amish Shah",1
+1,2026-H-AZ-02-general,"AZ-02 House Election Winner",2026-11-03,general,polled,"Eli Crane (R)",0.548,"Eli Crane (R)",1
+1,2026-H-CA-04-general,"CA-04 House Election Winner (by individual)",2026-11-03,general,polled,"Mike Thompson",0.542,"Eric Jones",0
+1,2026-H-CA-07-general,"CA-07 House Election Winner (by individual)",2026-11-03,general,polled,"Doris Matsui",0.650,"Doris Matsui",1
+1,2026-H-CA-11-general,"CA-11 House Election Winner (Individual)",2026-11-03,general,polled,"Scott Wiener",0.788,"Scott Wiener",1
+1,2026-H-CA-40-general,"CA-40 House Election Winner (Individual)",2026-11-03,general,polled,"Young Kim",0.532,"Ken Calvert",0
+1,2026-H-CO-01-primary-D,"CO-01 Democratic Primary Winner",2026-06-30,primary,unpolled,"Melat Kiros",0.783,"Melat Kiros",1
+1,2026-H-CO-03-general,"CO-03 House Election Winner",2026-11-03,general,polled,"Jeff Hurd (R)",0.619,"Jeff Hurd (R)",1
+1,2026-H-CO-03-primary-D,"CO-03 Democratic Primary Winner",2026-06-30,primary,unpolled,"Alex Kelloff",0.527,"Dwayne Romero",0
+1,2026-H-CO-04-general,"CO-04 House Election Winner",2026-11-03,general,polled,"Lauren Boebert (R)",0.605,"Eileen Laubacher (D)",0
+1,2026-H-CO-05-general,"CO-05 House Election Winner",2026-11-03,general,polled,"Jeff Crank (R)",0.579,"Jessica Killin (D)",0
+1,2026-H-FL-02-primary-D,"FL-02 Democratic Primary Winner",2026-08-18,primary,unpolled,"Yen Bailey",0.576,"Amanda Green",0
+1,2026-H-FL-02-primary-R,"FL-02 Republican Primary Winner",2026-08-18,primary,polled,"Austin Rogers",0.760,"Austin Rogers",1
+1,2026-H-FL-06-primary-D,"FL-06 Democratic Primary Winner",2026-08-18,primary,unpolled,"Eric Yonce",0.681,"Eric Yonce",1
+1,2026-H-FL-07-general,"FL-07 House Election Winner",2026-11-03,general,polled,"Ryan Elijah (R)",0.653,"Ryan Elijah (R)",1
+1,2026-H-FL-09-general,"FL-09 House Election Winner",2026-11-03,general,polled,"Dan Green (R)",0.665,"Darren Soto (D)",0
+1,2026-H-FL-09-primary-R,"FL-09 Republican Primary Winner",2026-08-18,primary,polled,"Ben Butler",0.303,"Dan Green",0
+1,2026-H-FL-11-primary-R,"FL-11 Republican Primary Winner",2026-08-18,primary,unpolled,"Joe Strada",0.747,"Joe Strada",1
+1,2026-H-FL-13-general,"FL-13 House Election Winner",2026-11-03,general,polled,"Anna Paulina Luna (R)",0.650,"Anna Paulina Luna (R)",1
+1,2026-H-FL-14-general,"FL-14 House Election Winner",2026-11-03,general,polled,"Kathy Castor (D)",0.775,"Kathy Castor (D)",1
+1,2026-H-FL-14-primary-R,"FL-14 Republican Primary Winner",2026-08-18,primary,polled,"Kevin Steele",0.572,"Mike Beltran",0
+1,2026-H-FL-16-general,"FL-16 House Election Winner",2026-11-03,general,polled,"Sydney Gruters (R)",0.755,"Sydney Gruters (R)",1
+1,2026-H-FL-21-primary-D,"FL-21 Democratic Primary Winner",2026-08-18,primary,unpolled,"James Martin",0.625,"James Martin",1
+1,2026-H-FL-22-general,"FL-22 House Election Winner",2026-11-03,general,unpolled,"Pia Dandiya (D)",0.745,"Pia Dandiya (D)",1
+1,2026-H-FL-22-primary-R,"FL-22 Republican Primary Winner",2026-08-18,primary,polled,"Michael Carbonara",0.479,"Casey Askar",0
+1,2026-H-FL-27-general,"FL-27 House Election Winner",2026-11-03,general,polled,"María Elvira Salazar (R)",0.606,"María Elvira Salazar (R)",1
+1,2026-H-GA-11-primary-R,"GA-11 Republican Primary Winner",2026-05-19,primary,unpolled,"Rob Adkerson",0.411,"John Cowan",0
+1,2026-H-IA-02-general,"IA-02 House Election Winner",2026-11-03,general,polled,"Lindsay James (D)",0.724,"Lindsay James (D)",1
+1,2026-H-IL-02-primary-D,"IL-02 Democratic Primary Winner",2026-03-17,primary,unpolled,"Jesse Jackson Jr.",0.602,"Donna Miller",0
+1,2026-H-IL-07-primary-D,"IL-07 Democratic Primary Winner",2026-03-17,primary,unpolled,"Melissa Conyears Ervin",0.586,"La Shawn Ford",0
+1,2026-H-IL-08-primary-D,"IL-08 Democratic Primary Winner",2026-03-17,primary,polled,"Melissa Bean",0.672,"Melissa Bean",1
+1,2026-H-KS-02-general,"KS-02 House Election Winner",2026-11-03,general,polled,"Derek Schmidt (R)",0.797,"Derek Schmidt (R)",1
+1,2026-H-KY-04-primary-R,"KY-04 Republican Primary Winner",2026-05-19,primary,polled,"Ed Gallrein",0.585,"Ed Gallrein",1
+1,2026-H-KY-06-general,"KY-06 House Election Winner",2026-11-03,general,polled,"Zach Dembo (D)",0.565,"Zach Dembo (D)",1
+1,2026-H-KY-06-primary-D,"KY-06 Democratic Primary Winner",2026-05-19,primary,polled,"Zach Dembo",0.725,"Zach Dembo",1
+1,2026-H-MD-05-primary-D,"MD-05 Democratic Primary Winner",2026-06-23,primary,polled,"Adrian Boafo",0.764,"Adrian Boafo",1
+1,2026-H-ME-02-general,"ME-02 House Election Winner",2026-11-03,general,polled,"Paul LePage (R)",0.525,"Paul LePage (R)",1
+1,2026-H-ME-02-primary-D,"ME-02 Democratic Primary Winner",2026-06-09,primary,polled,"Joe Baldacci",0.712,"Matthew Dunlap",0
+1,2026-H-MI-01-primary-D,"MI-01 Democratic Primary Winner",2026-08-04,primary,unpolled,"Callie Barr",0.782,"Callie Barr",1
+1,2026-H-MI-04-general,"MI-04 House Election Winner",2026-11-03,general,polled,"Sean McCann (D)",0.595,"Sean McCann (D)",1
+1,2026-H-MI-07-general,"MI-07 House Election Winner",2026-11-03,general,polled,"William Lawrence (D)",0.795,"William Lawrence (D)",1
+1,2026-H-MI-10-general,"MI-10 House Election Winner",2026-11-03,general,polled,"Christina Hines (D)",0.755,"Christina Hines (D)",1
+1,2026-H-MN-01-general,"MN-01 House Election Winner",2026-11-03,general,polled,"Brad Finstad (R)",0.633,"Jake Johnson (D)",0
+1,2026-H-MN-02-primary-D,"MN-02 Democratic Primary Winner",2026-08-11,primary,unpolled,"Matt Little",0.652,"Matt Little",1
+1,2026-H-MN-05-primary-R,"MN-05 Republican Primary Winner",2026-08-11,primary,unpolled,"Dalia Al-Aqidi",0.733,"John Nagel",0
+1,2026-H-MO-01-primary-D,"MO-01 Democratic Primary Winner",2026-08-04,primary,unpolled,"Wesley Bell",0.692,"Wesley Bell",1
+1,2026-H-MO-02-general,"MO-02 House Election Winner",2026-11-03,general,polled,"Ann Wagner (R)",0.595,"Fred Wellman (D)",0
+1,2026-H-MO-04-primary-D,"MO-04 Democratic Primary Winner",2026-08-04,primary,unpolled,"Hartzell Gray",0.756,"Jordan Herrera",0
+1,2026-H-MT-01-general,"MT-01 House Election Winner",2026-11-03,general,polled,"Sam Forstag (D)",0.598,"Sam Forstag (D)",1
+1,2026-H-MT-01-primary-D,"MT-01 Democratic Primary Winner",2026-06-02,primary,unpolled,"Ryan Busse",0.727,"Samuel Forstag",0
+1,2026-H-MT-01-primary-R,"MT-01 Republican Primary Winner",2026-06-02,primary,unpolled,"Aaron Flint",0.778,"Aaron Flint",1
+1,2026-H-NC-01-primary-R,"NC-01 Republican Primary Winner",2026-03-03,primary,polled,"Laurie Buckhout",0.787,"Laurie Buckhout",1
+1,2026-H-NC-03-general,"NC-03 House Election Winner",2026-11-03,general,unpolled,"Greg Murphy (R)",0.555,"Raymond Smith Jr. (D)",0
+1,2026-H-NC-04-primary-D,"NC-04 Democratic Primary Winner",2026-03-03,primary,unpolled,"Nida Allam",0.656,"Valerie Foushee",0
+1,2026-H-NC-07-general,"NC-07 House Election Winner",2026-11-03,general,unpolled,"David Rouzer (R)",0.761,"David Rouzer (R)",1
+1,2026-H-NC-09-general,"NC-09 House Election Winner",2026-11-03,general,polled,"Richard Hudson (R)",0.672,"Richard Ojeda (D)",0
+1,2026-H-NC-13-general,"NC-13 House Election Winner",2026-11-03,general,unpolled,"Brad Knott (R)",0.555,"Paul Barringer (D)",0
+1,2026-H-NC-14-general,"NC-14 House Election Winner",2026-11-03,general,unpolled,"Tim Moore (R)",0.794,"Lakesha Womack (D)",0
+1,2026-H-NE-01-general,"NE-01 House Election Winner",2026-11-03,general,polled,"Mike Flood (R)",0.758,"Mike Flood (R)",1
+1,2026-H-NE-02-primary-D,"NE-02 Democratic Primary Winner",2026-05-12,primary,unpolled,"John Cavanaugh",0.648,"Denise Powell",0
+1,2026-H-NH-01-primary-R,"NH-01 Republican Primary Winner",2026-09-08,primary,polled,"Anthony DiLorenzo",0.750,"Anthony DiLorenzo",1
+1,2026-H-NJ-02-general,"NJ-02 House Election Winner",2026-11-03,general,polled,"Jeff Van Drew (R)",0.685,"Zack Mullock (D)",0
+1,2026-H-NJ-02-primary-D,"NJ-02 Democratic Primary Winner",2026-06-02,primary,unpolled,"Tim Alexander",0.400,"Zack Mullock",0
+1,2026-H-NJ-09-primary-R,"NJ-09 Republican Primary Winner",2026-06-02,primary,unpolled,"Rosie Pino",0.766,"Rosie Pino",1
+1,2026-H-NV-02-general,"NV-02 House Election Winner",2026-11-03,general,unpolled,"David Flippo (R)",0.640,"Teresa Benitez-Thompson (D)",0
+1,2026-H-NV-02-primary-R,"NV-02 Republican Primary Winner",2026-06-09,primary,unpolled,"David Flippo",0.585,"David Flippo",1
+1,2026-H-NY-01-general,"NY-01 House Election Winner",2026-11-03,general,unpolled,"Nick LaLota (R)",0.799,"Nick LaLota (R)",1
+1,2026-H-NY-13-primary-D,"NY-13 Democratic Primary Winner",2026-06-23,primary,polled,"Adriano Espaillat",0.617,"Darializa Avila Chevalier",0
+1,2026-H-NY-17-general,"NY-17 House Election Winner",2026-11-03,general,polled,"Cait Conley (D)",0.658,"Cait Conley (D)",1
+1,2026-H-NY-21-general,"NY-21 House Election Winner",2026-11-03,general,polled,"Anthony Constantino (R)",0.655,"Anthony Constantino (R)",1
+1,2026-H-OH-10-general,"OH-10 House Election Winner",2026-11-03,general,polled,"Mike Turner (R)",0.692,"Kristina Knickerbocker (D)",0
+1,2026-H-OH-15-general,"OH-15 House Election Winner",2026-11-03,general,polled,"Mike Carey (R)",0.622,"Don Leonard (D)",0
+1,2026-H-OK-01-primary-R,"OK-01 Republican Primary Winner",2026-06-16,primary,unpolled,"Jackson Lahmeyer",0.553,"Mark Tedford",0
+1,2026-H-OK-04-primary-D,"OK-04 Democratic Primary Winner",2026-06-16,primary,unpolled,"Jeff Pixley",0.669,"Mitchell Jacob",0
+1,2026-H-PA-01-general,"PA-01 House Election Winner",2026-11-03,general,polled,"Bob Harvie (D)",0.550,"Bob Harvie (D)",1
+1,2026-H-PA-03-primary-D,"PA-03 Democratic Primary Winner",2026-05-19,primary,polled,"Chris Rabb",0.596,"Chris Rabb",1
+1,2026-H-RI-02-primary-R,"RI-02 Republican Primary Winner",2026-09-09,primary,polled,"Stephen Skoly",0.775,"Victor Mellor",0
+1,2026-H-SC-01-general,"SC-01 House Election Winner",2026-11-03,general,polled,"Jenny Costa Honeycutt (R)",0.500,"Nancy Lacore (D)",0
+1,2026-H-SC-01-primary-D,"SC-01 Democratic Primary Winner",2026-06-09,primary,unpolled,"Nancy Lacore",0.777,"Nancy Lacore",1
+1,2026-H-SC-01-primary-R,"SC-01 Republican Primary Winner",2026-06-09,primary,polled,"Mark Smith",0.744,"Jenny Costa Honeycutt",0
+1,2026-H-TN-05-primary-R,"TN-05 Republican Primary Winner",2026-08-06,primary,polled,"Andy Ogles",0.762,"Charlie Hatcher",0
+1,2026-H-TN-06-primary-R,"TN-06 Republican Primary Winner",2026-08-06,primary,unpolled,"Johnny Garrett",0.778,"Johnny Garrett",1
+1,2026-H-TX-02-primary-R,"TX-02 Republican Primary Winner",2026-03-03,primary,unpolled,"Daniel Crenshaw",0.615,"Steve Toth",0
+1,2026-H-TX-09-general,"TX-09 House Election Winner",2026-11-03,general,polled,"Alex Mealer (R)",0.725,"Leticia Gutierrez (D)",0
+1,2026-H-TX-19-primary-R,"TX-19 Republican Primary Winner",2026-03-03,primary,polled,"Tom Sell",0.644,"Tom Sell",1
+1,2026-H-TX-23-general,"TX-23 House Election Winner",2026-11-03,general,polled,"Brandon Herrera (R)",0.545,"Katy Padilla Stout (D)",0
+1,2026-H-TX-33-primary-D,"TX-33 Democratic Primary Winner",2026-03-03,primary,unpolled,"Julie Johnson",0.679,"Colin Allred",0
+1,2026-H-TX-35-general,"TX-35 House Election Winner",2026-11-03,general,polled,"Johnny Garcia (D)",0.732,"Johnny Garcia (D)",1
+1,2026-H-VA-01-general,"VA-01 House Election Winner",2026-11-03,general,polled,"Shannon Taylor (D)",0.645,"Shannon Taylor (D)",1
+1,2026-H-VA-05-general,"VA-05 House Election Winner",2026-11-03,general,polled,"John McGuire (R)",0.647,"John McGuire (R)",1
+1,2026-H-VA-09-primary-D,"VA-09 Democratic Primary Winner",2026-08-04,primary,unpolled,"Joy Powers",0.714,"Joy Powers",1
+1,2026-H-WI-01-general,"WI-01 House Election Winner",2026-11-03,general,polled,"Mitchell Berman (D)",0.503,"Mitchell Berman (D)",1
+1,2026-H-WY-00-primary-R,"WY-AL Republican Primary Winner",2026-08-18,primary,unpolled,"Chuck Gray",0.683,"Chuck Gray",1
+1,2026-S-AK-general,"Alaska Senate Election Winner",2026-11-03,general,polled,"Mary Peltola (D)",0.736,"Mary Peltola (D)",1
+1,2026-S-AL-primary-R,"Alabama Republican Senate Primary Winner",2026-05-19,primary,polled,"Barry Moore",0.797,"Barry Moore",1
+1,2026-S-GA-primary-R,"Georgia Republican Senate Primary Winner",2026-05-19,primary,polled,"Mike Collins",0.528,"Mike Collins",1
+1,2026-S-IA-general,"Iowa Senate Election Winner",2026-11-03,general,polled,"Ashley Hinson (R)",0.579,"Josh Turek (D)",0
+1,2026-S-IL-primary-D,"Illinois Democratic Senate Primary Winner",2026-03-17,primary,polled,"Juliana Stratton",0.529,"Juliana Stratton",1
+1,2026-S-KS-general,"Kansas Senate Election Winner",2026-11-03,general,polled,"Adam Hamilton (D)",0.525,"Adam Hamilton (D)",1
+1,2026-S-LA-primary-R,"Louisiana Republican Senate Primary Winner",2026-05-16,primary,polled,"Julia Letlow",0.753,"Julia Letlow",1
+1,2026-S-ME-general,"Maine Senate Election Winner",2026-11-03,general,polled,"Troy Jackson (D)",0.705,"Troy Jackson (D)",1
+1,2026-S-MI-general,"Michigan Senate Election Winner",2026-11-03,general,polled,"Abdul El-Sayed (D)",0.745,"Abdul El-Sayed (D)",1
+1,2026-S-MN-primary-D,"Minnesota Democratic Senate Primary Winner",2026-08-11,primary,polled,"Peggy Flanagan",0.704,"Peggy Flanagan",1
+1,2026-S-NE-general,"Nebraska Senate Election Winner",2026-11-03,general,polled,"Pete Ricketts (R)",0.715,"Pete Ricketts (R)",1
+1,2026-S-OH-general,"Ohio Senate Election Winner",2026-11-03,general,polled,"Sherrod Brown (D)",0.735,"Sherrod Brown (D)",1
+1,2026-S-OK-primary-D,"Oklahoma Democratic Senate Primary Winner",2026-06-16,primary,unpolled,"Jim Priest",0.514,"N’Kiyla “Jasmine” Thomas",0
+1,2026-S-OR-primary-R,"Oregon Republican Senate Primary Winner",2026-05-19,primary,unpolled,"David Brock Smith",0.780,"David Brock Smith",1
+1,2026-S-SC-general,"South Carolina Senate Election Winner",2026-11-03,general,polled,"Darline Graham Nordone (R)",0.745,"Annie Andrews (D)",0
+1,2026-S-TX-general,"Texas Senate Election Winner",2026-11-03,general,polled,"James Talarico (D)",0.705,"James Talarico (D)",1
+1,2026-S-TX-primary-D,"Texas Democratic Senate Primary Winner",2026-03-03,primary,polled,"James Talarico",0.694,"James Talarico",1
+1,2026-S-TX-primary-R,"Texas Republican Senate Primary Winner",2026-03-03,primary,polled,"Ken Paxton",0.787,"Ken Paxton",1
